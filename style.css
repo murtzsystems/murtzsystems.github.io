@@ -24,11 +24,13 @@ header {
   display: flex;
   align-items: center;
   text-decoration: none;
+  flex-shrink: 0;
 }
 
 .logo img {
   height: 36px;
   width: auto;
+  max-width: 160px;
   display: block;
 }
 
