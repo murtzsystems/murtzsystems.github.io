@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="logo.svg" alt="MURTZ" width="220">
+</p>
+
 # MURTZ
 
 Kendi mimarimiz, sade tasarım, sağlam temel.
