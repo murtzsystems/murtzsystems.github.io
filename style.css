@@ -16,7 +16,7 @@ header {
   display: flex;
   justify-content: space-between;
   align-items: center;
-  padding: 24px 8%;
+  padding: 10px 8%;
   border-bottom: 1px solid #222222;
 }
 
@@ -28,9 +28,9 @@ header {
 }
 
 .logo img {
-  height: 36px;
+  height: 110px;
   width: auto;
-  max-width: 160px;
+  max-width: 240px;
   display: block;
 }
 
