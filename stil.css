@@ -61,12 +61,11 @@ body {
   letter-spacing: 0.04em;
 }
 
-.marka-nokta {
-  width: 10px;
-  height: 10px;
-  background: var(--vurgu);
-  display: inline-block;
-  transform: rotate(45deg);
+.marka-logo {
+  height: 28px;
+  width: auto;
+  display: block;
+  object-fit: contain;
 }
 
 .menu-linkler {
