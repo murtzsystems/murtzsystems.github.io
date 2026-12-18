@@ -1,247 +1,261 @@
 (() => {
-  const tuval = document.getElementById("tuval-sahne");
+  const tuval = document.getElementById("biyosfer-tuval");
   if (!tuval) return;
   const cizim = tuval.getContext("2d");
 
   const fpsEl = document.getElementById("fps-gosterge");
-  const noktaEl = document.getElementById("nokta-gosterge");
+  const nabizEl = document.getElementById("nabiz-gosterge");
   const modDugmeleri = document.querySelectorAll(".mod-dugme");
+  const sesDugmesi = document.getElementById("ses-dugmesi");
+  const sesMetin = document.getElementById("ses-metin");
 
   let genislik = 0;
   let yukseklik = 0;
   let zaman = 0;
-  let aktifMod = "hepsi";
-  let kaydirmaOrani = 0;
+  let aktifMod = "biyosfer";
+  let kaydirma = 0;
 
-  const fare = { x: 0, y: 0, hedefX: 0, hedefY: 0 };
+  const fare = { x: 0, y: 0, hedefX: 0, hedefY: 0, hiz: 0 };
 
+  // ---------------- ORGANİK SES MOTORU (0 KB HARİCİ DOSYA) ----------------
+  let sesBaglam = null;
+  let anaKazanc = null;
+  let ambiyansOsilator1 = null;
+  let ambiyansOsilator2 = null;
+  let sesAcik = false;
+
+  function sesSisteminiBaslat() {
+    if (sesBaglam) return;
+    const AudioCtx = window.AudioContext || window.webkitAudioContext;
+    sesBaglam = new AudioCtx();
+    anaKazanc = sesBaglam.createGain();
+    anaKazanc.gain.value = 0.0;
+    anaKazanc.connect(sesBaglam.destination);
+
+    // Derin, buzlu nefes alan ambiyans
+    ambiyansOsilator1 = sesBaglam.createOscillator();
+    ambiyansOsilator2 = sesBaglam.createOscillator();
+    const filtre = sesBaglam.createBiquadFilter();
+
+    ambiyansOsilator1.type = "sine";
+    ambiyansOsilator1.frequency.value = 55; // Derin A1
+    ambiyansOsilator2.type = "triangle";
+    ambiyansOsilator2.frequency.value = 82.41; // Yumuşak E2
+
+    filtre.type = "lowpass";
+    filtre.frequency.value = 180;
+
+    const icKazanc = sesBaglam.createGain();
+    icKazanc.gain.value = 0.28;
+
+    ambiyansOsilator1.connect(filtre);
+    ambiyansOsilator2.connect(filtre);
+    filtre.connect(icKazanc);
+    icKazanc.connect(anaKazanc);
+
+    ambiyansOsilator1.start();
+    ambiyansOsilator2.start();
+  }
+
+  function tepkiSesiCal(frekans = 340, sure = 0.14) {
+    if (!sesAcik || !sesBaglam) return;
+    const simdi = sesBaglam.currentTime;
+    const osc = sesBaglam.createOscillator();
+    const kazanc = sesBaglam.createGain();
+    osc.type = "sine";
+    osc.frequency.setValueAtTime(frekans, simdi);
+    osc.frequency.exponentialRampToValueAtTime(frekans * 1.45, simdi + sure);
+
+    kazanc.gain.setValueAtTime(0.08, simdi);
+    kazanc.gain.exponentialRampToValueAtTime(0.001, simdi + sure);
+
+    osc.connect(kazanc);
+    kazanc.connect(sesBaglam.destination);
+    osc.start(simdi);
+    osc.stop(simdi + sure);
+  }
+
+  sesDugmesi.addEventListener("click", () => {
+    sesSisteminiBaslat();
+    if (sesBaglam.state === "suspended") sesBaglam.resume();
+    sesAcik = !sesAcik;
+    sesDugmesi.classList.toggle("acik", sesAcik);
+    sesDugmesi.setAttribute("aria-pressed", String(sesAcik));
+    sesMetin.textContent = sesAcik ? "Ses: Açık" : "Ses: Kapalı";
+
+    const hedef = sesAcik ? 0.35 : 0.0;
+    anaKazanc.gain.cancelScheduledValues(sesBaglam.currentTime);
+    anaKazanc.gain.linearRampToValueAtTime(hedef, sesBaglam.currentTime + 0.35);
+    if (sesAcik) tepkiSesiCal(260, 0.2);
+  });
+
+  document.querySelectorAll(".tepki-sesi").forEach((el) => {
+    el.addEventListener("mouseenter", () => tepkiSesiCal(420, 0.08));
+    el.addEventListener("click", () => tepkiSesiCal(280, 0.14));
+  });
+
+  // ---------------- 3D BİYOSFER VE MATEMATİK MOTORU ----------------
   function boyutlandir() {
     const oran = Math.min(window.devicePixelRatio || 1, 2);
-    genislik = tuval.offsetWidth;
-    yukseklik = tuval.offsetHeight;
+    genislik = window.innerWidth;
+    yukseklik = window.innerHeight;
     tuval.width = genislik * oran;
     tuval.height = yukseklik * oran;
     cizim.setTransform(oran, 0, 0, oran, 0, 0);
   }
 
-  // 3D nokta döndürme ve perspektif projeksiyonu
-  function dondur(x, y, z, aciX, aciY, aciZ = 0) {
-    let y1 = y * Math.cos(aciX) - z * Math.sin(aciX);
-    let z1 = y * Math.sin(aciX) + z * Math.cos(aciX);
-
-    let x2 = x * Math.cos(aciY) + z1 * Math.sin(aciY);
-    let z2 = -x * Math.sin(aciY) + z1 * Math.cos(aciY);
-
-    let x3 = x2 * Math.cos(aciZ) - y1 * Math.sin(aciZ);
-    let y3 = x2 * Math.sin(aciZ) + y1 * Math.cos(aciZ);
-
-    return { x: x3, y: y3, z: z2 };
+  // Biyosfer üzerindeki canlı hücre / düğüm noktaları
+  const hucreler = [];
+  for (let i = 0; i < 160; i++) {
+    const teta = Math.acos(1 - 2 * (i + 0.5) / 160);
+    const fi = Math.PI * (1 + Math.sqrt(5)) * i;
+    hucreler.push({
+      teta,
+      fi,
+      faz: Math.random() * Math.PI * 2
+    });
   }
 
-  function projekteEt(p, merkezX, merkezY, mesafe = 680) {
+  function dondur(x, y, z, ax, ay) {
+    const y1 = y * Math.cos(ax) - z * Math.sin(ax);
+    const z1 = y * Math.sin(ax) + z * Math.cos(ax);
+    const x2 = x * Math.cos(ay) + z1 * Math.sin(ay);
+    const z2 = -x * Math.sin(ay) + z1 * Math.cos(ay);
+    return { x: x2, y: y1, z: z2 };
+  }
+
+  function projekteEt(p, mx, my, mesafe = 680) {
     const olcek = mesafe / (mesafe + p.z);
-    return {
-      x: merkezX + p.x * olcek,
-      y: merkezY + p.y * olcek,
-      olcek,
-      z: p.z
-    };
+    return { x: mx + p.x * olcek, y: my + p.y * olcek, olcek, z: p.z };
   }
 
-  // 1) 3D Tel Kafes Küre + Yörünge Halkaları
-  function kureCiz(merkezX, merkezY, yaricap) {
-    let sayac = 0;
-    const enlemSayisi = 10;
-    const boylamSayisi = 18;
+  function biyosferCiz(mx, my, yaricap) {
     const aciY = zaman * 0.28 + fare.x * 1.1;
-    const aciX = 0.25 + fare.y * 0.7 + kaydirmaOrani * 0.8;
+    const aciX = 0.2 + fare.y * 0.7 + kaydirma * 0.6;
+    const nefes = 1 + Math.sin(zaman * 1.8) * 0.06 + fare.hiz * 0.04;
 
-    for (let i = 1; i < enlemSayisi; i++) {
-      const teta = (Math.PI * i) / enlemSayisi;
-      cizim.beginPath();
-      for (let j = 0; j <= boylamSayisi * 2; j++) {
-        const fi = (Math.PI * 2 * j) / (boylamSayisi * 2);
-        const x = yaricap * Math.sin(teta) * Math.cos(fi);
-        const y = yaricap * Math.cos(teta);
-        const z = yaricap * Math.sin(teta) * Math.sin(fi);
-        const p = projekteEt(dondur(x, y, z, aciX, aciY), merkezX, merkezY);
-        if (j === 0) cizim.moveTo(p.x, p.y);
-        else cizim.lineTo(p.x, p.y);
-        sayac++;
+    const izdusumler = hucreler.map((h) => {
+      const dalga = Math.sin(zaman * 2.2 + h.faz + h.teta * 3) * 16;
+      const r = (yaricap + dalga) * nefes;
+      const x = r * Math.sin(h.teta) * Math.cos(h.fi);
+      const y = r * Math.cos(h.teta);
+      const z = r * Math.sin(h.teta) * Math.sin(h.fi);
+      return projekteEt(dondur(x, y, z, aciX, aciY), mx, my);
+    });
+
+    // Canlı sinir ağı bağlantıları
+    for (let i = 0; i < izdusumler.length; i++) {
+      const a = izdusumler[i];
+      for (let j = i + 1; j < izdusumler.length; j++) {
+        const b = izdusumler[j];
+        const mesafe = Math.hypot(a.x - b.x, a.y - b.y);
+        if (mesafe < 68) {
+          const alfa = (1 - mesafe / 68) * 0.26;
+          cizim.beginPath();
+          cizim.moveTo(a.x, a.y);
+          cizim.lineTo(b.x, b.y);
+          cizim.strokeStyle = `rgba(225, 240, 255, ${alfa})`;
+          cizim.lineWidth = 0.75;
+          cizim.stroke();
+        }
       }
-      cizim.strokeStyle = "rgba(255, 255, 255, 0.12)";
-      cizim.lineWidth = 0.8;
-      cizim.stroke();
+
+      const boyut = Math.max(1.1, 2.8 * a.olcek);
+      cizim.beginPath();
+      cizim.arc(a.x, a.y, boyut, 0, Math.PI * 2);
+      cizim.fillStyle = `rgba(255, 255, 255, ${0.35 + a.olcek * 0.55})`;
+      cizim.fill();
     }
 
-    for (let j = 0; j < boylamSayisi; j++) {
-      const fi = (Math.PI * 2 * j) / boylamSayisi;
+    // Dış buzlu atmosfer haleleri
+    [1.18, 1.34].forEach((carpan, idx) => {
       cizim.beginPath();
-      for (let i = 0; i <= 28; i++) {
-        const teta = (Math.PI * i) / 28;
-        const x = yaricap * Math.sin(teta) * Math.cos(fi);
-        const y = yaricap * Math.cos(teta);
-        const z = yaricap * Math.sin(teta) * Math.sin(fi);
-        const p = projekteEt(dondur(x, y, z, aciX, aciY), merkezX, merkezY);
-        if (i === 0) cizim.moveTo(p.x, p.y);
-        else cizim.lineTo(p.x, p.y);
-        sayac++;
-      }
-      cizim.strokeStyle = "rgba(255, 255, 255, 0.11)";
-      cizim.lineWidth = 0.75;
+      cizim.arc(mx, my, yaricap * carpan * nefes, 0, Math.PI * 2);
+      cizim.strokeStyle = idx === 0 ? "rgba(255,255,255,0.14)" : "rgba(200,225,255,0.08)";
+      cizim.lineWidth = 1;
       cizim.stroke();
-    }
+    });
+  }
 
-    // Yörünge Halkaları
-    [1.24, 1.42].forEach((carpan, idx) => {
+  function reaktorCiz(mx, my, yaricap) {
+    const halkalar = 6;
+    for (let h = 0; h < halkalar; h++) {
       cizim.beginPath();
-      const egimX = idx === 0 ? 1.15 : 0.45;
-      const egimZ = idx === 0 ? zaman * 0.25 : -zaman * 0.18;
-      for (let k = 0; k <= 90; k++) {
-        const a = (Math.PI * 2 * k) / 90;
-        const r = yaricap * carpan;
-        const d = dondur(Math.cos(a) * r, Math.sin(a) * r, 0, egimX + fare.y * 0.4, aciY * 0.6, egimZ);
-        const p = projekteEt(d, merkezX, merkezY);
+      const r = yaricap * (0.45 + h * 0.14) * (1 + Math.sin(zaman * 2 + h) * 0.05);
+      const ax = zaman * (0.35 + h * 0.08) + fare.y * 0.8;
+      const ay = zaman * (0.25 - h * 0.05) + fare.x * 1.1;
+      for (let k = 0; k <= 72; k++) {
+        const a = (Math.PI * 2 * k) / 72;
+        const p = projekteEt(dondur(Math.cos(a) * r, Math.sin(a) * r, 0, ax, ay), mx, my);
         if (k === 0) cizim.moveTo(p.x, p.y);
         else cizim.lineTo(p.x, p.y);
-        sayac++;
       }
-      cizim.strokeStyle = idx === 0 ? "rgba(255,255,255,0.34)" : "rgba(255,255,255,0.18)";
-      cizim.lineWidth = idx === 0 ? 1.1 : 0.8;
-      cizim.stroke();
-    });
-
-    return sayac;
-  }
-
-  // 2) İç İçe Geçen 3D Çekirdek / Kuantum Reaktör
-  function reaktorCiz(merkezX, merkezY, temelBoyut) {
-    let sayac = 0;
-    const hiz = 1 + kaydirmaOrani * 2.5;
-    const katmanlar = [
-      { boyut: temelBoyut * 0.45, aciX: zaman * 0.9 * hiz, aciY: zaman * 1.1 * hiz, alfa: 0.75 },
-      { boyut: temelBoyut * 0.72, aciX: -zaman * 0.6 * hiz, aciY: zaman * 0.8 * hiz, alfa: 0.45 }
-    ];
-
-    const koseler = [
-      [-1, -1, -1], [1, -1, -1], [1, 1, -1], [-1, 1, -1],
-      [-1, -1, 1], [1, -1, 1], [1, 1, 1], [-1, 1, 1]
-    ];
-    const kenarlar = [
-      [0,1],[1,2],[2,3],[3,0],
-      [4,5],[5,6],[6,7],[7,4],
-      [0,4],[1,5],[2,6],[3,7]
-    ];
-
-    katmanlar.forEach((kat) => {
-      const nefes = 1 + Math.sin(zaman * 2.2) * 0.08 + kaydirmaOrani * 0.35;
-      const noktalar = koseler.map(([x, y, z]) => {
-        const d = dondur(
-          x * kat.boyut * nefes,
-          y * kat.boyut * nefes,
-          z * kat.boyut * nefes,
-          kat.aciX + fare.y * 0.9,
-          kat.aciY + fare.x * 1.2,
-          zaman * 0.25
-        );
-        sayac++;
-        return projekteEt(d, merkezX, merkezY);
-      });
-
-      cizim.strokeStyle = `rgba(255, 255, 255, ${kat.alfa})`;
+      cizim.strokeStyle = `rgba(255, 255, 255, ${0.14 + (h / halkalar) * 0.35})`;
       cizim.lineWidth = 1.1;
-      kenarlar.forEach(([a, b]) => {
-        cizim.beginPath();
-        cizim.moveTo(noktalar[a].x, noktalar[a].y);
-        cizim.lineTo(noktalar[b].x, noktalar[b].y);
-        cizim.stroke();
-      });
-
-      noktalar.forEach((n) => {
-        cizim.beginPath();
-        cizim.arc(n.x, n.y, Math.max(1.2, 2.5 * n.olcek), 0, Math.PI * 2);
-        cizim.fillStyle = "#ffffff";
-        cizim.fill();
-      });
-    });
-
-    return sayac;
+      cizim.stroke();
+    }
   }
 
-  // 3) Canlı Topografik 3D Dalga Arazisi
-  function araziCiz() {
-    let sayac = 0;
-    const satir = 18;
-    const sutun = 34;
-    const aralikX = genislik / (sutun - 10);
-    const baslangicY = yukseklik * 0.62;
-
+  function dalgaYuzeyiCiz() {
+    const satir = 16;
+    const sutun = 32;
     for (let r = 0; r < satir; r++) {
       cizim.beginPath();
       const derinlik = r / satir;
       for (let c = 0; c < sutun; c++) {
-        const nx = (c - sutun / 2) * aralikX;
+        const x = (c / (sutun - 1)) * genislik;
         const dalga =
-          Math.sin(c * 0.35 + zaman * 1.6) * 18 +
-          Math.cos(r * 0.45 - zaman * 1.2) * 14 +
-          Math.sin((c + r) * 0.22 + fare.x * 3) * 10;
-
-        const olcek = 0.62 + derinlik * 0.72;
-        const x = genislik / 2 + nx * olcek;
-        const y = baslangicY + r * 18 * olcek - dalga * olcek;
-
+          Math.sin(c * 0.38 + zaman * 1.7 + fare.x * 2) * 26 +
+          Math.cos(r * 0.5 - zaman * 1.2) * 18;
+        const y = yukseklik * 0.42 + r * 26 + dalga * (0.5 + derinlik * 0.6);
         if (c === 0) cizim.moveTo(x, y);
         else cizim.lineTo(x, y);
-        sayac++;
       }
-      cizim.strokeStyle = `rgba(255, 255, 255, ${0.04 + derinlik * 0.2})`;
-      cizim.lineWidth = 0.85;
+      cizim.strokeStyle = `rgba(225, 240, 255, ${0.06 + derinlik * 0.28})`;
+      cizim.lineWidth = 1;
       cizim.stroke();
     }
-
-    return sayac;
   }
 
-  // FPS Ölçümü ve Ana Döngü
-  let sonFpsZamani = performance.now();
-  let kareSayisi = 0;
+  // Ana Döngü
+  let sonFps = performance.now();
+  let kare = 0;
 
-  function sahneyiCiz(simdi) {
+  function dongu(simdi) {
     zaman += 0.014;
-    fare.x += (fare.hedefX - fare.x) * 0.06;
-    fare.y += (fare.hedefY - fare.y) * 0.06;
+    const dx = fare.hedefX - fare.x;
+    const dy = fare.hedefY - fare.y;
+    fare.x += dx * 0.06;
+    fare.y += dy * 0.06;
+    fare.hiz = Math.min(2, Math.hypot(dx, dy) * 8);
+
+    // Ambiyans sesinin nefes alması
+    if (sesAcik && ambiyansOsilator1 && sesBaglam) {
+      ambiyansOsilator1.frequency.setTargetAtTime(55 + Math.sin(zaman * 1.4) * 3 + fare.hiz * 8, sesBaglam.currentTime, 0.15);
+    }
 
     cizim.clearRect(0, 0, genislik, yukseklik);
 
-    const merkezX = genislik > 900 ? genislik * 0.68 : genislik * 0.5;
-    const merkezY = genislik > 900 ? yukseklik * 0.48 : yukseklik * 0.42;
-    const temelYaricap = Math.min(genislik, yukseklik) * (genislik > 900 ? 0.27 : 0.32);
+    const mx = genislik > 900 ? genislik * 0.68 : genislik * 0.5;
+    const my = genislik > 900 ? yukseklik * 0.48 : yukseklik * 0.44;
+    const r = Math.min(genislik, yukseklik) * (genislik > 900 ? 0.28 : 0.34);
 
-    let toplamNokta = 0;
+    if (aktifMod === "biyosfer") biyosferCiz(mx, my, r);
+    else if (aktifMod === "reaktor") reaktorCiz(mx, my, r);
+    else dalgaYuzeyiCiz();
 
-    if (aktifMod === "hepsi" || aktifMod === "arazi") {
-      toplamNokta += araziCiz();
-    }
-    if (aktifMod === "hepsi" || aktifMod === "kure") {
-      toplamNokta += kureCiz(merkezX, merkezY, temelYaricap);
-    }
-    if (aktifMod === "hepsi" || aktifMod === "reaktor") {
-      toplamNokta += reaktorCiz(merkezX, merkezY, temelYaricap * 0.68);
-    }
-
-    kareSayisi++;
-    if (simdi - sonFpsZamani >= 600) {
-      const fps = Math.round((kareSayisi * 1000) / (simdi - sonFpsZamani));
+    kare++;
+    if (simdi - sonFps >= 600) {
+      const fps = Math.round((kare * 1000) / (simdi - sonFps));
       if (fpsEl) fpsEl.textContent = `${fps} FPS`;
-      if (noktaEl) noktaEl.textContent = toplamNokta.toLocaleString("tr-TR");
-      kareSayisi = 0;
-      sonFpsZamani = simdi;
+      if (nabizEl) nabizEl.textContent = `${Math.round(70 + fare.hiz * 24 + Math.sin(zaman) * 4)} BPM`;
+      kare = 0;
+      sonFps = simdi;
     }
 
-    requestAnimationFrame(sahneyiCiz);
+    requestAnimationFrame(dongu);
   }
 
-  // Mod Butonları
   modDugmeleri.forEach((btn) => {
     btn.addEventListener("click", () => {
       modDugmeleri.forEach((b) => b.classList.remove("aktif"));
@@ -256,9 +270,9 @@
     fare.hedefY = (e.clientY / window.innerHeight - 0.5) * 2;
   });
   window.addEventListener("scroll", () => {
-    kaydirmaOrani = Math.min(window.scrollY / window.innerHeight, 1);
+    kaydirma = Math.min(window.scrollY / window.innerHeight, 1);
   });
 
   boyutlandir();
-  requestAnimationFrame(sahneyiCiz);
+  requestAnimationFrame(dongu);
 })();
