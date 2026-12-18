@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="logo.svg" alt="Murtz" width="220">
+  <img src="logo.png" alt="Murtz" width="220">
 </p>
 
 # Murtz
