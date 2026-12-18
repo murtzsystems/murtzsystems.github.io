@@ -1,8 +1,8 @@
 :root {
-  --zemin-ana: #050505;
-  --zemin-ikincil: #0d0d0d;
+  --zemin-ana: #030303;
+  --zemin-ikincil: #0a0a0a;
   --yazi-ana: #f5f5f5;
-  --yazi-soluk: #9a9a9a;
+  --yazi-soluk: #949494;
   --cizgi: rgba(255, 255, 255, 0.14);
   --vurgu: #ffffff;
   --yazi-tipi: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
@@ -27,7 +27,7 @@ body {
 }
 
 .ic-kapsayici {
-  width: min(1160px, 90%);
+  width: min(1220px, 90%);
   margin: 0 auto;
 }
 
@@ -38,13 +38,13 @@ body {
   left: 0;
   width: 100%;
   z-index: 100;
-  background: rgba(5, 5, 5, 0.72);
-  backdrop-filter: blur(12px);
+  background: rgba(3, 3, 3, 0.72);
+  backdrop-filter: blur(14px);
   border-bottom: 1px solid var(--cizgi);
 }
 
 .menu-duzen {
-  height: 68px;
+  height: 76px;
   display: flex;
   align-items: center;
   justify-content: space-between;
@@ -53,30 +53,36 @@ body {
 .marka {
   display: inline-flex;
   align-items: center;
-  gap: 10px;
+  gap: 12px;
   color: var(--vurgu);
   text-decoration: none;
-  font-weight: 700;
-  font-size: 1.2rem;
+  font-weight: 800;
+  font-size: 1.3rem;
   letter-spacing: 0.04em;
 }
 
 .marka-logo {
-  height: 28px;
+  height: 44px;
   width: auto;
   display: block;
   object-fit: contain;
+  transition: transform 0.3s ease;
+}
+
+.marka:hover .marka-logo {
+  transform: scale(1.06);
 }
 
 .menu-linkler {
   display: flex;
-  gap: 28px;
+  gap: 32px;
 }
 
 .menu-linkler a {
   color: var(--yazi-soluk);
   text-decoration: none;
   font-size: 0.92rem;
+  letter-spacing: 0.04em;
   transition: color 0.25s ease;
 }
 
@@ -92,6 +98,7 @@ body {
   align-items: center;
   border-bottom: 1px solid var(--cizgi);
   overflow: hidden;
+  background: radial-gradient(circle at 68% 48%, rgba(255, 255, 255, 0.06), transparent 55%);
 }
 
 .arka-tuval {
@@ -102,45 +109,60 @@ body {
   display: block;
 }
 
+/* Teknik HUD Köşe Çizgileri */
+.hud-kose {
+  position: absolute;
+  width: 24px;
+  height: 24px;
+  border-color: rgba(255, 255, 255, 0.32);
+  pointer-events: none;
+  z-index: 3;
+}
+.sol-ust { top: 96px; left: 28px; border-top: 1px solid; border-left: 1px solid; }
+.sag-ust { top: 96px; right: 28px; border-top: 1px solid; border-right: 1px solid; }
+.sol-alt { bottom: 28px; left: 28px; border-bottom: 1px solid; border-left: 1px solid; }
+.sag-alt { bottom: 28px; right: 28px; border-bottom: 1px solid; border-right: 1px solid; }
+
 .giris-icerik {
   position: relative;
-  z-index: 2;
-  padding-top: 68px;
-  max-width: 780px;
+  z-index: 4;
+  padding-top: 76px;
+  max-width: 760px;
 }
 
 .ust-etiket,
 .bolum-etiket {
-  font-size: 0.78rem;
-  letter-spacing: 0.2em;
+  font-size: 0.76rem;
+  letter-spacing: 0.22em;
   color: var(--yazi-soluk);
   margin-bottom: 18px;
 }
 
 .ana-baslik {
-  font-size: clamp(2.8rem, 6.5vw, 5.2rem);
-  line-height: 1.04;
+  font-size: clamp(2.9rem, 6.8vw, 5.4rem);
+  line-height: 1.02;
   font-weight: 800;
   letter-spacing: -0.03em;
   margin-bottom: 24px;
 }
 
 .ana-aciklama {
-  font-size: clamp(1rem, 1.5vw, 1.18rem);
-  color: var(--yazi-soluk);
-  max-width: 600px;
-  margin-bottom: 36px;
+  font-size: clamp(1rem, 1.45vw, 1.16rem);
+  color: rgba(255, 255, 255, 0.72);
+  max-width: 590px;
+  margin-bottom: 34px;
 }
 
 .dugme-grubu {
   display: flex;
   flex-wrap: wrap;
   gap: 14px;
+  margin-bottom: 30px;
 }
 
 .dugme {
   padding: 13px 26px;
-  font-size: 0.94rem;
+  font-size: 0.92rem;
   font-weight: 600;
   text-decoration: none;
   border: 1px solid var(--vurgu);
@@ -157,12 +179,96 @@ body {
 }
 
 .dugme-cerceve {
-  background: transparent;
+  background: rgba(0, 0, 0, 0.45);
   color: var(--vurgu);
 }
 
 .dugme-cerceve:hover {
-  background: rgba(255, 255, 255, 0.08);
+  background: rgba(255, 255, 255, 0.1);
+}
+
+/* 3D Mod Seçici */
+.mod-paneli {
+  display: inline-flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  padding: 6px;
+  border: 1px solid var(--cizgi);
+  background: rgba(0, 0, 0, 0.65);
+  backdrop-filter: blur(8px);
+}
+
+.mod-dugme {
+  background: transparent;
+  color: var(--yazi-soluk);
+  border: 1px solid transparent;
+  padding: 7px 14px;
+  font-size: 0.74rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  cursor: pointer;
+  transition: all 0.22s ease;
+}
+
+.mod-dugme:hover {
+  color: var(--vurgu);
+  border-color: var(--cizgi);
+}
+
+.mod-dugme.aktif {
+  background: var(--vurgu);
+  color: #000;
+}
+
+/* Canlı Telemetri Şeridi */
+.telemetri-serit {
+  background: #070707;
+  border-bottom: 1px solid var(--cizgi);
+  padding: 20px 0;
+}
+
+.telemetri-duzen {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
+  gap: 18px;
+}
+
+.telemetri-oge {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  border-left: 1px solid var(--cizgi);
+  padding-left: 14px;
+}
+
+.telemetri-etiket {
+  font-size: 0.68rem;
+  letter-spacing: 0.16em;
+  color: var(--yazi-soluk);
+}
+
+.telemetri-deger {
+  font-size: 0.94rem;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  color: var(--vurgu);
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.canli-nokta {
+  width: 7px;
+  height: 7px;
+  background: #ffffff;
+  border-radius: 50%;
+  box-shadow: 0 0 10px rgba(255, 255, 255, 0.95);
+  animation: nabiz 1.8s infinite ease-in-out;
+}
+
+@keyframes nabiz {
+  0%, 100% { opacity: 1; transform: scale(1); }
+  50% { opacity: 0.3; transform: scale(0.75); }
 }
 
 /* Bölümler */
@@ -287,11 +393,8 @@ body {
   color: var(--yazi-soluk);
 }
 
-@media (max-width: 640px) {
-  .menu-linkler {
-    gap: 16px;
-  }
-  .bolum {
-    padding: 72px 0;
-  }
+@media (max-width: 720px) {
+  .menu-linkler { gap: 16px; }
+  .hud-kose { display: none; }
+  .bolum { padding: 72px 0; }
 }
