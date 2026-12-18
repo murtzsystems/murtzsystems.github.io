@@ -3,7 +3,7 @@
   --yazi-ana: #f5f7fa;
   --yazi-soluk: rgba(235, 240, 248, 0.68);
   --cam-arka: rgba(255, 255, 255, 0.05);
-  --cam-arka-koyu: rgba(8, 10, 14, 0.58);
+  --cam-arka-koyu: rgba(8, 10, 14, 0.62);
   --cam-cizgi: rgba(255, 255, 255, 0.16);
   --vurgu: #ffffff;
   --yazi-tipi: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
@@ -31,6 +31,45 @@ body {
     #040608;
 }
 
+/* İlk Yükleme (Sistem Uyanış) Sekansı */
+.uyanis-ekrani {
+  position: fixed;
+  inset: 0;
+  z-index: 999;
+  background: #040608;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 18px;
+  transition: opacity 0.6s ease, visibility 0.6s ease;
+}
+
+.uyanis-ekrani.gizli {
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+}
+
+.uyanis-logo {
+  width: min(260px, 60vw);
+  height: auto;
+  color: #ffffff;
+  animation: uyanisParla 0.9s ease forwards;
+}
+
+.uyanis-metin {
+  font-size: 0.72rem;
+  letter-spacing: 0.34em;
+  color: rgba(255, 255, 255, 0.55);
+}
+
+@keyframes uyanisParla {
+  0% { opacity: 0; transform: scale(0.92); filter: blur(6px); }
+  60% { opacity: 1; transform: scale(1.02); filter: blur(0); }
+  100% { opacity: 1; transform: scale(1); }
+}
+
 /* Tam ekran sabit yaşayan 3D biyosfer */
 .arka-tuval {
   position: fixed;
@@ -41,13 +80,49 @@ body {
   pointer-events: none;
 }
 
-/* Ortak Buzlu Cam (Glassmorphism) Sınıfı */
+/* Alt kenar canlı akustik ses dalgası */
+.dalga-tuval {
+  position: fixed;
+  left: 0;
+  bottom: 0;
+  width: 100vw;
+  height: 54px;
+  z-index: 40;
+  pointer-events: none;
+  opacity: 0.75;
+}
+
+/* Ortak Buzlu Cam Sınıfı */
 .cam-panel {
   background: var(--cam-arka);
   backdrop-filter: blur(18px) saturate(135%);
   -webkit-backdrop-filter: blur(18px) saturate(135%);
   border: 1px solid var(--cam-cizgi);
   box-shadow: 0 12px 40px rgba(0, 0, 0, 0.35), inset 0 1px 0 rgba(255, 255, 255, 0.14);
+}
+
+/* Manyetik Cam Kart Işık Takibi */
+.isikli-kart {
+  position: relative;
+  overflow: hidden;
+}
+
+.isikli-kart::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(
+    320px circle at var(--fare-x, 50%) var(--fare-y, 50%),
+    rgba(255, 255, 255, 0.14),
+    transparent 65%
+  );
+  opacity: 0;
+  transition: opacity 0.3s ease;
+  pointer-events: none;
+}
+
+.isikli-kart:hover::before {
+  opacity: 1;
 }
 
 .ic-kapsayici {
@@ -82,16 +157,12 @@ body {
 .marka {
   display: inline-flex;
   align-items: center;
-  gap: 12px;
   color: var(--vurgu);
   text-decoration: none;
-  font-weight: 800;
-  font-size: 1.25rem;
-  letter-spacing: 0.04em;
 }
 
 .marka-logo {
-  height: 36px; /* İstediğin gibi 32px–44px arası ayarlayabilirsin */
+  height: 36px;
   width: auto;
   display: block;
   color: #ffffff;
@@ -325,13 +396,12 @@ body {
 .kart {
   border-radius: 18px;
   padding: 30px;
-  transition: transform 0.3s ease, border-color 0.3s ease, background 0.3s ease;
+  transition: transform 0.3s ease, border-color 0.3s ease;
 }
 
 .kart:hover {
   transform: translateY(-6px);
   border-color: rgba(255, 255, 255, 0.45);
-  background: rgba(255, 255, 255, 0.09);
 }
 
 .kart-no {
@@ -395,7 +465,7 @@ body {
   border-left: none;
   border-right: none;
   border-bottom: none;
-  padding: 56px 0 36px;
+  padding: 56px 0 64px;
   background: var(--cam-arka-koyu);
 }
 
@@ -434,6 +504,102 @@ body {
   padding-top: 22px;
   font-size: 0.82rem;
   color: var(--yazi-soluk);
+}
+
+/* Konsol Açma Butonu */
+.konsol-ac-btn {
+  position: fixed;
+  right: 22px;
+  bottom: 22px;
+  z-index: 120;
+  width: 44px;
+  height: 44px;
+  border-radius: 12px;
+  color: #ffffff;
+  font-family: monospace;
+  font-size: 1.1rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: transform 0.25s ease, background 0.25s ease;
+}
+
+.konsol-ac-btn:hover {
+  transform: scale(1.08);
+  background: rgba(255, 255, 255, 0.14);
+}
+
+/* Etkileşimli Komut Konsolu */
+.konsol-paneli {
+  position: fixed;
+  right: 22px;
+  bottom: 78px;
+  width: min(390px, 90vw);
+  border-radius: 16px;
+  z-index: 130;
+  overflow: hidden;
+  background: rgba(6, 8, 12, 0.82);
+  opacity: 0;
+  transform: translateY(16px);
+  pointer-events: none;
+  transition: opacity 0.25s ease, transform 0.25s ease;
+}
+
+.konsol-paneli.acik {
+  opacity: 1;
+  transform: translateY(0);
+  pointer-events: auto;
+}
+
+.konsol-ust {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 14px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+  font-size: 0.72rem;
+  letter-spacing: 0.14em;
+  color: var(--yazi-soluk);
+}
+
+.konsol-kapat {
+  background: none;
+  border: none;
+  color: #ffffff;
+  font-size: 1.2rem;
+  cursor: pointer;
+}
+
+.konsol-cikti {
+  height: 170px;
+  overflow-y: auto;
+  padding: 12px 14px;
+  font-family: monospace;
+  font-size: 0.8rem;
+  line-height: 1.5;
+  color: #e6ecf5;
+}
+
+.sistem-satiri {
+  color: rgba(255, 255, 255, 0.65);
+}
+
+.konsol-girdi-alani {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 14px;
+  border-top: 1px solid rgba(255, 255, 255, 0.12);
+  font-family: monospace;
+}
+
+.konsol-girdi-alani input {
+  width: 100%;
+  background: transparent;
+  border: none;
+  outline: none;
+  color: #ffffff;
+  font-family: monospace;
+  font-size: 0.85rem;
 }
 
 @media (max-width: 820px) {
