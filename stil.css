@@ -608,3 +608,51 @@ body {
   .akis-cizgi { width: 1px; height: 24px; margin: 0 auto; }
   .bolum { padding: 72px 0; }
 }
+/* Açılış ekranındaki Murtz lalesi */
+.uyanis-lale {
+  width: 88px;
+  height: auto;
+  opacity: 0.92;
+  filter: drop-shadow(0 0 24px rgba(255, 255, 255, 0.25));
+  animation: laleNefes 1.4s ease-in-out infinite alternate;
+}
+
+/* 3D Biyosferin arkasındaki silik Murtz lale mührü */
+.arka-lale-muhur {
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  width: min(46vw, 420px);
+  height: auto;
+  transform: translate(-50%, -50%);
+  opacity: 0.05;
+  pointer-events: none;
+  z-index: 0;
+  animation: laleNefes 4.5s ease-in-out infinite alternate;
+}
+
+@keyframes laleNefes {
+  from {
+    transform: translate(-50%, -50%) scale(0.96);
+    opacity: 0.035;
+  }
+  to {
+    transform: translate(-50%, -50%) scale(1.04);
+    opacity: 0.075;
+  }
+}
+
+.uyanis-lale {
+  animation: uyanisLaleNefes 1.4s ease-in-out infinite alternate;
+}
+
+@keyframes uyanisLaleNefes {
+  from {
+    transform: scale(0.94);
+    opacity: 0.72;
+  }
+  to {
+    transform: scale(1.05);
+    opacity: 1;
+  }
+}
