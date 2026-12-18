@@ -91,15 +91,15 @@ body {
 }
 
 .marka-logo {
-  height: 40px;
+  height: 36px; /* İstediğin gibi 32px–44px arası ayarlayabilirsin */
   width: auto;
   display: block;
-  object-fit: contain;
+  color: #ffffff;
   transition: transform 0.3s ease;
 }
 
 .marka:hover .marka-logo {
-  transform: scale(1.07);
+  transform: scale(1.05);
 }
 
 .menu-linkler {
