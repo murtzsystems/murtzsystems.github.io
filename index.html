@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Murtz — Hafif Çekirdek ve Sistem Mimarisi</title>
+  <title>Murtz — Hafif Çekirdek ve İleri Sistem Mimarisi</title>
   <link rel="stylesheet" href="stil.css" />
 </head>
 <body>
@@ -12,33 +12,75 @@
   <header class="ust-cubuk">
     <div class="ic-kapsayici menu-duzen">
       <a href="#giris" class="marka">
-        <img src="logo.svg" alt="Murtz Logo" class="marka-logo" />
+        <img src="logo.png" alt="Murtz Logo" class="marka-logo" />
         <span class="marka-ad">Murtz</span>
       </a>
       <nav class="menu-linkler">
         <a href="#vizyon">Vizyon</a>
-        <a href="#projeler">Projeler</a>
+        <a href="#projeler">Çekirdek</a>
         <a href="#iletisim">İletişim</a>
       </nav>
     </div>
   </header>
 
-  <!-- Tam Ekran Etkileşimli Giriş (Hero) -->
+  <!-- Tam Ekran 3D Etkileşimli Giriş (Hero) -->
   <section id="giris" class="giris-alani">
     <canvas id="tuval-sahne" class="arka-tuval"></canvas>
+
+    <!-- İnce Teknik Çerçeve (HUD Köşe Çizgileri) -->
+    <div class="hud-kose sol-ust"></div>
+    <div class="hud-kose sag-ust"></div>
+    <div class="hud-kose sol-alt"></div>
+    <div class="hud-kose sag-alt"></div>
+
     <div class="ic-kapsayici giris-icerik">
-      <p class="ust-etiket">SIFIR BAĞIMLILIK &bull; YERLİ MİMARİ</p>
+      <p class="ust-etiket">SIFIR BAĞIMLILIK &bull; SAF MATEMATİK &bull; YERLİ ÇEKİRDEK</p>
       <h1 class="ana-baslik">Ağır Görünür.<br />Kuş Gibi Çalışır.</h1>
       <p class="ana-aciklama">
-        Harici kütüphanelere ve şişkin altyapılara mahkûm olmadan, saf matematik ve
-        Türkçe odaklı çekirdek mimarisiyle geleceğin hafif sistemlerini inşa ediyoruz.
+        Harici 3D kütüphanelere ve şişkin altyapılara mahkûm olmadan; küre, çekirdek reaktör ve
+        topografik arazi simülasyonlarını tek bir Türkçe çekirdek motorda çalıştırıyoruz.
       </p>
+
       <div class="dugme-grubu">
-        <a href="#projeler" class="dugme dugme-ana">Çalışmaları İncele</a>
-        <a href="#vizyon" class="dugme dugme-cerceve">Mimariyi Keşfet</a>
+        <a href="#projeler" class="dugme dugme-ana">Sistemi İncele</a>
+        <a href="#vizyon" class="dugme dugme-cerceve">Mimari İlkeler</a>
+      </div>
+
+      <!-- 3D Sahne Mod Seçici -->
+      <div class="mod-paneli" role="group" aria-label="3D Sahne Modu">
+        <button class="mod-dugme aktif" data-mod="hepsi">TÜMÜ</button>
+        <button class="mod-dugme" data-mod="kure">01 / KÜRE</button>
+        <button class="mod-dugme" data-mod="reaktor">02 / REAKTÖR</button>
+        <button class="mod-dugme" data-mod="arazi">03 / ARAZİ</button>
       </div>
     </div>
   </section>
+
+  <!-- Canlı Sistem Telemetri Şeridi -->
+  <div class="telemetri-serit">
+    <div class="ic-kapsayici telemetri-duzen">
+      <div class="telemetri-oge">
+        <span class="telemetri-etiket">ÇEKİRDEK DURUMU</span>
+        <span class="telemetri-deger"><span class="canli-nokta"></span> AKTİF</span>
+      </div>
+      <div class="telemetri-oge">
+        <span class="telemetri-etiket">HARİCİ KÜTÜPHANE</span>
+        <span class="telemetri-deger">0 KB</span>
+      </div>
+      <div class="telemetri-oge">
+        <span class="telemetri-etiket">KARE HIZI</span>
+        <span class="telemetri-deger" id="fps-gosterge">-- FPS</span>
+      </div>
+      <div class="telemetri-oge">
+        <span class="telemetri-etiket">HESAPLANAN NOKTA</span>
+        <span class="telemetri-deger" id="nokta-gosterge">--</span>
+      </div>
+      <div class="telemetri-oge">
+        <span class="telemetri-etiket">MİMARİ</span>
+        <span class="telemetri-deger">TÜRKÇE / 16 İSTEM</span>
+      </div>
+    </div>
+  </div>
 
   <!-- Vizyon / İlkeler Bölümü -->
   <section id="vizyon" class="bolum">
@@ -49,17 +91,17 @@
         <article class="kart">
           <span class="kart-no">01</span>
           <h3>Sıfır Kütüphane</h3>
-          <p>Dışarıdan çekilen megabaytlarca ağır paket yok. Tüm görsel ve mantıksal yük saf çekirdek kodda çözülür.</p>
+          <p>Three.js veya Bootstrap gibi megabaytlarca ağır paket yok. Tüm 3D projeksiyon ve derinlik hesaplamaları saf çekirdek kodla çözülür.</p>
         </article>
         <article class="kart">
           <span class="kart-no">02</span>
           <h3>Türkçe Çekirdek</h3>
-          <p>İngilizce kalıplara bağımlı kalmadan, yerli ve okunabilir bir komut yapısıyla sürdürülebilir sistemler üretilir.</p>
+          <p>İngilizce kalıplara bağımlı kalmadan, yerli ve okunabilir bir komut yapısıyla sürdürülebilir ve denetlenebilir sistemler üretilir.</p>
         </article>
         <article class="kart">
           <span class="kart-no">03</span>
           <h3>Yüksek Verim</h3>
-          <p>Zayıf cihazlarda bile akıcı çalışan, statik sunucularda (GitHub Pages dâhil) saniyenin kesrinde açılan mimari.</p>
+          <p>Zayıf donanımlarda bile akıcı çalışan, statik sunucularda (GitHub Pages dâhil) saniyenin kesrinde açılan ağır görünüşlü hafif mimari.</p>
         </article>
       </div>
     </div>
@@ -68,16 +110,16 @@
   <!-- Projeler Bölümü -->
   <section id="projeler" class="bolum bolum-koyu">
     <div class="ic-kapsayici">
-      <p class="bolum-etiket">02 / ÇEKİRDEK ÇALIŞMALAR</p>
+      <p class="bolum-etiket">02 / ÇEKİRDEK SİSTEMLER</p>
       <h2 class="bolum-baslik">Aktif Geliştirme Alanları</h2>
       <div class="iki-sutun">
         <article class="proje-karti">
           <div class="proje-ust">
-            <span class="durum-etiket">ÇEKİRDEK</span>
+            <span class="durum-etiket">ÇEKİRDEK MOTOR</span>
             <span class="yil">2026</span>
           </div>
-          <h3>Murtz Çekirdek Motoru</h3>
-          <p>16 istemlik patent mimarisine dayalı, donanım kaynaklarını minimumda tutarak karmaşık animasyon ve sahneleri çalıştıran hafif motor.</p>
+          <h3>Murtz 3D Matematik Motoru</h3>
+          <p>16 istemlik patent mimarisine dayalı; tel kafes küre, dönen çekirdek reaktör ve akıcı topografik araziyi harici bağımlılık olmadan işleyen hafif motor.</p>
         </article>
         <article class="proje-karti">
           <div class="proje-ust">
@@ -85,7 +127,7 @@
             <span class="yil">2026</span>
           </div>
           <h3>Türkçe Kod Yorumlayıcı</h3>
-          <p>Geliştiricinin tamamen Türkçe düşünerek web ve sistem arayüzleri tasarlamasını sağlayan sıfır bağımlılıklı çevirici katman.</p>
+          <p>Geliştiricinin tamamen Türkçe düşünerek web, arayüz ve sistem çekirdekleri tasarlamasını sağlayan sıfır bağımlılıklı çevirici katman.</p>
         </article>
       </div>
     </div>
@@ -96,7 +138,7 @@
     <div class="ic-kapsayici alt-duzen">
       <div>
         <div class="marka">
-          <img src="logo.svg" alt="Murtz Logo" class="marka-logo" />
+          <img src="logo.png" alt="Murtz Logo" class="marka-logo" />
           <span class="marka-ad">Murtz</span>
         </div>
         <p class="alt-metin">Hafif çekirdek ve yerli yazılım mimarisi.</p>
