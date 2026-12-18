@@ -1,91 +1,116 @@
 <!DOCTYPE html>
 <html lang="tr">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Murtz</title>
-  <meta name="description" content="Murtz — Kendi mimarimiz, sade tasarım, sağlam temel.">
-  <link rel="icon" type="image/svg+xml" href="logo.svg">
-  <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Murtz — Hafif Çekirdek ve Sistem Mimarisi</title>
+  <link rel="stylesheet" href="stil.css" />
 </head>
 <body>
-  <header>
-    <a href="#" class="logo">
-      <img src="logo.svg" alt="MURTZ">
-    </a>
-    <nav>
-      <a href="#hakkinda">Hakkında</a>
-      <a href="#yaklasim">Yaklaşım</a>
-      <a href="#calismalar">Çalışmalar</a>
-      <a href="#iletisim">İletişim</a>
-    </nav>
+
+  <!-- Sabit Üst Menü -->
+  <header class="ust-cubuk">
+    <div class="ic-kapsayici menu-duzen">
+      <a href="#giris" class="marka">
+        <span class="marka-nokta"></span>
+        <span class="marka-ad">Murtz</span>
+      </a>
+      <nav class="menu-linkler">
+        <a href="#vizyon">Vizyon</a>
+        <a href="#projeler">Projeler</a>
+        <a href="#iletisim">İletişim</a>
+      </nav>
+    </div>
   </header>
 
-  <main>
-    <section class="hero">
-      <h1>Murtz</h1>
-      <p>Kendi mimarimiz, sade tasarım, sağlam temel.</p>
-      <div class="hero-links">
-        <a href="#calismalar" class="btn-ana">Çalışmalar</a>
-        <a href="#iletisim" class="btn-ikinci">İletişim</a>
-      </div>
-    </section>
-
-    <section id="hakkinda" class="bolum">
-      <h2>Hakkında</h2>
-      <p>
-        12 Aralık 2026'da temelleri atılan Murtz; gereksiz katmanlardan arındırılmış,
-        hafif, güvenli ve sürdürülebilir yazılım mimarileri geliştiren bağımsız bir
-        teknoloji girişimidir.
+  <!-- Tam Ekran Etkileşimli Giriş (Hero) -->
+  <section id="giris" class="giris-alani">
+    <canvas id="tuval-sahne" class="arka-tuval"></canvas>
+    <div class="ic-kapsayici giris-icerik">
+      <p class="ust-etiket">SIFIR BAĞIMLILIK &bull; YERLİ MİMARİ</p>
+      <h1 class="ana-baslik">Ağır Görünür.<br />Kuş Gibi Çalışır.</h1>
+      <p class="ana-aciklama">
+        Harici kütüphanelere ve şişkin altyapılara mahkûm olmadan, saf matematik ve
+        Türkçe odaklı çekirdek mimarisiyle geleceğin hafif sistemlerini inşa ediyoruz.
       </p>
-    </section>
-
-    <section id="yaklasim" class="bolum">
-      <h2>Yaklaşım</h2>
-      <div class="izgara">
-        <div class="kart">
-          <h3>Bağımsız Mimari</h3>
-          <p>Dışa bağımlılığı en aza indiren, kontrolü tamamen üreticisinde kalan özgün yazılım yapıları.</p>
-        </div>
-        <div class="kart">
-          <h3>Yalınlık</h3>
-          <p>Şişkin arayüzler ve gereksiz kütüphaneler yerine hızlı, sade ve amacına odaklı çözümler.</p>
-        </div>
-        <div class="kart">
-          <h3>Sahiplik ve Güven</h3>
-          <p>Temiz kod, sağlam güvenlik prensipleri ve uzun vadeli fikri mülkiyet bilinciyle inşa edilen ürünler.</p>
-        </div>
+      <div class="dugme-grubu">
+        <a href="#projeler" class="dugme dugme-ana">Çalışmaları İncele</a>
+        <a href="#vizyon" class="dugme dugme-cerceve">Mimariyi Keşfet</a>
       </div>
-    </section>
+    </div>
+  </section>
 
-    <section id="calismalar" class="bolum">
-      <h2>Çalışmalar</h2>
-      <div class="izgara iki-sutun">
-        <div class="kart">
-          <span class="etiket">Ar-Ge / Geliştirme</span>
-          <h3>Özgün Yazılım Mimarisi</h3>
-          <p>Hafif ve modüler yeni nesil kod yapısı üzerine yürütülen çekirdek geliştirme çalışmaları.</p>
-        </div>
-        <div class="kart">
-          <span class="etiket">Platform</span>
-          <h3>Murtz Dijital Altyapısı</h3>
-          <p>Tüm ürün ve servislerin tek çatı altında toplanacağı sade web ve servis ekosistemi.</p>
-        </div>
+  <!-- Vizyon / İlkeler Bölümü -->
+  <section id="vizyon" class="bolum">
+    <div class="ic-kapsayici">
+      <p class="bolum-etiket">01 / MİMARİ İLKELER</p>
+      <h2 class="bolum-baslik">Mühendislikte Yeni Bir Denge</h2>
+      <div class="uc-sutun">
+        <article class="kart">
+          <span class="kart-no">01</span>
+          <h3>Sıfır Kütüphane</h3>
+          <p>Dışarıdan çekilen megabaytlarca ağır paket yok. Tüm görsel ve mantıksal yük saf çekirdek kodda çözülür.</p>
+        </article>
+        <article class="kart">
+          <span class="kart-no">02</span>
+          <h3>Türkçe Çekirdek</h3>
+          <p>İngilizce kalıplara bağımlı kalmadan, yerli ve okunabilir bir komut yapısıyla sürdürülebilir sistemler üretilir.</p>
+        </article>
+        <article class="kart">
+          <span class="kart-no">03</span>
+          <h3>Yüksek Verim</h3>
+          <p>Zayıf cihazlarda bile akıcı çalışan, statik sunucularda (GitHub Pages dâhil) saniyenin kesrinde açılan mimari.</p>
+        </article>
       </div>
-    </section>
+    </div>
+  </section>
 
-    <section id="iletisim" class="bolum">
-      <h2>İletişim</h2>
-      <p>Proje, iş birliği ve iletişim için:</p>
-      <div class="iletisim-satir">
-        <a href="mailto:info@murtz.com.tr">info@murtz.com.tr</a>
+  <!-- Projeler Bölümü -->
+  <section id="projeler" class="bolum bolum-koyu">
+    <div class="ic-kapsayici">
+      <p class="bolum-etiket">02 / ÇEKİRDEK ÇALIŞMALAR</p>
+      <h2 class="bolum-baslik">Aktif Geliştirme Alanları</h2>
+      <div class="iki-sutun">
+        <article class="proje-karti">
+          <div class="proje-ust">
+            <span class="durum-etiket">ÇEKİRDEK</span>
+            <span class="yil">2026</span>
+          </div>
+          <h3>Murtz Çekirdek Motoru</h3>
+          <p>16 istemlik patent mimarisine dayalı, donanım kaynaklarını minimumda tutarak karmaşık animasyon ve sahneleri çalıştıran hafif motor.</p>
+        </article>
+        <article class="proje-karti">
+          <div class="proje-ust">
+            <span class="durum-etiket">DİL KATMANI</span>
+            <span class="yil">2026</span>
+          </div>
+          <h3>Türkçe Kod Yorumlayıcı</h3>
+          <p>Geliştiricinin tamamen Türkçe düşünerek web ve sistem arayüzleri tasarlamasını sağlayan sıfır bağımlılıklı çevirici katman.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- İletişim / Alt Bilgi -->
+  <footer id="iletisim" class="alt-bolum">
+    <div class="ic-kapsayici alt-duzen">
+      <div>
+        <div class="marka">
+          <span class="marka-nokta"></span>
+          <span class="marka-ad">Murtz</span>
+        </div>
+        <p class="alt-metin">Hafif çekirdek ve yerli yazılım mimarisi.</p>
+      </div>
+      <div class="alt-linkler">
         <a href="https://github.com/murtzsystems" target="_blank" rel="noopener">GitHub</a>
+        <a href="mailto:info@murtz.com.tr">E-posta</a>
       </div>
-    </section>
-  </main>
-
-  <footer>
-    <p>&copy; 2026 Murtz. Tüm hakları saklıdır.</p>
+    </div>
+    <div class="ic-kapsayici telif">
+      &copy; 2026 Murtz. Tüm hakları saklıdır.
+    </div>
   </footer>
+
+  <script src="motor.js"></script>
 </body>
 </html>
