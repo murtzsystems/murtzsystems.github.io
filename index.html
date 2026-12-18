@@ -3,65 +3,63 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Murtz — Hafif Çekirdek ve İleri Sistem Mimarisi</title>
+  <title>Murtz — Canlı Sistem ve Mühendislik Mimarisi</title>
   <link rel="stylesheet" href="stil.css" />
 </head>
 <body>
 
-  <!-- Sabit Üst Menü -->
-  <header class="ust-cubuk">
+  <!-- Tam Ekran Yaşayan 3D Biyosfer Tuvali -->
+  <canvas id="biyosfer-tuval" class="arka-tuval"></canvas>
+
+  <!-- Sabit Buzlu Cam Üst Menü -->
+  <header class="ust-cubuk cam-panel">
     <div class="ic-kapsayici menu-duzen">
       <a href="#giris" class="marka">
         <img src="logo.png" alt="Murtz Logo" class="marka-logo" />
         <span class="marka-ad">Murtz</span>
       </a>
       <nav class="menu-linkler">
-        <a href="#vizyon">Vizyon</a>
-        <a href="#projeler">Çekirdek</a>
+        <a href="#alanlar">Yetkinlikler</a>
+        <a href="#akis">Mimari</a>
         <a href="#iletisim">İletişim</a>
       </nav>
+      <button id="ses-dugmesi" class="ses-dugme" aria-pressed="false">
+        <span class="ses-isik"></span>
+        <span id="ses-metin">Ses: Kapalı</span>
+      </button>
     </div>
   </header>
 
-  <!-- Tam Ekran 3D Etkileşimli Giriş (Hero) -->
+  <!-- Giriş (Hero) Alanı -->
   <section id="giris" class="giris-alani">
-    <canvas id="tuval-sahne" class="arka-tuval"></canvas>
-
-    <!-- İnce Teknik Çerçeve (HUD Köşe Çizgileri) -->
-    <div class="hud-kose sol-ust"></div>
-    <div class="hud-kose sag-ust"></div>
-    <div class="hud-kose sol-alt"></div>
-    <div class="hud-kose sag-alt"></div>
-
     <div class="ic-kapsayici giris-icerik">
-      <p class="ust-etiket">SIFIR BAĞIMLILIK &bull; SAF MATEMATİK &bull; YERLİ ÇEKİRDEK</p>
-      <h1 class="ana-baslik">Ağır Görünür.<br />Kuş Gibi Çalışır.</h1>
+      <p class="ust-etiket">CANLI SİSTEM MİMARİSİ &bull; SIFIR BAĞIMLILIK</p>
+      <h1 class="ana-baslik">Nefes Alan.<br />Tepki Veren.<br />Hafif.</h1>
       <p class="ana-aciklama">
-        Harici 3D kütüphanelere ve şişkin altyapılara mahkûm olmadan; küre, çekirdek reaktör ve
-        topografik arazi simülasyonlarını tek bir Türkçe çekirdek motorda çalıştırıyoruz.
+        Harici kütüphaneler olmadan; gerçek zamanlı 3D geometri, organik hareket
+        ve anlık akustik tepkiyi tek bir hafif çekirdekte birleştiren mühendislik vitrini.
       </p>
 
       <div class="dugme-grubu">
-        <a href="#projeler" class="dugme dugme-ana">Sistemi İncele</a>
-        <a href="#vizyon" class="dugme dugme-cerceve">Mimari İlkeler</a>
+        <a href="#alanlar" class="dugme dugme-ana tepki-sesi">Sistemi Keşfet</a>
+        <a href="#akis" class="dugme dugme-cam tepki-sesi">Mimari Akış</a>
       </div>
 
-      <!-- 3D Sahne Mod Seçici -->
-      <div class="mod-paneli" role="group" aria-label="3D Sahne Modu">
-        <button class="mod-dugme aktif" data-mod="hepsi">TÜMÜ</button>
-        <button class="mod-dugme" data-mod="kure">01 / KÜRE</button>
-        <button class="mod-dugme" data-mod="reaktor">02 / REAKTÖR</button>
-        <button class="mod-dugme" data-mod="arazi">03 / ARAZİ</button>
+      <!-- Biyosfer Canlılık Kontrolleri -->
+      <div class="kontrol-paneli cam-panel">
+        <button class="mod-dugme aktif tepki-sesi" data-mod="biyosfer">01 / BİYOSFER</button>
+        <button class="mod-dugme tepki-sesi" data-mod="reaktor">02 / ÇEKİRDEK</button>
+        <button class="mod-dugme tepki-sesi" data-mod="dalga">03 / YÜZEY</button>
       </div>
     </div>
   </section>
 
   <!-- Canlı Sistem Telemetri Şeridi -->
-  <div class="telemetri-serit">
+  <div class="telemetri-serit cam-panel">
     <div class="ic-kapsayici telemetri-duzen">
       <div class="telemetri-oge">
-        <span class="telemetri-etiket">ÇEKİRDEK DURUMU</span>
-        <span class="telemetri-deger"><span class="canli-nokta"></span> AKTİF</span>
+        <span class="telemetri-etiket">ORGANİZMA DURUMU</span>
+        <span class="telemetri-deger"><span class="canli-nokta"></span> CANLI</span>
       </div>
       <div class="telemetri-oge">
         <span class="telemetri-etiket">HARİCİ KÜTÜPHANE</span>
@@ -72,80 +70,82 @@
         <span class="telemetri-deger" id="fps-gosterge">-- FPS</span>
       </div>
       <div class="telemetri-oge">
-        <span class="telemetri-etiket">HESAPLANAN NOKTA</span>
-        <span class="telemetri-deger" id="nokta-gosterge">--</span>
-      </div>
-      <div class="telemetri-oge">
-        <span class="telemetri-etiket">MİMARİ</span>
-        <span class="telemetri-deger">TÜRKÇE / 16 İSTEM</span>
+        <span class="telemetri-etiket">NABIZ / HAREKET</span>
+        <span class="telemetri-deger" id="nabiz-gosterge">72 BPM</span>
       </div>
     </div>
   </div>
 
-  <!-- Vizyon / İlkeler Bölümü -->
-  <section id="vizyon" class="bolum">
+  <!-- Mühendislik Yetkinlikleri -->
+  <section id="alanlar" class="bolum">
     <div class="ic-kapsayici">
-      <p class="bolum-etiket">01 / MİMARİ İLKELER</p>
-      <h2 class="bolum-baslik">Mühendislikte Yeni Bir Denge</h2>
-      <div class="uc-sutun">
-        <article class="kart">
+      <p class="bolum-etiket">01 / FAALİYET ALANLARI</p>
+      <h2 class="bolum-baslik">Mühendislik Disiplinleri</h2>
+      <div class="dort-sutun">
+        <article class="kart cam-panel tepki-sesi">
           <span class="kart-no">01</span>
-          <h3>Sıfır Kütüphane</h3>
-          <p>Three.js veya Bootstrap gibi megabaytlarca ağır paket yok. Tüm 3D projeksiyon ve derinlik hesaplamaları saf çekirdek kodla çözülür.</p>
+          <h3>Sistem Mimarisi</h3>
+          <p>En düşük donanım kaynağıyla en yüksek kararlılığı sağlayan, yalın ve ölçeklenebilir temel yapılar.</p>
         </article>
-        <article class="kart">
+        <article class="kart cam-panel tepki-sesi">
           <span class="kart-no">02</span>
-          <h3>Türkçe Çekirdek</h3>
-          <p>İngilizce kalıplara bağımlı kalmadan, yerli ve okunabilir bir komut yapısıyla sürdürülebilir ve denetlenebilir sistemler üretilir.</p>
+          <h3>3D Görselleştirme</h3>
+          <p>Harici motorlara ihtiyaç duymadan saf matematikle ekran kartında akıcı çalışan etkileşimli sahneler.</p>
         </article>
-        <article class="kart">
+        <article class="kart cam-panel tepki-sesi">
           <span class="kart-no">03</span>
-          <h3>Yüksek Verim</h3>
-          <p>Zayıf donanımlarda bile akıcı çalışan, statik sunucularda (GitHub Pages dâhil) saniyenin kesrinde açılan ağır görünüşlü hafif mimari.</p>
+          <h3>Akustik Etkileşim</h3>
+          <p>Dosya indirmeden anlık olarak üretilen, kullanıcı hareketlerine tepki veren düşük gecikmeli ses katmanı.</p>
+        </article>
+        <article class="kart cam-panel tepki-sesi">
+          <span class="kart-no">04</span>
+          <h3>Arayüz Mühendisliği</h3>
+          <p>Yüksek kontrastlı, buzlu cam derinlikli ve her ekran boyutunda kusursuz hizalanan modern vitrinler.</p>
         </article>
       </div>
     </div>
   </section>
 
-  <!-- Projeler Bölümü -->
-  <section id="projeler" class="bolum bolum-koyu">
+  <!-- Mimari Akış Şeması -->
+  <section id="akis" class="bolum">
     <div class="ic-kapsayici">
-      <p class="bolum-etiket">02 / ÇEKİRDEK SİSTEMLER</p>
-      <h2 class="bolum-baslik">Aktif Geliştirme Alanları</h2>
-      <div class="iki-sutun">
-        <article class="proje-karti">
-          <div class="proje-ust">
-            <span class="durum-etiket">ÇEKİRDEK MOTOR</span>
-            <span class="yil">2026</span>
-          </div>
-          <h3>Murtz 3D Matematik Motoru</h3>
-          <p>16 istemlik patent mimarisine dayalı; tel kafes küre, dönen çekirdek reaktör ve akıcı topografik araziyi harici bağımlılık olmadan işleyen hafif motor.</p>
-        </article>
-        <article class="proje-karti">
-          <div class="proje-ust">
-            <span class="durum-etiket">DİL KATMANI</span>
-            <span class="yil">2026</span>
-          </div>
-          <h3>Türkçe Kod Yorumlayıcı</h3>
-          <p>Geliştiricinin tamamen Türkçe düşünerek web, arayüz ve sistem çekirdekleri tasarlamasını sağlayan sıfır bağımlılıklı çevirici katman.</p>
-        </article>
+      <p class="bolum-etiket">02 / ÇALIŞMA MANTIĞI</p>
+      <h2 class="bolum-baslik">Canlı Tepki Döngüsü</h2>
+      <div class="akis-duzen">
+        <div class="akis-kutu cam-panel tepki-sesi">
+          <span class="akis-adim">GİRDİ</span>
+          <h3>Çevre ve Hareket</h3>
+          <p>Fare, dokunma, kaydırma ve ekran boyutu verileri milisaniyeler içinde algılanır.</p>
+        </div>
+        <div class="akis-cizgi"></div>
+        <div class="akis-kutu cam-panel tepki-sesi">
+          <span class="akis-adim">İŞLEME</span>
+          <h3>Hafif Çekirdek</h3>
+          <p>Tüm 3D projeksiyon, dalga fiziği ve frekans değerleri sıfır kütüphaneyle hesaplanır.</p>
+        </div>
+        <div class="akis-cizgi"></div>
+        <div class="akis-kutu cam-panel tepki-sesi">
+          <span class="akis-adim">ÇIKTI</span>
+          <h3>Görüntü ve Ses</h3>
+          <p>Organizma nefes alır, ışık kırılır, ses frekansı harekete göre gerçek zamanlı değişir.</p>
+        </div>
       </div>
     </div>
   </section>
 
-  <!-- İletişim / Alt Bilgi -->
-  <footer id="iletisim" class="alt-bolum">
+  <!-- Alt Bilgi / İletişim -->
+  <footer id="iletisim" class="alt-bolum cam-panel">
     <div class="ic-kapsayici alt-duzen">
       <div>
         <div class="marka">
           <img src="logo.png" alt="Murtz Logo" class="marka-logo" />
           <span class="marka-ad">Murtz</span>
         </div>
-        <p class="alt-metin">Hafif çekirdek ve yerli yazılım mimarisi.</p>
+        <p class="alt-metin">Hafif çekirdek ve canlı sistem mimarisi.</p>
       </div>
       <div class="alt-linkler">
-        <a href="https://github.com/murtzsystems" target="_blank" rel="noopener">GitHub</a>
-        <a href="mailto:info@murtz.com.tr">E-posta</a>
+        <a href="https://github.com/murtzsystems" target="_blank" rel="noopener" class="tepki-sesi">GitHub</a>
+        <a href="mailto:info@murtz.com.tr" class="tepki-sesi">E-posta</a>
       </div>
     </div>
     <div class="ic-kapsayici telif">
