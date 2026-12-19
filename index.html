@@ -12,7 +12,7 @@
   -->
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Murtz — Canlı Sistem ve Mühendislik Mimarisi</title>
+  <title>Murtz</title>
   <meta name="description" content="Sıfır bağımlılık felsefesiyle geliştirilen canlı sistem mimarisi, 3D mühendislik simülasyonları ve dijital vitrin." />
   <meta name="theme-color" content="#040608" />
 
@@ -298,5 +298,11 @@
   <div id="bildirim-kutu" class="bildirim-kutu gizli" role="status" aria-live="polite"></div>
 
   <script src="motor.js"></script>
+  <script>
+    setTimeout(function () {
+      var u = document.getElementById("uyanis-ekrani");
+      if (u) u.classList.add("kapandi");
+    }, 1500);
+  </script>
 </body>
 </html>
