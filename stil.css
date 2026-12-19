@@ -854,3 +854,27 @@ body.vitrin-modu .alt-bilgi {
   .telemetri-seridi { font-size: 10px; gap: 7px; }
   .kontrol-paneli { right: 10px; left: 10px; width: auto; }
 }
+/* ==================== PERFORMANS & SERİN ÇALIŞMA (OPTİMİZASYON) ==================== */
+.cam-kart,
+.mod-dugme,
+.sosyal-kutu,
+.telemetri-seridi {
+  backdrop-filter: blur(6px) !important;
+  -webkit-backdrop-filter: blur(6px) !important;
+}
+
+.ust-cubuk {
+  backdrop-filter: blur(10px) !important;
+  -webkit-backdrop-filter: blur(10px) !important;
+}
+
+@media (max-width: 780px) {
+  /* Telefonda GPU'yu hiç yormasın, pil dostu olsun */
+  .cam-kart,
+  .mod-dugme,
+  .sosyal-kutu {
+    backdrop-filter: none !important;
+    -webkit-backdrop-filter: none !important;
+    background: rgba(12, 16, 22, 0.78) !important;
+  }
+}
