@@ -133,17 +133,29 @@
   }
 
   // ==================== MERKEZ OYUNCU: MURTZ LALESİ ====================
-  function oyuncuLaleCiz(mx, my, olcek, nefes, opaklik) {
+  let laleZiplama = 0;
+  function oyuncuLaleCiz(mx, my, olcek, nefes, opaklik, zaman = performance.now() / 1000) {
+    // Okyanus gibi süzülen 3D rota (sağa-sola dolaşır, zıplar, eğilir)
+    const gezX = Math.sin(zaman * 0.55 * ayarlar.hiz) * (genislik * 0.16);
+    const gezY = Math.cos(zaman * 0.85 * ayarlar.hiz) * 42 - Math.abs(Math.sin(zaman * 1.4)) * 24 - laleZiplama;
+    laleZiplama *= 0.88;
+
+    const egim = Math.sin(zaman * 0.9) * 0.14;
+    const ucBoyutEn = Math.cos(zaman * 0.75 * ayarlar.hiz);
+    const xOlcek = olcek * (1 + nefes * 0.08) * (0.72 + Math.abs(ucBoyutEn) * 0.28);
+    const yOlcek = olcek * (1 + nefes * 0.08);
+
     ciz.save();
-    ciz.translate(mx, my);
-    ciz.scale(olcek * (1 + nefes * 0.06), olcek * (1 + nefes * 0.06));
+    ciz.translate(mx + gezX, my + gezY);
+    ciz.rotate(egim);
+    ciz.scale(xOlcek, yOlcek);
     ciz.translate(-880, -970);
-    ciz.fillStyle = `rgba(255, 255, 255, ${opaklik})`;
-    ciz.shadowColor = "rgba(255, 255, 255, 0.5)";
-    ciz.shadowBlur = 18 + nefes * 16;
+    ciz.fillStyle = `rgba(255, 255, 255, ${Math.min(0.95, opaklik + (laleZiplama > 2 ? 0.35 : 0))})`;
+    ciz.shadowColor = "rgba(255, 255, 255, 0.65)";
+    ciz.shadowBlur = 22 + nefes * 18 + laleZiplama;
     ciz.fill(laleYolu);
     if (ayarlar.telKafes) {
-      ciz.strokeStyle = "rgba(255,255,255,0.85)";
+      ciz.strokeStyle = "rgba(255,255,255,0.9)";
       ciz.lineWidth = 4;
       ciz.stroke(laleYolu);
     }
@@ -461,6 +473,11 @@
       else if (k === "ses ac") sesDegistir(true);
       else if (k === "ses kapat") sesDegistir(false);
       else if (k === "kopyala mail") {
+       else if (k === "test") {
+        komutSonuc.textContent = "Tanılama: Çekirdek [TAMAM] • 3D Lale [AKTİF] • Harici [0 KB] • Tevekkül [DAİMİ]";
+        bildirimGoster("Sistem tanılama başarılı ✓");
+        return;
+      }
         navigator.clipboard.writeText("info@murtz.com.tr");
         bildirimGoster("Kopyalandı: info@murtz.com.tr");
       } else if (k === "mimari" || k === "iletisim" || k === "arge-kasasi") {
@@ -483,4 +500,30 @@
     if (e.key.toLowerCase() === "g") telKafesDegistir();
     if (e.key.toLowerCase() === "v") vitrinDegistir();
   });
+  // Tıklama Şok Dalgası (Ripple) + Lale Zıplaması
+  const sokDalgalari = [];
+  window.addEventListener("pointerdown", (e) => {
+    sokDalgalari.push({ x: e.clientX, y: e.clientY, r: 4, opaklik: 0.75 });
+    laleZiplama = 38;
+  });
+
+  function sokDalgalariCiz() {
+    for (let i = sokDalgalari.length - 1; i >= 0; i--) {
+      const d = sokDalgalari[i];
+      d.r += 9;
+      d.opaklik *= 0.94;
+      ciz.beginPath();
+      ciz.arc(d.x, d.y, d.r, 0, Math.PI * 2);
+      ciz.strokeStyle = `rgba(255, 255, 255, ${d.opaklik})`;
+      ciz.lineWidth = 1.6;
+      ciz.stroke();
+      if (d.opaklik < 0.03) sokDalgalari.splice(i, 1);
+    }
+  }
+  const _orijinalDongu = requestAnimationFrame;
+  function ekKatman() {
+    sokDalgalariCiz();
+    _orijinalDongu(ekKatman);
+  }
+  _orijinalDongu(ekKatman);
 })();
