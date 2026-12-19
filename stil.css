@@ -658,3 +658,26 @@ body.vitrin-modu .alt-bilgi {
   main { padding: 96px 16px 80px; }
   .telemetri-seridi { font-size: 10px; gap: 6px; }
 }
+.marka-baglantisi {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.marka-logo-svg {
+  display: block;
+  filter: drop-shadow(0 0 10px rgba(255, 255, 255, 0.25));
+  transition: transform 0.25s ease, filter 0.25s ease;
+}
+
+.marka-baglantisi:hover .marka-logo-svg {
+  transform: scale(1.12);
+  filter: drop-shadow(0 0 18px rgba(255, 255, 255, 0.65));
+}
+
+.alt-muhur {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  justify-content: center;
+}
