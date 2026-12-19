@@ -520,10 +520,10 @@
       if (d.opaklik < 0.03) sokDalgalari.splice(i, 1);
     }
   }
-  const _orijinalDongu = requestAnimationFrame;
+
   function ekKatman() {
     sokDalgalariCiz();
-    _orijinalDongu(ekKatman);
+    window.requestAnimationFrame(ekKatman);
   }
-  _orijinalDongu(ekKatman);
+  window.requestAnimationFrame(ekKatman);
 })();
