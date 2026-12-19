@@ -2,24 +2,27 @@
 <html lang="tr">
 <head>
   <!--
-    ============================================================
-    Bismillahirrahmanirrahim — Her işin başı Allah'ın adıyladır.
+    ================================================================
+    Bismillahirrahmanirrahim — Her hayırlı işin başı Allah'ın adıyladır.
+    Elhamdülillahi Rabbil Alemin — Hamd ve şükür yalnızca Allah'a mahsustur.
+
     Murtz (murtz.com.tr) — Canlı Sistem ve Mühendislik Mimarisi
-    Bu eser; gayret bizden, tevfik ve bereket Allah'tan inancıyla,
-    tamamen sıfır bağımlılık ve saf emekle inşa edilmiştir.
+    Bu eser; "Gayret bizden, tevfik ve bereket Allah'tan" inancıyla,
+    0 KB harici kütüphane ve %100 Türkçe mimari ile inşa edilmiştir.
+    La havle ve la kuvvete illa billahil aliyyil azim.
     Allah'a emanet, tevekkül ile.
-    ============================================================
+    ================================================================
   -->
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Murtz</title>
-  <meta name="description" content="Sıfır bağımlılık felsefesiyle geliştirilen canlı sistem mimarisi, 3D mühendislik simülasyonları ve dijital vitrin." />
+  <meta name="description" content="Murtz — Sıfır bağımlılık, saf matematik ve 3D canlı mühendislik simülasyonları." />
   <meta name="theme-color" content="#040608" />
 
-  <!-- Resmi Murtz Lale Amblemi (Favicon) -->
+  <!-- Sekme İkonu: Koda Gömülü Orijinal Murtz Lale Amblemi (0 Ek İstek) -->
   <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='660 760 440 420'%3E%3Crect x='660' y='760' width='440' height='420' rx='64' fill='%23040608'/%3E%3Cpath fill='%23ffffff' d='m 852.48254,1152.1591 c -42.9887,-4.0302 -83.0506,-37.3484 -98.9544,-82.2969 -8.4396,-23.8527 -9.2961,-32.2815 -9.5004,-93.49996 -0.142,-42.55 -0.4711,-53.66 -1.8936,-63.9292 -4.2352,-30.5742 -11.7894,-56.298 -23.2877,-79.3008 -2.4002,-4.8015 -4.3639,-9.032 -4.3639,-9.4011 0,-1.1987 19.2129,0.4797 30.5,2.6644 52.8053,10.2207 105.5156,47.2605 139.211,97.8243 9.1515,13.7328 22.3896,39.5522 27.5036,53.6424 16.3365,45.01096 20.2117,89.41126 10.7791,123.49996 -4.8691,17.5965 -16.5908,35.0411 -28.8173,42.8868 -10.2162,6.5557 -25.1081,9.4165 -41.1764,7.9101 z m 58.7916,-5.5469 c 33.0707,-32.5467 38.9256,-94.5779 15.5973,-165.24996 -6.588,-19.9583 -18.7781,-45.2009 -30.3533,-62.8542 l -8.1006,-12.3541 4.7497,-5.6459 c 7.1927,-8.5498 22.7366,-23.5462 32.8153,-31.6595 32.6419,-26.2764 72.7517,-42.8386 109.33906,-45.1484 l 10.3391,-0.6528 -4.4609,8.9075 c -10.9292,21.823 -18.8276,46.8669 -22.8966,72.5988 -1.8866,11.9311 -2.1804,19.4673 -2.8385,72.8086 -0.6712,54.39926 -0.909,60.32316 -2.7744,69.10246 -10.4142,49.0141 -39.93736,85.1578 -81.85816,100.2145 -5.9737,2.1455 -21.2151,5.683 -24.4856,5.683 -0.5032,0 1.7142,-2.5875 4.9276,-5.75 z M 871.98254,887.16324 c -8.9032,-10.2547 -25.6664,-25.4308 -37.336,-33.801 -6.1169,-4.3875 -8.9027,-6.9875 -8.5717,-8 0.8851,-2.7067 9.5947,-16.6819 14.7458,-23.6608 5.9009,-7.9946 28.1403,-30.4115 34.748,-35.0254 l 4.5631,-3.1862 8.4254,7.1623 c 10.7743,9.159 20.3486,19.0311 28.6148,29.5049 6.4553,8.1791 16.3085,23.7274 16.3099,25.7369 4e-4,0.5675 -4.8368,4.5897 -10.7493,8.9383 -6.3108,4.6415 -17.5129,14.6425 -27.1269,24.2183 -9.0072,8.9714 -16.4322,16.281 -16.5,16.2435 -0.068,-0.037 -3.2731,-3.6963 -7.1231,-8.1308 z'/%3E%3C/svg%3E" />
 
-  <!-- Google Yapısal Veri (Marka Kimliği) -->
+  <!-- Arama Motoru Marka Kimliği (Yapısal Veri) -->
   <script type="application/ld+json">
     {
       "@context": "https://schema.org",
@@ -37,62 +40,72 @@
   <link rel="stylesheet" href="stil.css" />
 </head>
 <body>
-  <!-- Şükür ve Bereket ile Açılış Perdesi (Uyanış Ekranı) -->
+  <!-- Hamd ve Şükür ile Açılış Perdesi (JS kapansa bile CSS ile 1.5s içinde açılır) -->
   <div id="uyanis-ekrani" class="uyanis-ekrani" aria-hidden="true">
-    <svg class="uyanis-lale" xmlns="http://www.w3.org/2000/svg" viewBox="660 760 440 420" width="96" height="96">
+    <svg class="uyanis-lale" xmlns="http://www.w3.org/2000/svg" viewBox="660 760 440 420" width="90" height="90">
       <path fill="#ffffff" d="m 852.48254,1152.1591 c -42.9887,-4.0302 -83.0506,-37.3484 -98.9544,-82.2969 -8.4396,-23.8527 -9.2961,-32.2815 -9.5004,-93.49996 -0.142,-42.55 -0.4711,-53.66 -1.8936,-63.9292 -4.2352,-30.5742 -11.7894,-56.298 -23.2877,-79.3008 -2.4002,-4.8015 -4.3639,-9.032 -4.3639,-9.4011 0,-1.1987 19.2129,0.4797 30.5,2.6644 52.8053,10.2207 105.5156,47.2605 139.211,97.8243 9.1515,13.7328 22.3896,39.5522 27.5036,53.6424 16.3365,45.01096 20.2117,89.41126 10.7791,123.49996 -4.8691,17.5965 -16.5908,35.0411 -28.8173,42.8868 -10.2162,6.5557 -25.1081,9.4165 -41.1764,7.9101 z m 58.7916,-5.5469 c 33.0707,-32.5467 38.9256,-94.5779 15.5973,-165.24996 -6.588,-19.9583 -18.7781,-45.2009 -30.3533,-62.8542 l -8.1006,-12.3541 4.7497,-5.6459 c 7.1927,-8.5498 22.7366,-23.5462 32.8153,-31.6595 32.6419,-26.2764 72.7517,-42.8386 109.33906,-45.1484 l 10.3391,-0.6528 -4.4609,8.9075 c -10.9292,21.823 -18.8276,46.8669 -22.8966,72.5988 -1.8866,11.9311 -2.1804,19.4673 -2.8385,72.8086 -0.6712,54.39926 -0.909,60.32316 -2.7744,69.10246 -10.4142,49.0141 -39.93736,85.1578 -81.85816,100.2145 -5.9737,2.1455 -21.2151,5.683 -24.4856,5.683 -0.5032,0 1.7142,-2.5875 4.9276,-5.75 z M 871.98254,887.16324 c -8.9032,-10.2547 -25.6664,-25.4308 -37.336,-33.801 -6.1169,-4.3875 -8.9027,-6.9875 -8.5717,-8 0.8851,-2.7067 9.5947,-16.6819 14.7458,-23.6608 5.9009,-7.9946 28.1403,-30.4115 34.748,-35.0254 l 4.5631,-3.1862 8.4254,7.1623 c 10.7743,9.159 20.3486,19.0311 28.6148,29.5049 6.4553,8.1791 16.3085,23.7274 16.3099,25.7369 4e-4,0.5675 -4.8368,4.5897 -10.7493,8.9383 -6.3108,4.6415 -17.5129,14.6425 -27.1269,24.2183 -9.0072,8.9714 -16.4322,16.281 -16.5,16.2435 -0.068,-0.037 -3.2731,-3.6963 -7.1231,-8.1308 z"/>
     </svg>
-    <div class="uyanis-dua">Bismillahirrahmanirrahim • Tevekkül ile</div>
+    <div id="uyanis-dua" class="uyanis-dua">Bismillahirrahmanirrahim • Hamd ve Şükür Allah'a</div>
   </div>
 
-  <!-- 6 Bağımsız Simülasyonun Oynadığı Ana Tuval -->
+  <!-- 6 Canlı 3D Mühendislik Sahnesi & Oyuncu Lale Tuvali -->
   <canvas id="biyosfer-tuval" aria-hidden="true"></canvas>
 
-  <!-- Arka Plandaki Nefes Alan Murtz Lale Mührü (Yedek / Görsel Katman) -->
-  <svg id="arka-lale-muhur" class="arka-lale-muhur" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="660 760 440 420">
-    <path fill="#ffffff" d="m 852.48254,1152.1591 c -42.9887,-4.0302 -83.0506,-37.3484 -98.9544,-82.2969 -8.4396,-23.8527 -9.2961,-32.2815 -9.5004,-93.49996 -0.142,-42.55 -0.4711,-53.66 -1.8936,-63.9292 -4.2352,-30.5742 -11.7894,-56.298 -23.2877,-79.3008 -2.4002,-4.8015 -4.3639,-9.032 -4.3639,-9.4011 0,-1.1987 19.2129,0.4797 30.5,2.6644 52.8053,10.2207 105.5156,47.2605 139.211,97.8243 9.1515,13.7328 22.3896,39.5522 27.5036,53.6424 16.3365,45.01096 20.2117,89.41126 10.7791,123.49996 -4.8691,17.5965 -16.5908,35.0411 -28.8173,42.8868 -10.2162,6.5557 -25.1081,9.4165 -41.1764,7.9101 z m 58.7916,-5.5469 c 33.0707,-32.5467 38.9256,-94.5779 15.5973,-165.24996 -6.588,-19.9583 -18.7781,-45.2009 -30.3533,-62.8542 l -8.1006,-12.3541 4.7497,-5.6459 c 7.1927,-8.5498 22.7366,-23.5462 32.8153,-31.6595 32.6419,-26.2764 72.7517,-42.8386 109.33906,-45.1484 l 10.3391,-0.6528 -4.4609,8.9075 c -10.9292,21.823 -18.8276,46.8669 -22.8966,72.5988 -1.8866,11.9311 -2.1804,19.4673 -2.8385,72.8086 -0.6712,54.39926 -0.909,60.32316 -2.7744,69.10246 -10.4142,49.0141 -39.93736,85.1578 -81.85816,100.2145 -5.9737,2.1455 -21.2151,5.683 -24.4856,5.683 -0.5032,0 1.7142,-2.5875 4.9276,-5.75 z M 871.98254,887.16324 c -8.9032,-10.2547 -25.6664,-25.4308 -37.336,-33.801 -6.1169,-4.3875 -8.9027,-6.9875 -8.5717,-8 0.8851,-2.7067 9.5947,-16.6819 14.7458,-23.6608 5.9009,-7.9946 28.1403,-30.4115 34.748,-35.0254 l 4.5631,-3.1862 8.4254,7.1623 c 10.7743,9.159 20.3486,19.0311 28.6148,29.5049 6.4553,8.1791 16.3085,23.7274 16.3099,25.7369 4e-4,0.5675 -4.8368,4.5897 -10.7493,8.9383 -6.3108,4.6415 -17.5129,14.6425 -27.1269,24.2183 -9.0072,8.9714 -16.4322,16.281 -16.5,16.2435 -0.068,-0.037 -3.2731,-3.6963 -7.1231,-8.1308 z"/>
-  </svg>
-
-  <!-- Üst Menü (Navigasyon) -->
+  <!-- Üst Menü (Elhamdülillah — Yalın, Ağır ve Hızlı) -->
   <header class="ust-cubuk">
     <a href="#giris" class="marka-baglantisi" aria-label="Murtz Ana Sayfa">
-      <svg class="marka-logo-svg" xmlns="http://www.w3.org/2000/svg" viewBox="660 760 440 420" width="26" height="26" aria-hidden="true">
-        <path fill="#ffffff" d="m 852.48254,1152.1591 c -42.9887,-4.0302 -83.0506,-37.3484 -98.9544,-82.2969 -8.4396,-23.8527 -9.2961,-32.2815 -9.5004,-93.49996 -0.142,-42.55 -0.4711,-53.66 -1.8936,-63.9292 -4.2352,-30.5742 -11.7894,-56.298 -23.2877,-79.3008 -2.4002,-4.8015 -4.3639,-9.032 -4.3639,-9.4011 0,-1.1987 19.2129,0.4797 30.5,2.6644 52.8053,10.2207 105.5156,47.2605 139.211,97.8243 9.1515,13.7328 22.3896,39.5522 27.5036,53.6424 16.3365,45.01096 20.2117,89.41126 10.7791,123.49996 -4.8691,17.5965 -16.5908,35.0411 -28.8173,42.8868 -10.2162,6.5557 -25.1081,9.4165 -41.1764,7.9101 z m 58.7916,-5.5469 c 33.0707,-32.5467 38.9256,-94.5779 15.5973,-165.24996 -6.588,-19.9583 -18.7781,-45.2009 -30.3533,-62.8542 l -8.1006,-12.3541 4.7497,-5.6459 c 7.1927,-8.5498 22.7366,-23.5462 32.8153,-31.6595 32.6419,-26.2764 72.7517,-42.8386 109.33906,-45.1484 l 10.3391,-0.6528 -4.4609,8.9075 c -10.9292,21.823 -18.8276,46.8669 -22.8966,72.5988 -1.8866,11.9311 -2.1804,19.4673 -2.8385,72.8086 -0.6712,54.39926 -0.909,60.32316 -2.7744,69.10246 -10.4142,49.0141 -39.93736,85.1578 -81.85816,100.2145 -5.9737,2.1455 -21.2151,5.683 -24.4856,5.683 -0.5032,0 1.7142,-2.5875 4.9276,-5.75 z M 871.98254,887.16324 c -8.9032,-10.2547 -25.6664,-25.4308 -37.336,-33.801 -6.1169,-4.3875 -8.9027,-6.9875 -8.5717,-8 0.8851,-2.7067 9.5947,-16.6819 14.7458,-23.6608 5.9009,-7.9946 28.1403,-30.4115 34.748,-35.0254 l 4.5631,-3.1862 8.4254,7.1623 c 10.7743,9.159 20.3486,19.0311 28.6148,29.5049 6.4553,8.1791 16.3085,23.7274 16.3099,25.7369 4e-4,0.5675 -4.8368,4.5897 -10.7493,8.9383 -6.3108,4.6415 -17.5129,14.6425 -27.1269,24.2183 -9.0072,8.9714 -16.4322,16.281 -16.5,16.2435 -0.068,-0.037 -3.2731,-3.6963 -7.1231,-8.1308 z"/>
-      </svg>
-      <span class="marka-yazi">Murtz</span>
+      <img
+        src="logo.svg"
+        alt="Murtz"
+        class="marka-logo-gorsel"
+        loading="eager"
+        decoding="sync"
+        onerror="this.classList.add('gizli'); this.nextElementSibling.classList.remove('gizli');"
+      />
+      <span class="marka-yedek gizli">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="660 760 440 420" width="22" height="22" aria-hidden="true">
+          <path fill="#ffffff" d="m 852.48254,1152.1591 c -42.9887,-4.0302 -83.0506,-37.3484 -98.9544,-82.2969 -8.4396,-23.8527 -9.2961,-32.2815 -9.5004,-93.49996 -0.142,-42.55 -0.4711,-53.66 -1.8936,-63.9292 -4.2352,-30.5742 -11.7894,-56.298 -23.2877,-79.3008 -2.4002,-4.8015 -4.3639,-9.032 -4.3639,-9.4011 0,-1.1987 19.2129,0.4797 30.5,2.6644 52.8053,10.2207 105.5156,47.2605 139.211,97.8243 9.1515,13.7328 22.3896,39.5522 27.5036,53.6424 16.3365,45.01096 20.2117,89.41126 10.7791,123.49996 -4.8691,17.5965 -16.5908,35.0411 -28.8173,42.8868 -10.2162,6.5557 -25.1081,9.4165 -41.1764,7.9101 z m 58.7916,-5.5469 c 33.0707,-32.5467 38.9256,-94.5779 15.5973,-165.24996 -6.588,-19.9583 -18.7781,-45.2009 -30.3533,-62.8542 l -8.1006,-12.3541 4.7497,-5.6459 c 7.1927,-8.5498 22.7366,-23.5462 32.8153,-31.6595 32.6419,-26.2764 72.7517,-42.8386 109.33906,-45.1484 l 10.3391,-0.6528 -4.4609,8.9075 c -10.9292,21.823 -18.8276,46.8669 -22.8966,72.5988 -1.8866,11.9311 -2.1804,19.4673 -2.8385,72.8086 -0.6712,54.39926 -0.909,60.32316 -2.7744,69.10246 -10.4142,49.0141 -39.93736,85.1578 -81.85816,100.2145 -5.9737,2.1455 -21.2151,5.683 -24.4856,5.683 -0.5032,0 1.7142,-2.5875 4.9276,-5.75 z M 871.98254,887.16324 c -8.9032,-10.2547 -25.6664,-25.4308 -37.336,-33.801 -6.1169,-4.3875 -8.9027,-6.9875 -8.5717,-8 0.8851,-2.7067 9.5947,-16.6819 14.7458,-23.6608 5.9009,-7.9946 28.1403,-30.4115 34.748,-35.0254 l 4.5631,-3.1862 8.4254,7.1623 c 10.7743,9.159 20.3486,19.0311 28.6148,29.5049 6.4553,8.1791 16.3085,23.7274 16.3099,25.7369 4e-4,0.5675 -4.8368,4.5897 -10.7493,8.9383 -6.3108,4.6415 -17.5129,14.6425 -27.1269,24.2183 -9.0072,8.9714 -16.4322,16.281 -16.5,16.2435 -0.068,-0.037 -3.2731,-3.6963 -7.1231,-8.1308 z"/>
+        </svg>
+        <span>Murtz</span>
+      </span>
     </a>
+
     <nav class="menu-baglantilari" aria-label="Ana menü">
       <a href="#yetkinlikler">Yetkinlikler</a>
       <a href="#mimari">Mimari</a>
-      <a href="#arge-kasasi">Ar-Ge Kasası</a>
+      <a href="#arge-kasasi">Ar-Ge</a>
       <a href="#surum-gunlugu">Kayıtlar</a>
       <a href="#iletisim">İletişim</a>
     </nav>
+
     <div class="ust-araclar">
-      <button id="dugme-ses" class="arac-dugme" type="button" title="Ses motorunu aç/kapat">Ses: Kapalı</button>
+      <button id="dugme-ses" class="arac-dugme" type="button" title="Canlı ses motoru">Ses: Kapalı</button>
       <button id="dugme-panel" class="arac-dugme" type="button" title="Çekirdek Kontrol Paneli">Kontrol</button>
       <button id="dugme-konsol" class="arac-dugme" type="button" title="Komut Konsolu (/)">/</button>
     </div>
   </header>
 
-  <!-- Ana İçerik -->
+  <!-- Ana İçerik (Sübhanallah — Yalın ve Ağır Duruş) -->
   <main id="ana-icerik">
     <!-- Giriş Bölümü -->
     <section id="giris" class="bolum giris-bolumu">
-      <p class="ust-etiket">CANLI SİSTEM MİMARİSİ • SIFIR BAĞIMLILIK • TEVEKKÜL İLE</p>
-      <h1 class="ana-baslik">Nefes Alan,<br />Tepki Veren Sistemler.</h1>
+      <p class="ust-etiket">HAMD VE ŞÜKÜR İLE • 0 KB BAĞIMLILIK • CANLI 3D MİMARİ</p>
+      <h1 class="ana-baslik">Nefes Alan,<br />Yaşayan Mühendislik.</h1>
       <p class="aciklama-metni">
-        Harici kütüphane olmadan saf matematik, canlı ses sentezi ve 6 bağımsız mühendislik simülasyonuyla çalışan dijital vitrin.
-        Her satırı şükür, gayret ve emekle örülmüştür.
+        Arka planda sinema gibi akan 6 bağımsız mühendislik sahnesi ve her sahnede rol değiştiren,
+        yürüyen, koşan, zıplayıp dönen <strong>3 boyutlu Murtz lalesi</strong>. Ekrana tıkla, lale yanına koşup zıplasın.
       </p>
+
       <div class="hizli-mod-cubugu" aria-label="Simülasyon modları">
-        <button class="mod-dugme aktif" data-mod="1">01 Mikroçip</button>
-        <button class="mod-dugme" data-mod="2">02 Manyetik Alan</button>
-        <button class="mod-dugme" data-mod="3">03 Kuantum Atom</button>
-        <button class="mod-dugme" data-mod="4">04 Mantık Matrisi</button>
-        <button class="mod-dugme" data-mod="5">05 Spektrum Yüzeyi</button>
-        <button class="mod-dugme" data-mod="6">06 Faz Radarı</button>
+        <button class="mod-dugme aktif" type="button" data-mod="1">01 Mikroçip</button>
+        <button class="mod-dugme" type="button" data-mod="2">02 Manyetik Alan</button>
+        <button class="mod-dugme" type="button" data-mod="3">03 Kuantum Atom</button>
+        <button class="mod-dugme" type="button" data-mod="4">04 Mantık Matrisi</button>
+        <button class="mod-dugme" type="button" data-mod="5">05 Spektrum Yüzeyi</button>
+        <button class="mod-dugme" type="button" data-mod="6">06 Faz Radarı</button>
+        <button id="dugme-ziplat" class="mod-dugme aksiyon-dugme" type="button" title="Lale zıplayıp 360° döner (J)">↻ Zıplat (J)</button>
       </div>
+      <p class="kontrol-ipucu">İpucu: Ekrana tıkla → koşup zıplasın • Ok / WASD → yönlendir • G → Tel Kafes • V → Vitrin • / → Konsol</p>
     </section>
 
     <!-- Yetkinlikler -->
@@ -102,24 +115,24 @@
       <div class="kart-izgara dortlu">
         <article class="cam-kart">
           <h3>Sıfır Bağımlılık</h3>
-          <p>En düşük donanım kaynağıyla en yüksek kararlılığı sağlayan, yalın ve ölçeklenebilir temel yapılar.</p>
+          <p>En düşük donanım kaynağıyla en yüksek hızı veren, 0 KB harici kütüphaneli saf çekirdek.</p>
         </article>
         <article class="cam-kart">
-          <h3>Saf Matematik 3D</h3>
-          <p>Harici motorlara ihtiyaç duymadan ekran kartında ve Canvas'ta akıcı çalışan etkileşimli sahneler.</p>
+          <h3>3D Hacimli Oyuncu</h3>
+          <p>Saf matematik ve 11 katmanlı derinlik projeksiyonuyla nefes alan, yürüyen ve zıplayan Murtz lalesi.</p>
         </article>
         <article class="cam-kart">
           <h3>Canlı Akustik</h3>
-          <p>Dosya indirmeden anlık üretilen, kullanıcı hareketlerine tepki veren düşük gecikmeli ses katmanı.</p>
+          <p>Dosya indirmeden tarayıcı içinde anlık üretilen, harekete ve zıplamaya tepki veren ses katmanı.</p>
         </article>
         <article class="cam-kart">
-          <h3>Buzlu Cam Vitrin</h3>
-          <p>Yüksek kontrastlı, siyah-beyaz derinlikli ve her ekran boyutunda kusursuz hizalanan modern arayüz.</p>
+          <h3>Buzlu Cam Estetiği</h3>
+          <p>Siyah-beyaz derinlikli, yüksek kontrastlı ve her ekranda kusursuz hizalanan dijital karargah.</p>
         </article>
       </div>
     </section>
 
-    <!-- Çalışma Mantığı -->
+    <!-- Çalışma Mantığı & Osiloskop -->
     <section id="mimari" class="bolum">
       <p class="bolum-no">02 / ÇALIŞMA MANTIĞI</p>
       <h2 class="bolum-baslik">Canlı Tepki Döngüsü</h2>
@@ -127,35 +140,34 @@
         <article class="cam-kart">
           <span class="etiket-kucuk">GİRDİ</span>
           <h3>Çevre ve Hareket</h3>
-          <p>Fare, dokunma, kaydırma ve ekran boyutu verileri milisaniyeler içinde algılanır.</p>
+          <p>Fare, dokunma, tıklama, tuş girdisi ve ekran boyutu milisaniye içinde algılanır.</p>
         </article>
         <article class="cam-kart">
           <span class="etiket-kucuk">İŞLEME</span>
-          <h3>Hafif Çekirdek</h3>
-          <p>Tüm 3D projeksiyon, dalga fiziği ve frekans değerleri sıfır kütüphaneyle hesaplanır.</p>
+          <h3>Fizik Çekirdeği</h3>
+          <p>Yerçekimi, hızlanma, 3D döndürme, dalga sörfü ve elektron akışı sıfır gecikmeyle hesaplanır.</p>
         </article>
         <article class="cam-kart">
           <span class="etiket-kucuk">ÇIKTI</span>
-          <h3>Görüntü ve Ses</h3>
-          <p>Oyuncu Murtz lalesi nefes alır, elektronlar akar ve frekans harekete göre anlık değişir.</p>
+          <h3>Sinematik Sahne</h3>
+          <p>Lale indiği her noktada şok dalgası ve kıvılcım üretir; frekans anlık osiloskopa yansır.</p>
         </article>
       </div>
 
-      <!-- Canlı Osiloskop -->
       <div class="cam-kart osiloskop-kapsayici">
         <div class="osiloskop-ust">
           <span>Canlı Akustik Osiloskop</span>
           <div class="ses-mod-grubu">
-            <button class="ses-mod-dugme aktif" data-sesmod="uzay">Derin Uzay</button>
-            <button class="ses-mod-dugme" data-sesmod="nabiz">Nabız</button>
-            <button class="ses-mod-dugme" data-sesmod="reaktor">Reaktör</button>
+            <button class="ses-mod-dugme aktif" type="button" data-sesmod="uzay">Derin Uzay</button>
+            <button class="ses-mod-dugme" type="button" data-sesmod="nabiz">Nabız</button>
+            <button class="ses-mod-dugme" type="button" data-sesmod="reaktor">Reaktör</button>
           </div>
         </div>
         <canvas id="osiloskop-tuval" height="90"></canvas>
       </div>
     </section>
 
-    <!-- Kilitli / Şifreli Ar-Ge Kasası -->
+    <!-- Kilitli Ar-Ge Kasası (Özel Buzlu Cam Şifre Penceresiyle) -->
     <section id="arge-kasasi" class="bolum">
       <p class="bolum-no">03 / AR-GE KASASI</p>
       <h2 class="bolum-baslik">Kısıtlı Erişim Projeleri</h2>
@@ -163,14 +175,14 @@
         <article class="cam-kart kilitli-kart" data-proje="PROJE-01">
           <span class="etiket-kucuk kilit-etiket">🔒 ERİŞİM KISITLI</span>
           <h3>PROJE-01 // Çekirdek Mimari v2</h3>
-          <p class="bulanik-yazi">Yüksek verimli, kendi kendine tepki veren iç sistem çekirdeği ve düşük seviyeli protokol çalışmaları.</p>
-          <button class="kasa-ac-dugme" type="button">Yetki Doğrula</button>
+          <p class="bulanik-yazi">Düşük seviyeli tepki motoru, sıfır bağımlılıklı modüler mimari ve yerel hız optimizasyonu üzerine çalışmalar.</p>
+          <button class="kasa-ac-dugme" type="button" data-hedef="PROJE-01">Yetki Doğrula</button>
         </article>
         <article class="cam-kart kilitli-kart" data-proje="PROJE-02">
           <span class="etiket-kucuk kilit-etiket">🔒 PATENT SÜRECİNDE</span>
           <h3>PROJE-02 // Reaktif Arayüz Protokolü</h3>
-          <p class="bulanik-yazi">Etkileşimli yazılım mimarisi ve dinamik katman yönetimi üzerine yürütülen gizli geliştirme fazları.</p>
-          <button class="kasa-ac-dugme" type="button">Yetki Doğrula</button>
+          <p class="bulanik-yazi">Canlı kullanıcı hareketine göre kendini yeniden şekillendiren etkileşimli yazılım mimarisi ve faz çalışmaları.</p>
+          <button class="kasa-ac-dugme" type="button" data-hedef="PROJE-02">Yetki Doğrula</button>
         </article>
       </div>
     </section>
@@ -182,83 +194,90 @@
       <div class="cam-kart gunluk-listesi">
         <div class="gunluk-satir">
           <span class="gunluk-tarih">2026.12.19</span>
-          <span class="gunluk-not">6 bağımsız 3D mühendislik simülasyonu, oyuncu Murtz lalesi, Ar-Ge kasası ve ikonlu iletişim kartları eklendi. Elhamdülillah.</span>
+          <span class="gunluk-not">3D hacimli oyuncu lale, 6 sinematik mühendislik sahnesi, zıplama fiziği ve küçük ikonlu iletişim kutucukları eklendi. Elhamdülillah.</span>
         </div>
         <div class="gunluk-satir">
           <span class="gunluk-tarih">2026.12.18</span>
-          <span class="gunluk-not">murtz.com.tr canlıya alındı, Google Search Console doğrulandı ve resmi vektörel lale mührü gömüldü.</span>
+          <span class="gunluk-not">murtz.com.tr canlıya alındı, Search Console doğrulandı ve resmi Murtz logosu tanımlandı. Şükürler olsun.</span>
         </div>
         <div class="gunluk-satir">
           <span class="gunluk-tarih">2026.12.15</span>
-          <span class="gunluk-not">0 KB bağımlılık ilkesiyle ilk çekirdek mimari ve akustik osiloskop yayına hazırlandı. Bismillah.</span>
+          <span class="gunluk-not">0 KB bağımlılık ilkesiyle ilk çekirdek mimari ve akustik osiloskop yayına alındı. Bismillah.</span>
         </div>
       </div>
     </section>
 
-    <!-- İletişim (İkonlu, Üzerine Gelince Şişip Parlayan Kutucuklar) -->
-    <section id="iletisim" class="bolum">
+    <!-- İletişim Başlığı -->
+    <section id="iletisim" class="bolum iletisim-bolumu">
       <p class="bolum-no">05 / İLETİŞİM</p>
       <h2 class="bolum-baslik">Doğrudan Bağlantı</h2>
-      <div class="iletisim-izgara">
-        <!-- E-posta Kutucuğu (Tek Tıkla Kopyala) -->
-        <button id="kopyala-eposta" class="iletisim-kutu" type="button" data-kopya="info@murtz.com.tr">
-          <svg class="iletisim-ikon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <p class="iletisim-aciklama">Aşağıdaki kutucuklardan doğrudan ulaşabilir veya e-posta adresini tek tıkla kopyalayabilirsin.</p>
+
+      <!-- Küçük, Şişip Parlayan Kare İkon Kutucukları -->
+      <div class="sosyal-ikon-satir" aria-label="İletişim ve sosyal medya bağlantıları">
+        <!-- E-posta (Tek Tıkla Kopyala) -->
+        <button id="kopyala-eposta" class="sosyal-kutu" type="button" data-kopya="info@murtz.com.tr" data-etiket="info@murtz.com.tr • Kopyala" aria-label="E-posta adresini kopyala">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
             <rect x="2" y="4" width="20" height="16" rx="3"></rect>
             <path d="m22 7-10 6L2 7"></path>
           </svg>
-          <span class="iletisim-baslik">Kurumsal E-posta</span>
-          <span class="iletisim-deger">info@murtz.com.tr</span>
-          <span class="iletisim-ipucu">Kopyalamak için dokun</span>
         </button>
 
-        <!-- GitHub Kutucuğu -->
-        <a class="iletisim-kutu" href="https://github.com/murtzsystems" target="_blank" rel="noopener noreferrer">
-          <svg class="iletisim-ikon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+        <!-- GitHub -->
+        <a class="sosyal-kutu" href="https://github.com/murtzsystems" target="_blank" rel="noopener noreferrer" data-etiket="GitHub • murtzsystems" aria-label="GitHub profili">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
             <path d="M12 .5a11.5 11.5 0 0 0-3.64 22.41c.58.11.79-.25.79-.56v-2c-3.2.7-3.88-1.36-3.88-1.36-.52-1.33-1.28-1.69-1.28-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.71 1.26 3.37.96.1-.75.4-1.26.73-1.55-2.55-.29-5.23-1.28-5.23-5.68 0-1.25.45-2.28 1.18-3.08-.12-.29-.51-1.46.11-3.04 0 0 .97-.31 3.16 1.18a10.9 10.9 0 0 1 5.76 0c2.2-1.49 3.16-1.18 3.16-1.18.62 1.58.23 2.75.11 3.04.74.8 1.18 1.83 1.18 3.08 0 4.41-2.69 5.39-5.25 5.67.41.36.78 1.06.78 2.14v3.17c0 .31.21.68.8.56A11.5 11.5 0 0 0 12 .5Z"/>
           </svg>
-          <span class="iletisim-baslik">GitHub</span>
-          <span class="iletisim-deger">murtzsystems</span>
-          <span class="iletisim-ipucu">Depoları görüntüle</span>
         </a>
 
-        <!-- Instagram Kutucuğu -->
-        <a class="iletisim-kutu" href="https://instagram.com/murtzsystems" target="_blank" rel="noopener noreferrer">
-          <svg class="iletisim-ikon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <!-- Instagram -->
+        <a class="sosyal-kutu" href="https://instagram.com/murtzsystems" target="_blank" rel="noopener noreferrer" data-etiket="Instagram • @murtzsystems" aria-label="Instagram profili">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
             <rect x="2" y="2" width="20" height="20" rx="5"></rect>
             <circle cx="12" cy="12" r="4"></circle>
-            <circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"></circle>
+            <circle cx="17.5" cy="6.5" r="1.1" fill="currentColor" stroke="none"></circle>
           </svg>
-          <span class="iletisim-baslik">Instagram</span>
-          <span class="iletisim-deger">@murtzsystems</span>
-          <span class="iletisim-ipucu">Profili aç</span>
         </a>
       </div>
     </section>
   </main>
 
-  <!-- Alt Bilgi -->
+  <!-- Alt Mühür & Orijinal Murtz Logosu -->
   <footer class="alt-bilgi">
-    <div class="alt-muhur">
-      <svg class="marka-logo-svg" xmlns="http://www.w3.org/2000/svg" viewBox="660 760 440 420" width="20" height="20" aria-hidden="true">
-        <path fill="#ffffff" d="m 852.48254,1152.1591 c -42.9887,-4.0302 -83.0506,-37.3484 -98.9544,-82.2969 -8.4396,-23.8527 -9.2961,-32.2815 -9.5004,-93.49996 -0.142,-42.55 -0.4711,-53.66 -1.8936,-63.9292 -4.2352,-30.5742 -11.7894,-56.298 -23.2877,-79.3008 -2.4002,-4.8015 -4.3639,-9.032 -4.3639,-9.4011 0,-1.1987 19.2129,0.4797 30.5,2.6644 52.8053,10.2207 105.5156,47.2605 139.211,97.8243 9.1515,13.7328 22.3896,39.5522 27.5036,53.6424 16.3365,45.01096 20.2117,89.41126 10.7791,123.49996 -4.8691,17.5965 -16.5908,35.0411 -28.8173,42.8868 -10.2162,6.5557 -25.1081,9.4165 -41.1764,7.9101 z m 58.7916,-5.5469 c 33.0707,-32.5467 38.9256,-94.5779 15.5973,-165.24996 -6.588,-19.9583 -18.7781,-45.2009 -30.3533,-62.8542 l -8.1006,-12.3541 4.7497,-5.6459 c 7.1927,-8.5498 22.7366,-23.5462 32.8153,-31.6595 32.6419,-26.2764 72.7517,-42.8386 109.33906,-45.1484 l 10.3391,-0.6528 -4.4609,8.9075 c -10.9292,21.823 -18.8276,46.8669 -22.8966,72.5988 -1.8866,11.9311 -2.1804,19.4673 -2.8385,72.8086 -0.6712,54.39926 -0.909,60.32316 -2.7744,69.10246 -10.4142,49.0141 -39.93736,85.1578 -81.85816,100.2145 -5.9737,2.1455 -21.2151,5.683 -24.4856,5.683 -0.5032,0 1.7142,-2.5875 4.9276,-5.75 z M 871.98254,887.16324 c -8.9032,-10.2547 -25.6664,-25.4308 -37.336,-33.801 -6.1169,-4.3875 -8.9027,-6.9875 -8.5717,-8 0.8851,-2.7067 9.5947,-16.6819 14.7458,-23.6608 5.9009,-7.9946 28.1403,-30.4115 34.748,-35.0254 l 4.5631,-3.1862 8.4254,7.1623 c 10.7743,9.159 20.3486,19.0311 28.6148,29.5049 6.4553,8.1791 16.3085,23.7274 16.3099,25.7369 4e-4,0.5675 -4.8368,4.5897 -10.7493,8.9383 -6.3108,4.6415 -17.5129,14.6425 -27.1269,24.2183 -9.0072,8.9714 -16.4322,16.281 -16.5,16.2435 -0.068,-0.037 -3.2731,-3.6963 -7.1231,-8.1308 z"/>
-      </svg>
-      <span>© 2026 Murtz. Tüm hakları saklıdır. Gayret bizden, tevfik Allah'tan.</span>
+    <div class="alt-logo-sarmal">
+      <img
+        src="logo.svg"
+        alt="Murtz"
+        class="alt-logo-gorsel"
+        loading="lazy"
+        decoding="async"
+        onerror="this.classList.add('gizli'); this.nextElementSibling.classList.remove('gizli');"
+      />
+      <span class="alt-yedek gizli">Murtz</span>
     </div>
+    <p>© 2026 Murtz. Tüm hakları saklıdır. Hamd ve şükür Allah'a — Gayret bizden, tevfik Allah'tan.</p>
   </footer>
 
-  <!-- Canlı Sistem Telemetri Şeridi & Lazer Koordinat Takibi -->
+  <!-- Ses Açıkken Canlı Ekolayzır Çubukları -->
+  <div id="ekolayzir-cubuklar" class="ekolayzir-cubuklar gizli" aria-hidden="true"></div>
+
+  <!-- Canlı Sistem Telemetri Şeridi -->
   <div id="telemetri-seridi" class="telemetri-seridi" aria-hidden="true">
     <span class="durum-noktasi"></span>
     <span>ÇEVRİMİÇİ</span>
-    <span>•</span>
-    <span id="tel-mod">MOD: 01 MİKROÇİP</span>
-    <span>•</span>
-    <span id="tel-fps">FPS: 60</span>
-    <span>•</span>
-    <span id="tel-bpm">BPM: 72</span>
-    <span>•</span>
-    <span id="tel-koord">X: 000 | Y: 000</span>
-    <span>•</span>
+    <span class="ayirac">•</span>
+    <span id="tel-mod">01 MİKROÇİP</span>
+    <span class="ayirac tel-gizle-mobil">•</span>
+    <span id="tel-rol" class="tel-gizle-mobil">ROL: İŞLEMCİ MİMARI</span>
+    <span class="ayirac">•</span>
+    <span id="tel-eylem">YÜRÜYOR</span>
+    <span class="ayirac">•</span>
+    <span id="tel-fps">60 FPS</span>
+    <span class="ayirac tel-gizle-mobil">•</span>
+    <span id="tel-bpm" class="tel-gizle-mobil">72 BPM</span>
+    <span class="ayirac tel-gizle-mobil">•</span>
+    <span id="tel-koord" class="tel-gizle-mobil">X:000 Y:000</span>
+    <span class="ayirac">•</span>
     <span id="tel-saat">00:00:00</span>
   </div>
 
@@ -269,40 +288,80 @@
       <button id="panel-kapat" type="button" aria-label="Paneli kapat">✕</button>
     </div>
     <label class="ayar-satir">
-      <span>Dönüş / Akış Hızı</span>
-      <input id="ayar-hiz" type="range" min="0.2" max="2.5" step="0.1" value="1" />
+      <span>Akış &amp; Hareket Hızı</span>
+      <input id="ayar-hiz" type="range" min="0.3" max="2.5" step="0.1" value="1" />
     </label>
     <label class="ayar-satir">
-      <span>Parçacık / Elektron Yoğunluğu</span>
-      <input id="ayar-yogunluk" type="range" min="30" max="180" step="10" value="90" />
+      <span>Parçacık Yoğunluğu</span>
+      <input id="ayar-yogunluk" type="range" min="30" max="160" step="10" value="90" />
     </label>
     <label class="ayar-satir">
       <span>Nabız Frekansı (BPM)</span>
       <input id="ayar-bpm" type="range" min="40" max="140" step="2" value="72" />
     </label>
+    <label class="ayar-satir">
+      <span>Işık &amp; Parlama Şiddeti</span>
+      <input id="ayar-parlama" type="range" min="0.2" max="1.6" step="0.1" value="1" />
+    </label>
+    <label class="ayar-satir">
+      <span>Oyuncu Lale Boyutu</span>
+      <input id="ayar-olcek" type="range" min="0.6" max="1.5" step="0.05" value="1" />
+    </label>
     <div class="panel-dugmeler">
+      <button id="panel-ziplat" type="button">Zıplat (J)</button>
       <button id="dugme-telkafes" type="button">Tel Kafes (G)</button>
-      <button id="dugme-vitrin" type="button">Vitrin Modu (V)</button>
+      <button id="dugme-vitrin" type="button">Vitrin (V)</button>
     </div>
   </aside>
 
   <!-- Gelişmiş Komut Konsolu (/ veya Ctrl+K) -->
   <div id="komut-penceresi" class="komut-penceresi gizli" role="dialog" aria-modal="true" aria-label="Komut Konsolu">
     <div class="komut-kutu">
-      <input id="komut-giris" type="text" placeholder="Komut yaz (ör: mod 1..6, telkafes, vitrin, ses ac, kopyala mail, iletisim)..." autocomplete="off" />
-      <div id="komut-sonuc" class="komut-sonuc">Hazır. Çıkmak için ESC tuşuna bas.</div>
+      <input id="komut-giris" type="text" placeholder="Komut yaz (ör: mod 1..6, zipla, kos, don, test, telkafes, vitrin)..." autocomplete="off" />
+      <div class="komut-kisayollar">
+        <button type="button" data-komut="mod 1">mod 1</button>
+        <button type="button" data-komut="mod 2">mod 2</button>
+        <button type="button" data-komut="mod 3">mod 3</button>
+        <button type="button" data-komut="mod 4">mod 4</button>
+        <button type="button" data-komut="mod 5">mod 5</button>
+        <button type="button" data-komut="mod 6">mod 6</button>
+        <button type="button" data-komut="zipla">zıpla</button>
+        <button type="button" data-komut="test">test</button>
+        <button type="button" data-komut="telkafes">telkafes</button>
+        <button type="button" data-komut="vitrin">vitrin</button>
+        <button type="button" data-komut="kopyala mail">mail</button>
+      </div>
+      <div id="komut-sonuc" class="komut-sonuc">Hazır • Çıkmak için ESC.</div>
     </div>
   </div>
 
-  <!-- Bildirim (Toast) -->
+  <!-- Özel Buzlu Cam Şifre Penceresi (Ar-Ge Kasası için) -->
+  <div id="sifre-penceresi" class="sifre-penceresi gizli" role="dialog" aria-modal="true" aria-label="Ar-Ge Kasası Yetki Doğrulama">
+    <div class="komut-kutu">
+      <h3 id="sifre-baslik" class="pencere-baslik">Yetki Doğrulama</h3>
+      <input id="sifre-giris" class="sifre-input" type="password" placeholder="Yetki anahtarını gir..." autocomplete="off" />
+      <p id="sifre-hata" class="sifre-hata gizli">Yetkisiz anahtar. Tekrar dene.</p>
+      <div class="pencere-dugmeler">
+        <button id="sifre-iptal" class="arac-dugme" type="button">Vazgeç</button>
+        <button id="sifre-onay" class="mod-dugme aktif" type="button">Doğrula</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Sistem Tanılama Raporu (Self-Test) -->
+  <div id="tanilama-penceresi" class="tanilama-penceresi gizli" role="dialog" aria-modal="true" aria-label="Sistem Tanılama">
+    <div class="komut-kutu">
+      <h3 class="pencere-baslik">Sistem Tanılama Raporu</h3>
+      <pre id="tanilama-cikti" class="tanilama-cikti"></pre>
+      <div class="pencere-dugmeler">
+        <button id="tanilama-kapat" class="arac-dugme" type="button">Kapat</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Bildirim Kutusu -->
   <div id="bildirim-kutu" class="bildirim-kutu gizli" role="status" aria-live="polite"></div>
 
   <script src="motor.js"></script>
-  <script>
-    setTimeout(function () {
-      var u = document.getElementById("uyanis-ekrani");
-      if (u) u.classList.add("kapandi");
-    }, 1500);
-  </script>
 </body>
 </html>
