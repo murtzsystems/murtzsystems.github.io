@@ -586,7 +586,7 @@
       const sonOlcekX = olcek * perspektifOlcek * lale.ezilmeX * guvenliCosY;
       const sonOlcekY = olcek * perspektifOlcek * lale.ezilmeY * (0.94 + Math.cos(lale.donmeX) * 0.06);
 
-      const yarimKatman = 5;
+      const yarimKatman = genislik < 780 ? 2 : 3; // Mobil: 5 katman, Masaüstü: 7 katman (buz gibi 3D)
       const kalinlik = 3.2 * (olcek / 0.29);
       const adim = cosY >= 0 ? 1 : -1;
       const bas = cosY >= 0 ? -yarimKatman : yarimKatman;
@@ -1026,6 +1026,7 @@
     let fpsZaman = sonZaman;
 
     function anaDongu(simdi) {
+      if (!sekmeAktif) return;
       const dt = Math.min(0.05, Math.max(0.001, (simdi - sonZaman) / 1000));
       sonZaman = simdi;
       const zaman = simdi / 1000;
@@ -1301,6 +1302,15 @@
 
     window.addEventListener("keyup", (e) => {
       basiliTuslar.delete(e.key.toLowerCase());
+    });
+  // Sekme arka plandayken sıfır işlemci / sıfır pil kullanımı (Uyku Modu)
+    let sekmeAktif = !document.hidden;
+    document.addEventListener("visibilitychange", () => {
+      sekmeAktif = !document.hidden;
+      if (sekmeAktif) {
+        sonZaman = performance.now();
+        window.requestAnimationFrame(anaDongu);
+      }
     });
   } catch (hata) {
     // Allah korusun beklenmedik bir hata olursa bile perde açılsın
