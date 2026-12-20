@@ -1208,3 +1208,53 @@ a {
   text-decoration: underline;
   text-underline-offset: 5px;
 }
+/* ==================== KONTRAST, CANLI DEĞER & MOBİL İYİLEŞTİRME ==================== */
+.oge-etiket,
+.ust-etiket {
+  color: rgba(240, 242, 246, 0.72);
+  text-shadow: 0 1px 6px rgba(0, 0, 0, 0.98), 0 2px 14px rgba(0, 0, 0, 0.95);
+}
+
+.surgu-ust {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.surgu-deger {
+  font-family: var(--kod-tipi);
+  font-size: 0.7rem;
+  letter-spacing: 0.06em;
+  color: rgba(255, 255, 255, 0.9);
+  text-shadow: var(--metin-golge);
+}
+
+.sahne-satiri .mod-dugme {
+  min-width: 1.5rem;
+  justify-content: center;
+}
+
+@media (max-width: 600px) {
+  .surgu-grubu {
+    max-width: 100%;
+  }
+
+  .kontrol-satiri {
+    gap: 0.9rem 1.05rem;
+  }
+
+  .seffaf-surgu {
+    height: 3px;
+  }
+
+  .seffaf-surgu::-webkit-slider-thumb {
+    width: 14px;
+    height: 14px;
+  }
+
+  .seffaf-surgu::-moz-range-thumb {
+    width: 14px;
+    height: 14px;
+  }
+}
