@@ -1019,7 +1019,9 @@ a {
   align-items: center;
   justify-content: center;
   padding: calc(3.8rem + env(safe-area-inset-top)) 1.6rem calc(2.5rem + env(safe-area-inset-bottom));
-  background: var(--okuma-zemin);
+  background: rgba(0, 0, 0, 0.94);
+backdrop-filter: blur(8px);
+
   opacity: 0;
   pointer-events: none;
   transition: opacity 0.38s ease;
