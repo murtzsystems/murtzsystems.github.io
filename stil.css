@@ -1258,3 +1258,12 @@ a {
     height: 14px;
   }
 }
+/* Vitrin (Zen) modu: sadece 3D sahne ve Lale kalsın, üst/alt yazılar gizlensin */
+body.vitrin-modu .ust-yuzen,
+body.vitrin-modu .vitrin-katmani,
+body.vitrin-modu .sosyal-kose,
+body.vitrin-modu .alt-telif {
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.4s ease;
+}
