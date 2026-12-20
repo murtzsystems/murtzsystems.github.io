@@ -1027,6 +1027,7 @@
     let fpsZaman = sonZaman;
 
     function anaDongu(simdi) {
+      if (window.murtzDuraklat) return;
       if (!sekmeAktif) return;
       const dt = Math.min(0.05, Math.max(0.001, (simdi - sonZaman) / 1000));
       sonZaman = simdi;
