@@ -553,31 +553,65 @@
         <h2 class="bolum-baslik" data-tr="Simülasyon Kontrolü" data-en="Simulation Controls">Simülasyon Kontrolü</h2>
 
         <div class="yuzen-akis">
-          <p class="kisa-ozet" data-tr="Ana vitrini sade tutmak için arka plan kontrolleri bu bölümde toplanmıştır." data-en="Background engine controls are gathered here to keep the main showcase minimal.">
-            Ana vitrini sade tutmak için arka plan kontrolleri bu bölümde toplanmıştır.
+          <p class="kisa-ozet" data-tr="Ana vitrini sade tutmak için arka plan ve Lale kontrolleri bu bölümde toplanmıştır." data-en="Background and Lale controls are gathered here to keep the main showcase minimal.">
+            Ana vitrini sade tutmak için arka plan ve Lale kontrolleri bu bölümde toplanmıştır.
           </p>
 
+          <!-- Temel Kontroller -->
           <div class="kontrol-satiri">
             <button type="button" class="kucuk-gecis" id="dugme-duraklat" aria-pressed="false">
-              <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                <line x1="9" y1="6" x2="9" y2="18" />
-                <line x1="15" y1="6" x2="15" y2="18" />
-              </svg>
               <span id="duraklat-metin">Sahneyi Duraklat</span>
             </button>
-            <button type="button" class="kucuk-gecis" id="dugme-ses" aria-label="Ses kontrolü">
-              <span data-tr="Ses" data-en="Audio">Ses</span>
-            </button>
+            <button type="button" class="kucuk-gecis" id="dugme-ses">Ses: Kapalı</button>
+            <button type="button" class="kucuk-gecis" id="dugme-ziplat" data-tr="Lale Zıplat" data-en="Jump Lale">Lale Zıplat</button>
+            <button type="button" class="kucuk-gecis" id="dugme-telkafes" data-tr="Tel Kafes" data-en="Wireframe">Tel Kafes</button>
           </div>
 
+          <!-- Sahne Seçimi (1-6) -->
           <div class="kontrol-satiri">
             <span class="oge-etiket" data-tr="Sahne (1–6)" data-en="Scene (1–6)">Sahne (1–6)</span>
-            <button type="button" class="kucuk-gecis mod-dugme" data-mod="1">1</button>
+            <button type="button" class="kucuk-gecis mod-dugme aktif" data-mod="1">1</button>
             <button type="button" class="kucuk-gecis mod-dugme" data-mod="2">2</button>
             <button type="button" class="kucuk-gecis mod-dugme" data-mod="3">3</button>
             <button type="button" class="kucuk-gecis mod-dugme" data-mod="4">4</button>
             <button type="button" class="kucuk-gecis mod-dugme" data-mod="5">5</button>
             <button type="button" class="kucuk-gecis mod-dugme" data-mod="6">6</button>
+          </div>
+
+          <!-- Akustik Ses Modları -->
+          <div class="kontrol-satiri">
+            <span class="oge-etiket" data-tr="Ses Modu" data-en="Audio Mode">Ses Modu</span>
+            <button type="button" class="kucuk-gecis ses-mod-dugme aktif" data-sesmod="uzay" data-tr="Uzay" data-en="Space">Uzay</button>
+            <button type="button" class="kucuk-gecis ses-mod-dugme" data-sesmod="nabiz" data-tr="Nabız" data-en="Pulse">Nabız</button>
+            <button type="button" class="kucuk-gecis ses-mod-dugme" data-sesmod="reaktor" data-tr="Reaktör" data-en="Reactor">Reaktör</button>
+          </div>
+
+          <!-- Çerçevesiz Şeffaf Ayar Sürgüleri (Hız, Yoğunluk, BPM, Parlama, Lale Boyutu) -->
+          <div class="surgu-grubu">
+            <label class="surgu-satir" for="ayar-hiz">
+              <span class="oge-etiket" data-tr="Parçacık &amp; Akış Hızı" data-en="Particle &amp; Flow Speed">Parçacık &amp; Akış Hızı</span>
+              <input type="range" id="ayar-hiz" class="seffaf-surgu" min="0.2" max="3" step="0.1" value="1" />
+            </label>
+
+            <label class="surgu-satir" for="ayar-yogunluk">
+              <span class="oge-etiket" data-tr="Parçacık Yoğunluğu" data-en="Particle Density">Parçacık Yoğunluğu</span>
+              <input type="range" id="ayar-yogunluk" class="seffaf-surgu" min="20" max="160" step="5" value="90" />
+            </label>
+
+            <label class="surgu-satir" for="ayar-bpm">
+              <span class="oge-etiket" data-tr="Nefes Ritmi (BPM)" data-en="Pulse Rhythm (BPM)">Nefes Ritmi (BPM)</span>
+              <input type="range" id="ayar-bpm" class="seffaf-surgu" min="30" max="160" step="2" value="72" />
+            </label>
+
+            <label class="surgu-satir" for="ayar-parlama">
+              <span class="oge-etiket" data-tr="Işık &amp; Parlama" data-en="Glow Intensity">Işık &amp; Parlama</span>
+              <input type="range" id="ayar-parlama" class="seffaf-surgu" min="0.2" max="2" step="0.1" value="1" />
+            </label>
+
+            <label class="surgu-satir" for="ayar-olcek">
+              <span class="oge-etiket" data-tr="Lale Ölçeği" data-en="Lale Scale">Lale Ölçeği</span>
+              <input type="range" id="ayar-olcek" class="seffaf-surgu" min="0.5" max="1.8" step="0.05" value="1" />
+            </label>
           </div>
 
           <canvas id="osiloskop-tuval" class="mini-osiloskop" width="240" height="44" aria-hidden="true"></canvas>
