@@ -36,6 +36,7 @@
       if (uyanisEkrani) uyanisEkrani.classList.add("kapandi");
     };
     window.setTimeout(perdeKapat, 950);
+    let sekmeAktif = !document.hidden;
 
     // ==================== TEMEL AYARLAR VE SAHNE BİLGİLERİ ====================
     const ayarlar = {
@@ -1306,7 +1307,7 @@
       basiliTuslar.delete(e.key.toLowerCase());
     });
   // Sekme arka plandayken veya okuma modundayken sıfır işlemci / sıfır pil kullanımı
-let sekmeAktif = !document.hidden;
+
 function donguYenidenBaslat() {
   if (!sekmeAktif || window.murtzDuraklat) return;
   if (window.murtzKareId) window.cancelAnimationFrame(window.murtzKareId);
