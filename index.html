@@ -1405,6 +1405,14 @@
           });
         }
       });
+      // Mobilde Vitrin (Zen) modundan çıkmak için sağ alttaki Lale ikonuna dokunmak yeterli
+      if (laleDugme) {
+        laleDugme.addEventListener('click', function () {
+          if (document.body.classList.contains('vitrin-modu')) {
+            document.body.classList.remove('vitrin-modu');
+          }
+        });
+      }
       adrestenBolumAc();
     })();
   </script>
