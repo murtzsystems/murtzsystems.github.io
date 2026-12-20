@@ -14,7 +14,7 @@
 
   <meta
     name="description"
-    content="Murtz — Yeni nesil sistem mimarisi, yazılım ve mühendislik inovasyonları geliştiren gelecek odaklı teknoloji kuruluşu. Misyon, vizyon, Ar-Ge projeleri ve özgün sistem çözümleri."
+    content="Murtz: Yeni nesil sistem mimarisi, yazılım ve mühendislik inovasyonları geliştiren gelecek odaklı teknoloji kuruluşu. Misyon, vizyon, Ar-Ge projeleri ve özgün sistem çözümleri."
   />
   <meta name="author" content="Murtz" />
   <meta name="robots" content="index, follow" />
@@ -565,10 +565,11 @@
             <button type="button" class="kucuk-gecis" id="dugme-ses">Ses: Kapalı</button>
             <button type="button" class="kucuk-gecis" id="dugme-ziplat" data-tr="Lale Zıplat" data-en="Jump Lale">Lale Zıplat</button>
             <button type="button" class="kucuk-gecis" id="dugme-telkafes" data-tr="Tel Kafes" data-en="Wireframe">Tel Kafes</button>
+            <button type="button" class="kucuk-gecis" id="dugme-vitrin" data-tr="Vitrin" data-en="Zen Mode">Vitrin</button>
           </div>
 
           <!-- Sahne Seçimi (1-6) -->
-          <div class="kontrol-satiri">
+          <div class="kontrol-satiri sahne-satiri">
             <span class="oge-etiket" data-tr="Sahne (1–6)" data-en="Scene (1–6)">Sahne (1–6)</span>
             <button type="button" class="kucuk-gecis mod-dugme aktif" data-mod="1">1</button>
             <button type="button" class="kucuk-gecis mod-dugme" data-mod="2">2</button>
@@ -586,30 +587,45 @@
             <button type="button" class="kucuk-gecis ses-mod-dugme" data-sesmod="reaktor" data-tr="Reaktör" data-en="Reactor">Reaktör</button>
           </div>
 
-          <!-- Çerçevesiz Şeffaf Ayar Sürgüleri (Hız, Yoğunluk, BPM, Parlama, Lale Boyutu) -->
+          <!-- Çerçevesiz Şeffaf Ayar Sürgüleri (Canlı Değer Göstergeli) -->
           <div class="surgu-grubu">
             <label class="surgu-satir" for="ayar-hiz">
-              <span class="oge-etiket" data-tr="Parçacık &amp; Akış Hızı" data-en="Particle &amp; Flow Speed">Parçacık &amp; Akış Hızı</span>
+              <div class="surgu-ust">
+                <span class="oge-etiket" data-tr="Parçacık &amp; Akış Hızı" data-en="Particle &amp; Flow Speed">Parçacık &amp; Akış Hızı</span>
+                <span class="surgu-deger" id="deger-hiz">1.0×</span>
+              </div>
               <input type="range" id="ayar-hiz" class="seffaf-surgu" min="0.2" max="3" step="0.1" value="1" />
             </label>
 
             <label class="surgu-satir" for="ayar-yogunluk">
-              <span class="oge-etiket" data-tr="Parçacık Yoğunluğu" data-en="Particle Density">Parçacık Yoğunluğu</span>
+              <div class="surgu-ust">
+                <span class="oge-etiket" data-tr="Parçacık Yoğunluğu" data-en="Particle Density">Parçacık Yoğunluğu</span>
+                <span class="surgu-deger" id="deger-yogunluk">90</span>
+              </div>
               <input type="range" id="ayar-yogunluk" class="seffaf-surgu" min="20" max="160" step="5" value="90" />
             </label>
 
             <label class="surgu-satir" for="ayar-bpm">
-              <span class="oge-etiket" data-tr="Nefes Ritmi (BPM)" data-en="Pulse Rhythm (BPM)">Nefes Ritmi (BPM)</span>
+              <div class="surgu-ust">
+                <span class="oge-etiket" data-tr="Nefes Ritmi (BPM)" data-en="Pulse Rhythm (BPM)">Nefes Ritmi (BPM)</span>
+                <span class="surgu-deger" id="deger-bpm">72 BPM</span>
+              </div>
               <input type="range" id="ayar-bpm" class="seffaf-surgu" min="30" max="160" step="2" value="72" />
             </label>
 
             <label class="surgu-satir" for="ayar-parlama">
-              <span class="oge-etiket" data-tr="Işık &amp; Parlama" data-en="Glow Intensity">Işık &amp; Parlama</span>
+              <div class="surgu-ust">
+                <span class="oge-etiket" data-tr="Işık &amp; Parlama" data-en="Glow Intensity">Işık &amp; Parlama</span>
+                <span class="surgu-deger" id="deger-parlama">1.0</span>
+              </div>
               <input type="range" id="ayar-parlama" class="seffaf-surgu" min="0.2" max="2" step="0.1" value="1" />
             </label>
 
             <label class="surgu-satir" for="ayar-olcek">
-              <span class="oge-etiket" data-tr="Lale Ölçeği" data-en="Lale Scale">Lale Ölçeği</span>
+              <div class="surgu-ust">
+                <span class="oge-etiket" data-tr="Lale Ölçeği" data-en="Lale Scale">Lale Ölçeği</span>
+                <span class="surgu-deger" id="deger-olcek">1.00×</span>
+              </div>
               <input type="range" id="ayar-olcek" class="seffaf-surgu" min="0.5" max="1.8" step="0.05" value="1" />
             </label>
           </div>
@@ -1371,6 +1387,24 @@
 
       window.addEventListener('popstate', adrestenBolumAc);
       dilUygula(aktifDil);
+      // Sürgülerin anlık değer göstergeleri
+      const surguBaglari = [
+        ['ayar-hiz', 'deger-hiz', (v) => Number(v).toFixed(1) + '×'],
+        ['ayar-yogunluk', 'deger-yogunluk', (v) => String(Math.round(v))],
+        ['ayar-bpm', 'deger-bpm', (v) => Math.round(v) + ' BPM'],
+        ['ayar-parlama', 'deger-parlama', (v) => Number(v).toFixed(1)],
+        ['ayar-olcek', 'deger-olcek', (v) => Number(v).toFixed(2) + '×']
+      ];
+      surguBaglari.forEach(function ([girdiId, ciktiId, bicimle]) {
+        const girdi = document.getElementById(girdiId);
+        const cikti = document.getElementById(ciktiId);
+        if (girdi && cikti) {
+          cikti.textContent = bicimle(girdi.value);
+          girdi.addEventListener('input', function () {
+            cikti.textContent = bicimle(girdi.value);
+          });
+        }
+      });
       adrestenBolumAc();
     })();
   </script>
