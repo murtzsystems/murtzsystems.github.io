@@ -1,3 +1,4 @@
+/* Telif Hakkı (c) 2026 Murtz (Murtaza Can Bilgin). Tüm hakları saklıdır. */
 /*
   ================================================================
   Bismillahirrahmanirrahim — Her işin başı Allah'ın adıyladır.
@@ -62,7 +63,7 @@
     };
 
     // Ar-Ge Kasası yetki anahtarı (istediğin zaman değiştirebilirsin)
-    const kasaAnahtari = "bismillah";
+    const kasaAnahtari = "Bismillah";
 
     // Koda gömülü orijinal Murtz lale vektörü (Maşallah — tam merkez: 880, 968)
     const laleYolu = new Path2D(
@@ -1061,9 +1062,9 @@
         }
       }
 
-      window.requestAnimationFrame(anaDongu);
+      window.murtzKareId = window.requestAnimationFrame(anaDongu);
     }
-    window.requestAnimationFrame(anaDongu);
+    window.murtzKareId = window.requestAnimationFrame(anaDongu);
 
     // ==================== MOD, ETKİLEŞİM VE KONTROLLER ====================
     function modSec(yeniMod) {
@@ -1303,15 +1304,32 @@
     window.addEventListener("keyup", (e) => {
       basiliTuslar.delete(e.key.toLowerCase());
     });
-  // Sekme arka plandayken sıfır işlemci / sıfır pil kullanımı (Uyku Modu)
-    let sekmeAktif = !document.hidden;
-    document.addEventListener("visibilitychange", () => {
-      sekmeAktif = !document.hidden;
-      if (sekmeAktif) {
-        sonZaman = performance.now();
-        window.requestAnimationFrame(anaDongu);
-      }
-    });
+  // Sekme arka plandayken veya okuma modundayken sıfır işlemci / sıfır pil kullanımı
+let sekmeAktif = !document.hidden;
+function donguYenidenBaslat() {
+  if (!sekmeAktif || window.murtzDuraklat) return;
+  if (window.murtzKareId) window.cancelAnimationFrame(window.murtzKareId);
+  sonZaman = performance.now();
+  window.murtzKareId = window.requestAnimationFrame(anaDongu);
+}
+
+document.addEventListener("visibilitychange", () => {
+  sekmeAktif = !document.hidden;
+  if (sekmeAktif) donguYenidenBaslat();
+});
+
+// Okuma Modu ve manuel duraklatma köprüsü (index.html ile ortak)
+window.murtzMotorDurum = function (durdur) {
+  window.murtzDuraklat = Boolean(durdur);
+  if (window.murtzDuraklat) {
+    if (window.murtzKareId) {
+      window.cancelAnimationFrame(window.murtzKareId);
+      window.murtzKareId = 0;
+    }
+  } else {
+    donguYenidenBaslat();
+  }
+};
   } catch (hata) {
     // Allah korusun beklenmedik bir hata olursa bile perde açılsın
     const perde = document.getElementById("uyanis-ekrani");
