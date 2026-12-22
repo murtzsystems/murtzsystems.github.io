@@ -1339,3 +1339,11 @@ window.murtzMotorDurum = function (durdur) {
     console.error("Murtz başlatma hatası:", hata);
   }
 })();
+// Telif yılını otomatik güncelle
+const guncelYil = new Date().getFullYear();
+const telifYazi = document.getElementById("telif-yazi");
+if (telifYazi) {
+  telifYazi.setAttribute("data-tr", `© ${guncelYil} Murtz • Tüm Hakları Saklıdır`);
+  telifYazi.setAttribute("data-en", `© ${guncelYil} Murtz • All Rights Reserved`);
+  telifYazi.textContent = telifYazi.getAttribute(document.documentElement.lang === "en" ? "data-en" : "data-tr");
+}
