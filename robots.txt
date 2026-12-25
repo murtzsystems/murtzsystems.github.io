@@ -1,4 +1,6 @@
 User-agent: *
 Allow: /
+Disallow: /motor.js
+Disallow: /stil.css
 
 Sitemap: https://murtz.com.tr/sitemap.xml
