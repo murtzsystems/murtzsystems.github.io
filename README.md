@@ -1,7 +1,3 @@
-<p align="center">
-  **MURTZ**
-</p>
-
 # Murtz
 
 Kendi mimarimiz, sade tasarım, sağlam temel.
